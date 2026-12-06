@@ -1,138 +1,137 @@
 {
   "source": "HelloFresh weekly menu",
-  "scraped_on": "2026-11-29",
+  "scraped_on": "2026-12-06",
   "week": "",
-  "meal_count": 82,
+  "meal_count": 77,
   "meals": [
     {
-      "meal": "Greek Chicken, Orzo & Feta Salad",
-      "headline": "with Cucumber & Dill",
-      "url": "https://www.hellofresh.com/recipes/greek-chicken-orzo-and-feta-salad-6a57bb2a3cd318353e2a6ca3",
+      "meal": "Curry-Spiced Chicken with Lime Yogurt Sauce",
+      "headline": "plus Golden Raisin Rice & Pickled Cabbage",
+      "url": "https://www.hellofresh.com/recipes/curry-spiced-chicken-with-lime-yogurt-sauce-68f1119806894ecf19162f4a",
       "category": "Poultry",
       "difficulty": 1,
-      "prep_time": "25 min",
+      "prep_time": "35 min",
       "surcharge": "",
       "tags": [
         "Easy Prep",
-        "Low Added Sugar"
+        "Gluten-Free Friendly",
+        "High Protein",
+        "Sodium Smart"
       ],
       "nutrition": {
         "Calories": "630 kcal",
-        "Fat": "24 g",
-        "Saturated Fat": "7 g",
-        "Carbohydrate": "49 g",
-        "Sugar": "3 g",
+        "Fat": "22 g",
+        "Saturated Fat": "9 g",
+        "Carbohydrate": "65 g",
+        "Sugar": "19 g",
         "Dietary Fiber": "3 g",
-        "Protein": "50 g",
-        "Cholesterol": "150 mg",
-        "Sodium": "900 mg"
+        "Protein": "44 g",
+        "Cholesterol": "155 mg",
+        "Sodium": "670 mg"
       },
       "ingredients": [
-        "Feta Cheese (0.5 cup)",
-        "Orzo Pasta (4 ounce)",
+        "Sour Cream (1.5 tablespoon)",
         "Chicken Stock Concentrate (1 unit)",
-        "Greek Vinaigrette (1.5 ounce)",
-        "Mini Cucumber (1 unit)",
+        "Curry Powder (1 tablespoon)",
+        "Yogurt (2 tablespoon)",
         "Chicken Cutlets (12 ounce)",
-        "Dried Oregano (1 teaspoon)",
-        "Garlic Powder (1 teaspoon)",
-        "Dill (0.25 ounce)",
-        "Salt",
-        "Olive Oil (1 teaspoon (tsp))",
-        "Cooking Oil (1 teaspoon (tsp))",
+        "Shredded Red Cabbage (4 ounce)",
+        "Lime (1 unit)",
+        "Cilantro (0.25 ounce)",
+        "Golden Raisins (1 ounce)",
+        "Basmati Rice (0.5 cup)",
+        "Salt (2 teaspoon (tsp))",
+        "Sugar (2 teaspoon (tsp))",
+        "Cooking Oil (2 teaspoon (tsp))",
+        "Butter (1.5 tablespoon (tbsp))",
         "Black Pepper"
       ],
       "allergens": [
-        "Milk",
-        "Wheat",
-        "Eggs"
+        "Milk"
       ],
-      "rating": 0
+      "rating": 3.5
     },
     {
-      "meal": "Everything-Spiced Za’atar Beef Pitas",
-      "headline": "with Yogurt Hummus Sauce & Tomato-Cucumber Salad",
-      "url": "https://www.hellofresh.com/recipes/everything-spiced-zaatar-beef-pitas-6874e45200ede9c67f7f2847",
+      "meal": "Sweet Chili Beef & Broccoli",
+      "headline": "with Buttery White Rice",
+      "url": "https://www.hellofresh.com/recipes/sweet-chili-beef-and-broccoli-68ffa0a1493c3115e37266ae",
       "category": "Beef",
-      "difficulty": 2,
+      "difficulty": 1,
       "prep_time": "20 min",
       "surcharge": "",
       "tags": [
-        "Easy Cleanup",
         "Easy Prep",
         "Kid Friendly",
+        "Low Added Sugar",
         "Quick"
       ],
       "nutrition": {
-        "Calories": "830 kcal",
-        "Fat": "49 g",
+        "Calories": "860 kcal",
+        "Fat": "36 g",
         "Saturated Fat": "12 g",
-        "Carbohydrate": "55 g",
-        "Sugar": "6 g",
-        "Dietary Fiber": "5 g",
-        "Protein": "37 g",
-        "Cholesterol": "95 mg",
-        "Sodium": "1450 mg"
+        "Carbohydrate": "91 g",
+        "Sugar": "24 g",
+        "Dietary Fiber": "4 g",
+        "Protein": "35 g",
+        "Cholesterol": "110 mg",
+        "Sodium": "1060 mg"
       },
       "ingredients": [
-        "Hummus (4 tablespoon)",
-        "Pitas (2 unit)",
+        "Ponzu Sauce (6 milliliters)",
+        "Sweet Thai Chili Sauce (1 ounce)",
+        "Broccoli (8 ounce)",
         "Ground Beef (10 ounce)",
-        "Lemon (1 unit)",
-        "Yogurt (2 tablespoon)",
-        "Mini Cucumber (1 unit)",
-        "Beef Stock Concentrate (1 unit)",
-        "Tomato (1 unit)",
-        "Everything Bagel Seasoning (1 tablespoon)",
-        "Hot Sauce (1 teaspoon)",
-        "Za'atar Spice (0.5 tablespoon)",
+        "Sweet Soy Glaze (4 tablespoon)",
+        "Scallions (2 unit)",
+        "White Rice (0.75 cup)",
         "Salt",
-        "Olive Oil (1 tablespoon (tbsp))",
-        "Cooking Oil (5 teaspoon (tsp))",
+        "Cooking Oil (3 teaspoon (tsp))",
+        "Butter (1 tablespoon (tbsp))",
         "Black Pepper"
       ],
       "allergens": [
-        "Sesame",
+        "Fish",
+        "Soy",
         "Wheat",
+        "Sesame",
         "Milk"
       ],
-      "rating": 3.3
+      "rating": 3.4
     },
     {
-      "meal": "Citrus Pork Tacos",
-      "headline": "with Pickled Onion & Southwest Crema",
-      "url": "https://www.hellofresh.com/recipes/citrus-pork-tacos-68d658add232ff05cfc48c0b",
+      "meal": "One-Pan Pork Enchiladas Verdes",
+      "headline": "with Mexican Cheese Blend & Hot Sauce Crema",
+      "url": "https://www.hellofresh.com/recipes/one-pan-pork-enchiladas-verdes-68514d3641dee31aa69cc8c6",
       "category": "Pork",
       "difficulty": 1,
       "prep_time": "30 min",
       "surcharge": "",
       "tags": [
+        "Easy Prep",
         "Kid Friendly"
       ],
       "nutrition": {
-        "Calories": "840 kcal",
-        "Fat": "47 g",
-        "Saturated Fat": "17 g",
-        "Carbohydrate": "69 g",
-        "Sugar": "19 g",
-        "Dietary Fiber": "5 g",
-        "Protein": "32 g",
-        "Cholesterol": "145 mg",
-        "Sodium": "1570 mg"
+        "Calories": "860 kcal",
+        "Fat": "53 g",
+        "Saturated Fat": "21 g",
+        "Carbohydrate": "52 g",
+        "Sugar": "10 g",
+        "Dietary Fiber": "4 g",
+        "Protein": "37 g",
+        "Cholesterol": "165 mg",
+        "Sodium": "1300 mg"
       },
       "ingredients": [
-        "Sour Cream (3 tablespoon)",
-        "Onion (1 unit)",
+        "Sour Cream (1.5 tablespoon)",
+        "Long Green Pepper (1 unit)",
+        "Green Salsa (1 unit)",
         "Ground Pork (10 ounce)",
-        "Lime (1 unit)",
         "Flour Tortillas (6 unit)",
-        "Orange (1 unit)",
-        "Bell Pepper (1 unit)",
-        "Tex-Mex Paste (1 unit)",
+        "Scallions (2 unit)",
         "Southwest Spice Blend (1 tablespoon)",
-        "Cilantro (0.25 ounce)",
+        "Mexican Cheese Blend (0.5 cup)",
+        "Hot Sauce (1 teaspoon)",
         "Salt",
-        "Sugar (0.25 teaspoon (tsp))",
         "Cooking Oil (2 teaspoon (tsp))",
         "Black Pepper"
       ],
@@ -141,189 +140,140 @@
         "Wheat",
         "Soy"
       ],
-      "rating": 0
+      "rating": 3.5
     },
     {
-      "meal": "Nacho Pork Burgers",
-      "headline": "with Jalapeño Cheese Sauce, Crispy Fried Onions & Potato Wedges",
-      "url": "https://www.hellofresh.com/recipes/nacho-pork-burgers-65cc9ee179e7fc8cc265da04",
+      "meal": "Sweet & Spicy Hoisin Pork Tostadas",
+      "headline": "with Tangy Slaw & Sriracha Mayo",
+      "url": "https://www.hellofresh.com/recipes/sweet-spicy-hoisin-pork-tostadas-68906989263d52528b99ffa7",
       "category": "Pork",
       "difficulty": 1,
-      "prep_time": "35 min",
+      "prep_time": "25 min",
       "surcharge": "",
       "tags": [
         "Easy Prep"
       ],
       "nutrition": {
-        "Calories": "1290 kcal",
-        "Fat": "83 g",
-        "Saturated Fat": "37 g",
-        "Carbohydrate": "87 g",
-        "Sugar": "14 g",
-        "Dietary Fiber": "4 g",
-        "Protein": "44 g",
-        "Cholesterol": "245 mg",
-        "Sodium": "1390 mg"
+        "Calories": "960 kcal",
+        "Fat": "58 g",
+        "Saturated Fat": "17 g",
+        "Carbohydrate": "64 g",
+        "Sugar": "25 g",
+        "Dietary Fiber": "2 g",
+        "Protein": "29 g",
+        "Cholesterol": "145 mg",
+        "Sodium": "1250 mg"
       },
       "ingredients": [
-        "Cheddar Cheese (0.5 cup)",
-        "Fry Seasoning (1 tablespoon)",
-        "Chicken Stock Concentrate (1 unit)",
-        "Cream Sauce Base (4 ounce)",
-        "Jalapeño (1 unit)",
-        "Monterey Jack Cheese (0.25 cup)",
-        "Brioche Buns (2 unit)",
+        "Sweet Thai Chili Sauce (1 ounce)",
+        "Sesame Seeds (1 tablespoon)",
+        "Mayonnaise (2 tablespoon)",
         "Ground Pork (10 ounce)",
-        "Crispy Fried Onions (1 unit)",
-        "Potatoes (5 unit)",
+        "Lime (1 unit)",
+        "Flour Tortillas (6 unit)",
+        "Scallions (2 unit)",
+        "Coleslaw Mix (4 ounce)",
+        "Sriracha (1 teaspoon)",
+        "Hoisin Sauce (2 tablespoon)",
         "Salt",
-        "Cooking Oil (1 tablespoon (tbsp))",
-        "Butter (2 tablespoon (tbsp))",
-        "Black Pepper"
+        "Sugar (0.25 teaspoon (tsp))",
+        "Cooking Oil (4 teaspoon (tsp))"
       ],
       "allergens": [
-        "Milk",
-        "Wheat"
+        "Sesame",
+        "Eggs",
+        "Wheat",
+        "Soy"
       ],
       "rating": 3.4
     },
     {
-      "meal": "Sesame-Soy Pork Bowls",
+      "meal": "Mexican Chicken & Rice Bowls",
+      "headline": "with Salsa Fresca & Lime Sour Cream",
+      "url": "https://www.hellofresh.com/recipes/mexican-chicken-rice-bowls-67bc8f88fb63c027ee4728ee",
+      "category": "Poultry",
+      "difficulty": 1,
+      "prep_time": "20 min",
+      "surcharge": "",
+      "tags": [
+        "Easy Prep",
+        "Gluten-Free Friendly",
+        "High Protein",
+        "Low Added Sugar",
+        "Quick"
+      ],
+      "nutrition": {
+        "Calories": "800 kcal",
+        "Fat": "34 g",
+        "Saturated Fat": "12 g",
+        "Carbohydrate": "81 g",
+        "Sugar": "8 g",
+        "Dietary Fiber": "5 g",
+        "Protein": "40 g",
+        "Cholesterol": "155 mg",
+        "Sodium": "1220 mg"
+      },
+      "ingredients": [
+        "Sour Cream (3 tablespoon)",
+        "Chopped Chicken Breast (10 ounce)",
+        "Chicken Stock Concentrate (1 unit)",
+        "Turmeric (0.25 teaspoon)",
+        "Long Green Pepper (1 unit)",
+        "Tomato (1 unit)",
+        "Lime (1 unit)",
+        "Scallions (2 unit)",
+        "Jasmine Rice (0.75 cup)",
+        "Tex-Mex Paste (1 unit)",
+        "Southwest Spice Blend (1 tablespoon)",
+        "Hot Sauce (1 teaspoon)",
+        "Salt",
+        "Cooking Oil (4 teaspoon (tsp))",
+        "Butter (2 tablespoon (tbsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Milk"
+      ],
+      "rating": 3.4
+    },
+    {
+      "meal": "Tuscan Heat Turkey & Zucchini Spaghetti",
       "headline": "Now get 50% more protein per serving in this HelloFresh classic!",
-      "url": "https://www.hellofresh.com/recipes/sesame-soy-pork-bowls-69c436e81f98ec4533c53d6a",
-      "category": "Pork",
+      "url": "https://www.hellofresh.com/recipes/tuscan-heat-turkey-and-zucchini-spaghetti-6891ce863f6bb8e963125e80",
+      "category": "Poultry",
       "difficulty": 1,
       "prep_time": "20 min",
       "surcharge": "$0.99/serving",
       "tags": [
         "Easy Prep",
+        "Kid Friendly",
         "Quick"
       ],
       "nutrition": {
-        "Calories": "1270 kcal",
-        "Fat": "73 g",
-        "Saturated Fat": "22 g",
-        "Carbohydrate": "100 g",
-        "Sugar": "25 g",
-        "Dietary Fiber": "5 g",
-        "Protein": "51 g",
-        "Cholesterol": "170 mg",
-        "Sodium": "1480 mg"
+        "Calories": "1100 kcal",
+        "Fat": "52 g",
+        "Saturated Fat": "20 g",
+        "Carbohydrate": "87 g",
+        "Sugar": "19 g",
+        "Dietary Fiber": "7 g",
+        "Protein": "62 g",
+        "Cholesterol": "220 mg",
+        "Sodium": "1420 mg"
       },
       "ingredients": [
-        "Shredded Carrots (4 ounce)",
-        "Sesame Dressing (1.5 ounce)",
-        "Jasmine Rice (0.75 cup)",
-        "Edamame (4 ounce)",
-        "Sweet Soy Glaze (4 tablespoon)",
-        "Mayonnaise (2 tablespoon)",
-        "Ground Pork (15 ounce)",
-        "Lime (1 unit)",
-        "Crispy Fried Onions (1 unit)",
-        "Sriracha (1 teaspoon)",
-        "Cilantro (0.25 ounce)",
-        "Salt",
-        "Sugar (0.5 teaspoon (tsp))",
-        "Cooking Oil (1 teaspoon (tsp))",
-        "Butter (1 tablespoon (tbsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Sesame",
-        "Soy",
-        "Wheat",
-        "Eggs",
-        "Milk"
-      ],
-      "rating": 3.4
-    },
-    {
-      "meal": "Cajun Fried Green Tomatillos",
-      "headline": "with Three-Bean Succotash & Harissa Aioli",
-      "url": "https://www.hellofresh.com/recipes/cajun-fried-green-tomatillos-6ab556757b08fde232914647",
-      "category": "Veggie",
-      "difficulty": 2,
-      "prep_time": "35 min",
-      "surcharge": "",
-      "tags": [
-        "Low Added Sugar",
-        "Veggie"
-      ],
-      "nutrition": {
-        "Calories": "800 kcal",
-        "Fat": "29 g",
-        "Saturated Fat": "4 g",
-        "Carbohydrate": "107 g",
-        "Sugar": "18 g",
-        "Dietary Fiber": "17 g",
-        "Protein": "22 g",
-        "Cholesterol": "10 mg",
-        "Sodium": "1650 mg"
-      },
-      "ingredients": [
-        "Harissa Aioli (1 unit)",
-        "Corn (1 unit)",
-        "Tomatillos (4 unit)",
-        "Panko Breadcrumbs (0.75 cup)",
+        "Sour Cream (3 tablespoon)",
+        "Ground Turkey (15 ounce)",
+        "Tomato Paste (1 unit)",
         "Zucchini (1 unit)",
-        "Cajun Spice Blend (1 tablespoon)",
-        "Tempura Batter Mix (82 g)",
-        "Three-Bean Blend (1 unit)",
-        "Tomato (1 unit)",
-        "Garlic Powder (1 teaspoon)",
-        "Basil Paste (1 ounce)",
+        "Cream Cheese (4 tablespoon)",
+        "Chicken Stock Concentrate (2 unit)",
+        "Parmesan Cheese (6 tablespoon)",
+        "Tuscan Heat Spice (1 tablespoon)",
+        "Spaghetti (6 ounce)",
+        "Garlic Powder (2 teaspoon)",
+        "Marinara Sauce (5 ounce)",
         "Salt (2 teaspoon (tsp))",
-        "Cooking Oil (1.5 tablespoon (tbsp))",
-        "Olive Oil (2 teaspoon (tsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Eggs",
-        "Wheat",
-        "Milk"
-      ],
-      "rating": 0
-    },
-    {
-      "meal": "Cheesy Curry Naan Flatbread Bar",
-      "headline": "Build your way to the perfect plate",
-      "url": "https://www.hellofresh.com/recipes/cheesy-curry-naan-flatbread-bar-682b16a03b06a3a7812d836d",
-      "category": "Veggie",
-      "difficulty": 2,
-      "prep_time": "35 min",
-      "surcharge": "",
-      "tags": [
-        "High Protein",
-        "Veggie"
-      ],
-      "nutrition": {
-        "Calories": "1110 kcal",
-        "Fat": "51 g",
-        "Saturated Fat": "15 g",
-        "Carbohydrate": "125 g",
-        "Sugar": "28 g",
-        "Dietary Fiber": "11 g",
-        "Protein": "41 g",
-        "Cholesterol": "65 mg",
-        "Sodium": "2460 mg"
-      },
-      "ingredients": [
-        "Green Bell Pepper (1 unit)",
-        "Veggie Stock Concentrate (1 unit)",
-        "Garam Masala (1 teaspoon)",
-        "Sour Cream (1.5 tablespoon)",
-        "Curry Sauce Base (5 ounce)",
-        "Chickpeas (1 unit)",
-        "Fry Seasoning (1 tablespoon)",
-        "Naan Bread (2 unit)",
-        "Yogurt (2 tablespoon)",
-        "Mozzarella Cheese (1 cup)",
-        "Tomato (1 unit)",
-        "Mango Chutney (2 ounce)",
-        "Cilantro (0.25 ounce)",
-        "Salt",
-        "Olive Oil (4 teaspoon (tsp))",
-        "Cooking Oil (1 tablespoon (tbsp))",
+        "Cooking Oil (1 teaspoon (tsp))",
         "Butter (1 tablespoon (tbsp))",
         "Black Pepper"
       ],
@@ -334,49 +284,1513 @@
       "rating": 3.5
     },
     {
-      "meal": "Vegan Mushroom & Soy Ramen",
-      "headline": "with Crispy Fried Onions",
-      "url": "https://www.hellofresh.com/recipes/vegan-mushroom-soy-ramen-686b8bc65ba155634794fa22",
+      "meal": "Charred Corn Salad & Black Bean Bowls",
+      "headline": "with Rice, Tajín, Feta, Guacamole & Salsa",
+      "url": "https://www.hellofresh.com/recipes/charred-corn-salad-and-black-bean-bowls-6a8c58331c3c7d2ebd2b7e85",
+      "category": "Veggie",
+      "difficulty": 2,
+      "prep_time": "25 min",
+      "surcharge": "",
+      "tags": [
+        "Easy Prep",
+        "Gluten-Free Friendly",
+        "Low Added Sugar",
+        "Veggie"
+      ],
+      "nutrition": {
+        "Calories": "890 kcal",
+        "Fat": "31 g",
+        "Saturated Fat": "13 g",
+        "Carbohydrate": "119 g",
+        "Sugar": "11 g",
+        "Dietary Fiber": "14 g",
+        "Protein": "26 g",
+        "Cholesterol": "55 mg",
+        "Sodium": "1350 mg"
+      },
+      "ingredients": [
+        "Corn (2 unit)",
+        "Sour Cream (3 tablespoon)",
+        "Feta Cheese (0.5 cup)",
+        "Fresh Red Salsa (4 ounce)",
+        "Fajita Spice Blend (1 tablespoon)",
+        "Tajín Seasoning (2 g)",
+        "Black Beans (1 unit)",
+        "Lime (1 unit)",
+        "Scallions (2 unit)",
+        "Guacamole (4 tablespoon)",
+        "Cilantro (0.25 ounce)",
+        "White Rice (0.75 cup)",
+        "Salt",
+        "Sugar (0.13 teaspoon (tsp))",
+        "Cooking Oil (2 teaspoon (tsp))",
+        "Butter (1 tablespoon (tbsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Milk"
+      ],
+      "rating": 0
+    },
+    {
+      "meal": "Sweet Potato Fajitas",
+      "headline": "with Pepper Jack, Pickled Onion & Lime Crema",
+      "url": "https://www.hellofresh.com/recipes/sweet-potato-fajitas-6819acee34c41957efda4072",
       "category": "Veggie",
       "difficulty": 2,
       "prep_time": "35 min",
       "surcharge": "",
       "tags": [
-        "High Protein",
-        "Vegan"
+        "High Fiber",
+        "Kid Friendly",
+        "Veggie"
+      ],
+      "nutrition": {
+        "Calories": "800 kcal",
+        "Fat": "38 g",
+        "Saturated Fat": "18 g",
+        "Carbohydrate": "92 g",
+        "Sugar": "20 g",
+        "Dietary Fiber": "9 g",
+        "Protein": "21 g",
+        "Cholesterol": "60 mg",
+        "Sodium": "1060 mg"
+      },
+      "ingredients": [
+        "Sour Cream (1.5 tablespoon)",
+        "Onion (1 unit)",
+        "Sweet Potato (2 unit)",
+        "Pepper Jack Cheese (1 cup)",
+        "Long Green Pepper (1 unit)",
+        "Tomato (1 unit)",
+        "Lime (1 unit)",
+        "Flour Tortillas (6 unit)",
+        "Southwest Spice Blend (0.33 tablespoon)",
+        "Cilantro (0.25 ounce)",
+        "Salt",
+        "Sugar (0.5 teaspoon (tsp))",
+        "Cooking Oil (4 teaspoon (tsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Milk",
+        "Wheat",
+        "Soy"
+      ],
+      "rating": 3.5
+    },
+    {
+      "meal": "Garden Spinach Ricotta Ravioli",
+      "headline": "with Zucchini Ribbons, Tomato & Creamy Lemon Sauce",
+      "url": "https://www.hellofresh.com/recipes/garden-spinach-ricotta-ravioli-6799198435c238be91c9a914",
+      "category": "Veggie",
+      "difficulty": 1,
+      "prep_time": "15 min",
+      "surcharge": "",
+      "tags": [
+        "Kid Friendly",
+        "Low Added Sugar",
+        "Quick",
+        "Veggie"
       ],
       "nutrition": {
         "Calories": "530 kcal",
-        "Fat": "15 g",
-        "Saturated Fat": "4.5 g",
-        "Carbohydrate": "82 g",
-        "Sugar": "20 g",
-        "Dietary Fiber": "3 g",
-        "Protein": "15 g",
-        "Cholesterol": "0 mg",
-        "Sodium": "3210 mg"
+        "Fat": "28 g",
+        "Saturated Fat": "14 g",
+        "Carbohydrate": "50 g",
+        "Sugar": "9 g",
+        "Dietary Fiber": "6 g",
+        "Protein": "20 g",
+        "Cholesterol": "115 mg",
+        "Sodium": "710 mg"
       },
       "ingredients": [
-        "Button Mushrooms (8 ounce)",
-        "Soy Sauce (2 tablespoon)",
-        "Pho Stock Concentrate (2 unit)",
-        "Miso Sauce Concentrate (2 unit)",
-        "Crispy Fried Onions (1 unit)",
+        "Veggie Stock Concentrate (1 unit)",
+        "Sour Cream (3 tablespoon)",
+        "Zucchini (1 unit)",
+        "Lemon (1 unit)",
+        "Spinach and Ricotta Ravioli (9 ounce)",
+        "Italian Seasoning (0.33 tablespoon)",
+        "Parmesan Cheese (3 tablespoon)",
+        "Tomato (1 unit)",
+        "Scallions (2 unit)",
+        "Salt",
+        "Olive Oil (2 teaspoon (tsp))",
+        "Butter (1 tablespoon (tbsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Milk",
+        "Eggs",
+        "Wheat"
+      ],
+      "rating": 3.5
+    },
+    {
+      "meal": "Buttery Scallops & Parmesan Spaghetti",
+      "headline": "with Asparagus & Lemon",
+      "url": "https://www.hellofresh.com/recipes/buttery-scallops-and-parmesan-spaghetti-68d65b8dd232ff05cfc49b1d",
+      "category": "Seafood",
+      "difficulty": 3,
+      "prep_time": "30 min",
+      "surcharge": "$9.99/serving",
+      "tags": [
+        "Easy Prep",
+        "Low Added Sugar"
+      ],
+      "nutrition": {
+        "Calories": "810 kcal",
+        "Fat": "40 g",
+        "Saturated Fat": "19 g",
+        "Carbohydrate": "78 g",
+        "Sugar": "9 g",
+        "Dietary Fiber": "7 g",
+        "Protein": "30 g",
+        "Cholesterol": "115 mg",
+        "Sodium": "1220 mg"
+      },
+      "ingredients": [
+        "Sour Cream (1.5 tablespoon)",
+        "Seafood Stock Concentrate (1 unit)",
+        "Cream Sauce Base (4 ounce)",
+        "Lemon (1 unit)",
+        "Asparagus (8 ounce)",
+        "Scallops (8 ounce)",
+        "Parmesan Cheese (3 tablespoon)",
         "Garlic (1 clove)",
+        "Spaghetti (6 ounce)",
+        "Salt",
+        "Cooking Oil (4 teaspoon (tsp))",
+        "Butter (2 tablespoon (tbsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Milk",
+        "Fish",
+        "Shellfish",
+        "Wheat"
+      ],
+      "rating": 3.7
+    },
+    {
+      "meal": "Seared Steak & Gochujang Shrimp Salad",
+      "headline": "Bring elevated, restaurant-style flavors to your kitchen",
+      "url": "https://www.hellofresh.com/recipes/seared-steak-and-gochujang-shrimp-salad-690b606f9140c7b54ff23716",
+      "category": "Seafood",
+      "difficulty": 2,
+      "prep_time": "35 min",
+      "surcharge": "$12.99/serving",
+      "tags": [
+        "Seasonal"
+      ],
+      "nutrition": {
+        "Calories": "780 kcal",
+        "Fat": "39 g",
+        "Saturated Fat": "12 g",
+        "Carbohydrate": "47 g",
+        "Sugar": "31 g",
+        "Dietary Fiber": "4 g",
+        "Protein": "52 g",
+        "Cholesterol": "310 mg",
+        "Sodium": "3290 mg"
+      },
+      "ingredients": [
+        "Ponzu Sauce (6 milliliters)",
+        "Rice Wine Vinegar (5 teaspoon)",
+        "Carrot (6 ounce)",
+        "Sweet Thai Chili Sauce (1 ounce)",
+        "Bavette Steak (10 ounce)",
+        "Soy Sauce (2 tablespoon)",
+        "Shrimp (10 ounce)",
+        "Mixed Greens (4 ounce)",
+        "Mini Cucumber (2 unit)",
+        "Umami Ginger Sauce (4 tablespoon)",
+        "Sesame Seeds (1 tablespoon)",
+        "Crispy Fried Onions (1 unit)",
+        "Scallions (2 unit)",
+        "Gochujang Sauce (1 ounce)",
+        "Salt",
+        "Sugar (1 teaspoon (tsp))",
+        "Cooking Oil (4 teaspoon (tsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Fish",
+        "Soy",
+        "Wheat",
+        "Shellfish",
+        "Sesame"
+      ],
+      "rating": 3.4
+    },
+    {
+      "meal": "Southwest Shrimp Tacos",
+      "headline": "with Pico de Gallo & Hot Sauce Crema",
+      "url": "https://www.hellofresh.com/recipes/southwest-shrimp-tacos-68d656f39ed4d6794189fbe6",
+      "category": "Seafood",
+      "difficulty": 1,
+      "prep_time": "25 min",
+      "surcharge": "",
+      "tags": [],
+      "nutrition": {
+        "Calories": "560 kcal",
+        "Fat": "23 g",
+        "Saturated Fat": "9 g",
+        "Carbohydrate": "59 g",
+        "Sugar": "13 g",
+        "Dietary Fiber": "5 g",
+        "Protein": "27 g",
+        "Cholesterol": "235 mg",
+        "Sodium": "1480 mg"
+      },
+      "ingredients": [
+        "Sour Cream (3 tablespoon)",
+        "Red Onion (1 unit)",
+        "Shrimp (10 ounce)",
+        "Long Green Pepper (1 unit)",
+        "Tomato (1 unit)",
+        "Lime (1 unit)",
+        "Flour Tortillas (6 unit)",
+        "Southwest Spice Blend (1 tablespoon)",
+        "Hot Sauce (1 teaspoon)",
+        "Salt",
+        "Sugar (0.25 teaspoon (tsp))",
+        "Cooking Oil (1 tablespoon (tbsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Milk",
+        "Shellfish",
+        "Wheat",
+        "Soy"
+      ],
+      "rating": 3.5
+    },
+    {
+      "meal": "Tangy Steak & Bell Pepper Lo Mein",
+      "headline": "with Tomato & Red Onion",
+      "url": "https://www.hellofresh.com/recipes/tangy-steak-and-bell-pepper-lo-mein-68f10fe79a6dfb54e982cfa1",
+      "category": "Beef",
+      "difficulty": 2,
+      "prep_time": "30 min",
+      "surcharge": "$9.99/serving",
+      "tags": [
+        "Easy Cleanup",
+        "Kid Friendly"
+      ],
+      "nutrition": {
+        "Calories": "720 kcal",
+        "Fat": "25 g",
+        "Saturated Fat": "8 g",
+        "Carbohydrate": "80 g",
+        "Sugar": "24 g",
+        "Dietary Fiber": "4 g",
+        "Protein": "38 g",
+        "Cholesterol": "90 mg",
+        "Sodium": "2320 mg"
+      },
+      "ingredients": [
+        "Green Bell Pepper (1 unit)",
+        "Cornstarch (0.5 tablespoon)",
+        "Red Onion (1 unit)",
+        "Bavette Steak (10 ounce)",
+        "Chicken Stock Concentrate (1 unit)",
+        "Soy Sauce (1 tablespoon)",
+        "Sweet Soy Glaze (4 tablespoon)",
+        "Ketchup (1 unit)",
+        "Tomato (1 unit)",
         "Scallions (2 unit)",
         "Sriracha (1 teaspoon)",
-        "Hoisin Sauce (2 tablespoon)",
+        "Garlic Powder (1 teaspoon)",
         "Ramen Noodles (4.5 ounce)",
-        "Ginger (1 thumb)",
+        "Salt",
+        "Cooking Oil (2 teaspoon (tsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Soy",
+        "Wheat",
+        "Sesame"
+      ],
+      "rating": 0
+    },
+    {
+      "meal": "Parmesan Chive Organic Chicken & Potatoes",
+      "headline": "with Mixed Greens & Honey Dijon Dressing",
+      "url": "https://www.hellofresh.com/recipes/parmesan-chive-organic-chicken-and-potatoes-69f0ca934c854ae4e256b002",
+      "category": "Poultry",
+      "difficulty": 2,
+      "prep_time": "15 min",
+      "surcharge": "$6.99/serving",
+      "tags": [
+        "Easy Prep",
+        "Gluten-Free Friendly",
+        "Organic Protein",
+        "Quick",
+        "Sodium Smart"
+      ],
+      "nutrition": {
+        "Calories": "780 kcal",
+        "Fat": "43 g",
+        "Saturated Fat": "17 g",
+        "Carbohydrate": "50 g",
+        "Sugar": "10 g",
+        "Dietary Fiber": "4 g",
+        "Protein": "48 g",
+        "Cholesterol": "205 mg",
+        "Sodium": "690 mg"
+      },
+      "ingredients": [
+        "Cream Sauce Base (4 ounce)",
+        "Honey Dijon Dressing (1.5 ounce)",
+        "Mini Cucumber (1 unit)",
+        "Chives (0.25 ounce)",
+        "Parmesan Cheese (3 tablespoon)",
+        "Garlic Herb Butter (2 tablespoon)",
+        "Tomato (1 unit)",
+        "Mixed Greens (2 ounce)",
+        "Organic Chicken Cutlets (12 ounce)",
+        "Potatoes (5 unit)",
+        "Salt",
+        "Cooking Oil (2 teaspoon (tsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Milk",
+        "Eggs"
+      ],
+      "rating": 3.5
+    },
+    {
+      "meal": "Chicken Sausage Linguine Bolognese",
+      "headline": "with Zucchini & Parmesan",
+      "url": "https://www.hellofresh.com/recipes/chicken-sausage-linguine-bolognese-6917a6c6623e0c85b682cbb4",
+      "category": "Poultry",
+      "difficulty": 1,
+      "prep_time": "30 min",
+      "surcharge": "",
+      "tags": [
+        "Easy Prep",
+        "High Protein",
+        "Kid Friendly"
+      ],
+      "nutrition": {
+        "Calories": "810 kcal",
+        "Fat": "30 g",
+        "Saturated Fat": "10 g",
+        "Carbohydrate": "85 g",
+        "Sugar": "19 g",
+        "Dietary Fiber": "6 g",
+        "Protein": "42 g",
+        "Cholesterol": "135 mg",
+        "Sodium": "1730 mg"
+      },
+      "ingredients": [
+        "Sour Cream (1.5 tablespoon)",
+        "Italian Chicken Sausage Mix (9 ounce)",
+        "Zucchini (1 unit)",
+        "Crushed Tomatoes (1 unit)",
+        "Chicken Stock Concentrate (1 unit)",
+        "Italian Seasoning (1 tablespoon)",
+        "Linguine Pasta (6 ounce)",
+        "Parmesan Cheese (3 tablespoon)",
+        "Salt (2 teaspoon (tsp))",
+        "Sugar (1 teaspoon (tsp))",
+        "Olive Oil (1 tablespoon (tbsp))",
+        "Butter (0.5 tablespoon (tbsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Milk",
+        "Wheat"
+      ],
+      "rating": 3.5
+    },
+    {
+      "meal": "Cheesy Spinach, Tomato & Feta Panini",
+      "headline": "with Lemon-Oregano Potato Wedges & Garlic Dijonnaise",
+      "url": "https://www.hellofresh.com/recipes/cheesy-spinach-tomato-and-feta-panini-6875067b49312dd1756bb57c",
+      "category": "Veggie",
+      "difficulty": 2,
+      "prep_time": "30 min",
+      "surcharge": "",
+      "tags": [
+        "Veggie"
+      ],
+      "nutrition": {
+        "Calories": "920 kcal",
+        "Fat": "56 g",
+        "Saturated Fat": "21 g",
+        "Carbohydrate": "82 g",
+        "Sugar": "6 g",
+        "Dietary Fiber": "6 g",
+        "Protein": "24 g",
+        "Cholesterol": "110 mg",
+        "Sodium": "1320 mg"
+      },
+      "ingredients": [
+        "Feta Cheese (0.5 cup)",
+        "Cream Cheese (2 tablespoon)",
+        "Spinach (2.5 ounce)",
+        "Lemon (0.5 unit)",
+        "Mozzarella Cheese (0.5 cup)",
+        "Sourdough Bread (4 slice)",
+        "Mayonnaise (4 tablespoon)",
+        "Tomato (1 unit)",
+        "Garlic (1 clove)",
+        "Dried Oregano (1 teaspoon)",
+        "Dijon Mustard (2 teaspoon)",
+        "Potatoes (5 unit)",
+        "Salt",
+        "Sugar (0.25 teaspoon (tsp))",
+        "Cooking Oil (2 teaspoon (tsp))",
+        "Butter (2 tablespoon (tbsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Milk",
+        "Soy",
+        "Wheat",
+        "Eggs"
+      ],
+      "rating": 3.7
+    },
+    {
+      "meal": "Veggie Hariyali Spaghetti & Spinach-Herb Sauce",
+      "headline": "plus Peas, Parmesan & Ciabatta (Blender required!)",
+      "url": "https://www.hellofresh.com/recipes/veggie-hariyali-spaghetti-and-spinach-herb-sauce-6a83213e6a08324360c8cff2",
+      "category": "Veggie",
+      "difficulty": 3,
+      "prep_time": "30 min",
+      "surcharge": "",
+      "tags": [
+        "Easy Prep",
+        "Low Added Sugar",
+        "Sodium Smart",
+        "Veggie"
+      ],
+      "nutrition": {
+        "Calories": "810 kcal",
+        "Fat": "31 g",
+        "Saturated Fat": "16 g",
+        "Carbohydrate": "99 g",
+        "Sugar": "8 g",
+        "Dietary Fiber": "10 g",
+        "Protein": "26 g",
+        "Cholesterol": "65 mg",
+        "Sodium": "1130 mg"
+      },
+      "ingredients": [
+        "Garam Masala (1 teaspoon)",
+        "Ciabatta (1 unit)",
+        "Mint (0.25 ounce)",
+        "Spinach (5 ounce)",
+        "Peas (4 ounce)",
+        "Curry Powder (1 tablespoon)",
+        "Jalapeño (1 unit)",
+        "Parmesan Cheese (6 tablespoon)",
+        "Garlic (2 clove)",
+        "Spaghetti (6 ounce)",
+        "Cilantro (0.25 ounce)",
+        "Ginger Paste (1 ounce)",
+        "Salt (4 teaspoon (tsp))",
+        "Cooking Oil (2 teaspoon (tsp))",
+        "Butter (3 tablespoon (tbsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Soy",
+        "Wheat",
+        "Milk"
+      ],
+      "rating": 0
+    },
+    {
+      "meal": "Tunisian-Style Chickpea Stew",
+      "headline": "with Harissa Chili Oil & Za’atar-Spiced Pitas",
+      "url": "https://www.hellofresh.com/recipes/tunisian-style-chickpea-stew-68907898733506e6d59b23a8",
+      "category": "Veggie",
+      "difficulty": 1,
+      "prep_time": "35 min",
+      "surcharge": "",
+      "tags": [
+        "Easy Prep",
+        "Kid Friendly",
+        "Veggie"
+      ],
+      "nutrition": {
+        "Calories": "1060 kcal",
+        "Fat": "55 g",
+        "Saturated Fat": "7 g",
+        "Carbohydrate": "105 g",
+        "Sugar": "25 g",
+        "Dietary Fiber": "12 g",
+        "Protein": "22 g",
+        "Cholesterol": "0 mg",
+        "Sodium": "2680 mg"
+      },
+      "ingredients": [
+        "Chickpeas (1 unit)",
+        "Onion (1 unit)",
+        "Pitas (2 unit)",
+        "Crushed Tomatoes (1 unit)",
+        "Cumin (1 teaspoon)",
+        "Yogurt (2 tablespoon)",
+        "Sesame Seeds (1 tablespoon)",
+        "Smoked Paprika (1 teaspoon)",
+        "Mushroom Stock Concentrate (2 unit)",
+        "Harissa Powder (1 tablespoon)",
+        "Chili Flakes (1 teaspoon)",
+        "Garlic Powder (2 teaspoon)",
+        "Cilantro (0.25 ounce)",
+        "Za'atar Spice (1 tablespoon)",
+        "Salt (6 teaspoon (tsp))",
+        "Sugar (1 teaspoon (tsp))",
+        "Olive Oil (1 teaspoon (tsp))",
+        "Olive Oil (6 tablespoon (tbsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Sesame",
+        "Wheat",
+        "Milk"
+      ],
+      "rating": 3.3
+    },
+    {
+      "meal": "Gouda, Prosciutto & Fig Jam Sandwiches",
+      "headline": "with Tomato & Arugula",
+      "url": "https://www.hellofresh.com/recipes/gouda-prosciutto-and-fig-jam-sandwiches-663136909eb2c19a07b96770",
+      "category": "Pork",
+      "difficulty": 1,
+      "prep_time": "10 min",
+      "surcharge": "",
+      "tags": [
+        "Easy Prep",
+        "Quick"
+      ],
+      "nutrition": {
+        "Calories": "530 kcal",
+        "Fat": "25 g",
+        "Saturated Fat": "10 g",
+        "Carbohydrate": "53 g",
+        "Sugar": "13 g",
+        "Dietary Fiber": "2 g",
+        "Protein": "20 g",
+        "Cholesterol": "55 mg",
+        "Sodium": "1300 mg"
+      },
+      "ingredients": [
+        "Arugula (2 ounce)",
+        "Ciabatta (2 unit)",
+        "Fig Jam (1 unit)",
+        "Mayonnaise (2 tablespoon)",
+        "Gouda Cheese (2 slice)",
+        "Tomato (1 unit)",
+        "Prosciutto (2 ounce)",
+        "Chili Flakes (1 teaspoon)",
+        "Salt",
+        "Olive Oil (1 teaspoon (tsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Wheat",
+        "Soy",
+        "Eggs",
+        "Milk"
+      ],
+      "rating": 3.5
+    },
+    {
+      "meal": "Crispy Chickpea & Lentil Salad",
+      "headline": "Balances protein and fiber while limiting fat, sodium, and added sugar",
+      "url": "https://www.hellofresh.com/recipes/crispy-chickpea-and-lentil-salad-68dbec54d232ff05cfc526e3",
+      "category": "Veggie",
+      "difficulty": 2,
+      "prep_time": "30 min",
+      "surcharge": "",
+      "tags": [
+        "Gluten-Free Friendly",
+        "High Fiber",
+        "Low Added Sugar",
+        "Vegan"
+      ],
+      "nutrition": {
+        "Calories": "550 kcal",
+        "Fat": "15 g",
+        "Saturated Fat": "1.5 g",
+        "Carbohydrate": "74 g",
+        "Sugar": "13 g",
+        "Dietary Fiber": "17 g",
+        "Protein": "26 g",
+        "Cholesterol": "0 mg",
+        "Sodium": "850 mg"
+      },
+      "ingredients": [
+        "Chickpeas (1 unit)",
+        "Lemon (1 unit)",
+        "Mixed Greens (4 ounce)",
+        "Lentils (1 unit)",
+        "Italian Seasoning (1 tablespoon)",
+        "Mini Cucumber (1 unit)",
+        "Tomato (1 unit)",
+        "Garlic (2 clove)",
+        "Parsley (0.25 ounce)",
+        "Dill (0.25 ounce)",
+        "Shallot (1 unit)",
+        "Salt",
+        "Olive Oil (3 teaspoon (tsp))",
+        "Cooking Oil (1 teaspoon (tsp))",
+        "Black Pepper"
+      ],
+      "allergens": [],
+      "rating": 3
+    },
+    {
+      "meal": "Caramelized Shallot & Sweet Date Chicken",
+      "headline": "with Mashed Potatoes, Brussels Sprouts & Green Beans",
+      "url": "https://www.hellofresh.com/recipes/caramelized-shallot-and-sweet-date-chicken-689196ec733506e6d59b2804",
+      "category": "Poultry",
+      "difficulty": 2,
+      "prep_time": "35 min",
+      "surcharge": "",
+      "tags": [
+        "Gluten-Free Friendly",
+        "High Protein",
+        "Sodium Smart"
+      ],
+      "nutrition": {
+        "Calories": "820 kcal",
+        "Fat": "33 g",
+        "Saturated Fat": "13 g",
+        "Carbohydrate": "88 g",
+        "Sugar": "33 g",
+        "Dietary Fiber": "13 g",
+        "Protein": "51 g",
+        "Cholesterol": "170 mg",
+        "Sodium": "680 mg"
+      },
+      "ingredients": [
+        "Sour Cream (3 tablespoon)",
+        "Dates (1.5 ounce)",
+        "Green Beans (8 ounce)",
+        "Brussels Sprouts (8 ounce)",
+        "Chicken Stock Concentrate (1 unit)",
+        "White Wine Vinegar (5 teaspoon)",
+        "Dried Thyme (0.5 teaspoon)",
+        "Roasted Onion & Garlic Spread (1 ounce)",
+        "Chicken Cutlets (12 ounce)",
+        "Scallions (2 unit)",
+        "Dijon Mustard (2 teaspoon)",
+        "Potatoes (5 unit)",
+        "Shallot (1 unit)",
+        "Salt",
+        "Cooking Oil (4 teaspoon (tsp))",
+        "Butter (2 tablespoon (tbsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Milk"
+      ],
+      "rating": 3.5
+    },
+    {
+      "meal": "Turkey & Greek Salad Lettuce Wraps",
+      "headline": "topped with Feta",
+      "url": "https://www.hellofresh.com/recipes/turkey-greek-salad-lettuce-wraps-68503637600ad5b2e3ee7592",
+      "category": "Poultry",
+      "difficulty": 1,
+      "prep_time": "20 min",
+      "surcharge": "",
+      "tags": [
+        "Carb Conscious",
+        "High Protein",
+        "Low Added Sugar",
+        "Quick"
+      ],
+      "nutrition": {
+        "Calories": "470 kcal",
+        "Fat": "27 g",
+        "Saturated Fat": "9 g",
+        "Carbohydrate": "19 g",
+        "Sugar": "7 g",
+        "Dietary Fiber": "4 g",
+        "Protein": "34 g",
+        "Cholesterol": "125 mg",
+        "Sodium": "1300 mg"
+      },
+      "ingredients": [
+        "Baby Lettuce (1 unit)",
+        "Feta Cheese (0.5 cup)",
+        "Red Onion (1 unit)",
+        "Ground Turkey (10 ounce)",
+        "Soy Sauce (1 tablespoon)",
+        "Greek Vinaigrette (1.5 ounce)",
+        "Mini Cucumber (1 unit)",
+        "Tomato (1 unit)",
+        "Garlic (2 clove)",
+        "Turkish Spice Blend (1 tablespoon)",
+        "Salt",
+        "Cooking Oil (1 teaspoon (tsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Milk",
+        "Soy",
+        "Wheat",
+        "Eggs"
+      ],
+      "rating": 3.4
+    },
+    {
+      "meal": "Vegan Sweet & Savory Tofu Bowls",
+      "headline": "with Broccoli, Pickled Cucumber & Sesame Scallion Rice",
+      "url": "https://www.hellofresh.com/recipes/vegan-sweet-savory-tofu-bowls-6862541ac222605386c5d434",
+      "category": "Veggie",
+      "difficulty": 2,
+      "prep_time": "30 min",
+      "surcharge": "",
+      "tags": [
+        "High Fiber",
+        "Vegan"
+      ],
+      "nutrition": {
+        "Calories": "790 kcal",
+        "Fat": "24 g",
+        "Saturated Fat": "3.5 g",
+        "Carbohydrate": "111 g",
+        "Sugar": "32 g",
+        "Dietary Fiber": "7 g",
+        "Protein": "28 g",
+        "Cholesterol": "0 mg",
+        "Sodium": "1440 mg"
+      },
+      "ingredients": [
+        "Cornstarch (1 tablespoon)",
+        "Rice Wine Vinegar (5 teaspoon)",
+        "Tofu (1 unit)",
+        "Mini Cucumber (1 unit)",
+        "Sweet Soy Glaze (4 tablespoon)",
+        "Broccoli (1 unit)",
+        "Sesame Oil (0.5 tablespoon)",
+        "Scallions (2 unit)",
+        "Jasmine Rice (0.75 cup)",
+        "Sriracha (1 teaspoon)",
+        "Hoisin Sauce (2 tablespoon)",
+        "Salt",
+        "Sugar (0.5 teaspoon (tsp))",
+        "Cooking Oil (4 teaspoon (tsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Soy",
+        "Sesame",
+        "Wheat"
+      ],
+      "rating": 3.4
+    },
+    {
+      "meal": "Salsa Macha Chicken & Rice Bowls",
+      "headline": "with Fajita Veggies & Crema",
+      "url": "https://www.hellofresh.com/recipes/salsa-macha-chicken-and-rice-bowls-6a1de230e62d1005802a49a1",
+      "category": "Poultry",
+      "difficulty": 2,
+      "prep_time": "45 min",
+      "surcharge": "",
+      "tags": [
+        "Gluten-Free Friendly",
+        "High Protein",
+        "Low Added Sugar",
+        "Sodium Smart"
+      ],
+      "nutrition": {
+        "Calories": "730 kcal",
+        "Fat": "24 g",
+        "Saturated Fat": "6 g",
+        "Carbohydrate": "82 g",
+        "Sugar": "9 g",
+        "Dietary Fiber": "5 g",
+        "Protein": "42 g",
+        "Cholesterol": "120 mg",
+        "Sodium": "230 mg"
+      },
+      "ingredients": [
+        "Sour Cream (3 tablespoon)",
+        "Red Onion (1 unit)",
+        "White Wine Vinegar (5 teaspoon)",
+        "Ancho Chili Powder (1 teaspoon)",
+        "Long Green Pepper (1 unit)",
+        "Fajita Spice Blend (1 tablespoon)",
+        "Sesame Seeds (1 tablespoon)",
+        "Chicken Cutlets (10 ounce)",
+        "Mexican Spice Blend (1 tablespoon)",
+        "Jasmine Rice (0.75 cup)",
+        "Cilantro (0.25 ounce)",
+        "Hot Sauce (1 teaspoon)",
+        "Peanuts (0.5 ounce)",
+        "Salt",
+        "Sugar (0.5 teaspoon (tsp))",
+        "Cooking Oil (3 teaspoon (tsp))"
+      ],
+      "allergens": [
+        "Milk",
+        "Sesame",
+        "Peanuts"
+      ],
+      "rating": 3.1
+    },
+    {
+      "meal": "White Cheddar Crunch Beef Burgers",
+      "headline": "Now get 50% more protein per serving in this HelloFresh classic!",
+      "url": "https://www.hellofresh.com/recipes/white-cheddar-crunch-beef-burgers-692df10b1ca49f0d8bd38b63",
+      "category": "Beef",
+      "difficulty": 2,
+      "prep_time": "30 min",
+      "surcharge": "$0.99/serving",
+      "tags": [
+        "Kid Friendly"
+      ],
+      "nutrition": {
+        "Calories": "1170 kcal",
+        "Fat": "62 g",
+        "Saturated Fat": "22 g",
+        "Carbohydrate": "93 g",
+        "Sugar": "20 g",
+        "Dietary Fiber": "4 g",
+        "Protein": "59 g",
+        "Cholesterol": "175 mg",
+        "Sodium": "930 mg"
+      },
+      "ingredients": [
+        "Onion (1 unit)",
+        "White Cheddar Cheese (0.5 cup)",
+        "Ground Beef (15 ounce)",
+        "Smoky Mustard (2 ounce)",
+        "Brioche Buns (2 unit)",
+        "Crispy Fried Onions (1 unit)",
+        "Potatoes (5 unit)",
         "Salt",
         "Cooking Oil (1 tablespoon (tbsp))",
         "Black Pepper"
       ],
       "allergens": [
+        "Milk",
+        "Wheat"
+      ],
+      "rating": 3.5
+    },
+    {
+      "meal": "Orange Ginger Glazed Salmon Bowls",
+      "headline": "with White Rice, Roasted Sweet Potato & Pickled Cucumber Salad",
+      "url": "https://www.hellofresh.com/recipes/orange-ginger-glazed-salmon-bowls-6aff4aba7c4aac4b89b0155b",
+      "category": "",
+      "difficulty": 1,
+      "prep_time": "35 min",
+      "surcharge": "",
+      "tags": [
+        "Kid Friendly"
+      ],
+      "nutrition": {
+        "Calories": "1050 kcal",
+        "Fat": "42 g",
+        "Saturated Fat": "7 g",
+        "Carbohydrate": "122 g",
+        "Sugar": "39 g",
+        "Dietary Fiber": "7 g",
+        "Protein": "38 g",
+        "Cholesterol": "105 mg",
+        "Sodium": "1560 mg"
+      },
+      "ingredients": [
+        "Rice Wine Vinegar (5 teaspoon)",
+        "Sweet Potato (1 unit)",
+        "Spicy Mayo (4 tablespoon)",
+        "Mini Cucumber (1 unit)",
+        "Sweet Soy Glaze (4 tablespoon)",
+        "Sesame Seeds (1 tablespoon)",
+        "Scallions (2 unit)",
+        "Ginger Paste (1 ounce)",
+        "White Rice (0.75 cup)",
+        "Salmon (10 ounce)",
+        "Orange (1 unit)",
+        "Salt",
+        "Sugar (0.5 teaspoon (tsp))",
+        "Cooking Oil (3 teaspoon (tsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Eggs",
+        "Soy",
+        "Wheat",
+        "Sesame",
+        "Fish"
+      ],
+      "rating": 0
+    },
+    {
+      "meal": "One-Pan Steak Tacos with Mango Salsa",
+      "headline": "plus Red Onion, Jalapeño & Sour Cream",
+      "url": "https://www.hellofresh.com/recipes/one-pan-steak-tacos-with-mango-salsa-6890a3e5733506e6d59b23ee",
+      "category": "Beef",
+      "difficulty": 1,
+      "prep_time": "20 min",
+      "surcharge": "",
+      "tags": [
+        "Easy Cleanup",
+        "Easy Prep",
+        "High Protein",
+        "Kid Friendly",
+        "Quick"
+      ],
+      "nutrition": {
+        "Calories": "580 kcal",
+        "Fat": "23 g",
+        "Saturated Fat": "10 g",
+        "Carbohydrate": "57 g",
+        "Sugar": "18 g",
+        "Dietary Fiber": "2 g",
+        "Protein": "32 g",
+        "Cholesterol": "90 mg",
+        "Sodium": "1080 mg"
+      },
+      "ingredients": [
+        "Sour Cream (3 tablespoon)",
+        "Red Onion (1 unit)",
+        "Mango (4 ounce)",
+        "Ranch Steak (10 ounce)",
+        "Red Wine Vinegar (5 teaspoon)",
+        "Jalapeño (1 unit)",
+        "Tomato (1 unit)",
+        "Flour Tortillas (6 unit)",
+        "Mexican Spice Blend (1 tablespoon)",
+        "Salt",
+        "Cooking Oil (1 teaspoon (tsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Milk",
+        "Wheat",
+        "Soy"
+      ],
+      "rating": 3.4
+    },
+    {
+      "meal": "Umami Ginger Pork Bowls",
+      "headline": "with Pickled Cucumber & Sriracha Crema",
+      "url": "https://www.hellofresh.com/recipes/umami-ginger-pork-bowls-67042d0a966ea033d562f7e3",
+      "category": "Pork",
+      "difficulty": 1,
+      "prep_time": "20 min",
+      "surcharge": "",
+      "tags": [
+        "Easy Prep",
+        "Kid Friendly",
+        "Quick"
+      ],
+      "nutrition": {
+        "Calories": "950 kcal",
+        "Fat": "47 g",
+        "Saturated Fat": "16 g",
+        "Carbohydrate": "97 g",
+        "Sugar": "22 g",
+        "Dietary Fiber": "2 g",
+        "Protein": "31 g",
+        "Cholesterol": "160 mg",
+        "Sodium": "840 mg"
+      },
+      "ingredients": [
+        "Sour Cream (3 tablespoon)",
+        "White Wine Vinegar (5 teaspoon)",
+        "Red Cabbage and Carrot Mix (4 ounce)",
+        "Umami Ginger Sauce (8 tablespoon)",
+        "Sesame Seeds (1 tablespoon)",
+        "Ground Pork (10 ounce)",
+        "Scallions (2 unit)",
+        "Jasmine Rice (0.75 cup)",
+        "Sriracha (1 teaspoon)",
+        "Cucumber (1 unit)",
+        "Salt",
+        "Sugar (0.5 teaspoon (tsp))",
+        "Cooking Oil (2 teaspoon (tsp))",
+        "Butter (1 tablespoon (tbsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Milk",
+        "Soy",
+        "Wheat",
+        "Sesame"
+      ],
+      "rating": 3.4
+    },
+    {
+      "meal": "Peruvian Chili-Soy Steak Stir-Fry",
+      "headline": "with Garlic Herb Potato Wedges & Rice",
+      "url": "https://www.hellofresh.com/recipes/peruvian-chili-soy-steak-stir-fry-69ef5a9da9f41d81635556c9",
+      "category": "Beef",
+      "difficulty": 2,
+      "prep_time": "35 min",
+      "surcharge": "$9.99/serving",
+      "tags": [
+        "High Protein",
+        "Low Added Sugar"
+      ],
+      "nutrition": {
+        "Calories": "830 kcal",
+        "Fat": "32 g",
+        "Saturated Fat": "12 g",
+        "Carbohydrate": "96 g",
+        "Sugar": "5 g",
+        "Dietary Fiber": "5 g",
+        "Protein": "39 g",
+        "Cholesterol": "105 mg",
+        "Sodium": "1390 mg"
+      },
+      "ingredients": [
+        "Cornstarch (1 tablespoon)",
+        "Red Onion (0.5 unit)",
+        "Bavette Steak (10 ounce)",
+        "Jasmine Rice (0.5 cup)",
+        "Cumin (0.5 teaspoon)",
+        "Soy Sauce (2 tablespoon)",
+        "Red Wine Vinegar (5 teaspoon)",
+        "Tomato (1 unit)",
+        "Dried Oregano (1 teaspoon)",
+        "Sriracha (1 teaspoon)",
+        "Garlic Powder (1 teaspoon)",
+        "Potatoes (6 unit)",
+        "Cilantro (0.25 ounce)",
+        "Salt",
+        "Sugar (0.25 teaspoon (tsp))",
+        "Cooking Oil (1 tablespoon (tbsp))",
+        "Butter (1 tablespoon (tbsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Soy",
+        "Wheat",
+        "Milk"
+      ],
+      "rating": 3.5
+    },
+    {
+      "meal": "Moo Shu Pork Bowls",
+      "headline": "with Cabbage, Scallions & Buttery Rice",
+      "url": "https://www.hellofresh.com/recipes/moo-shu-pork-bowls-69a5ff8cb83c0c3e7ed54e49",
+      "category": "Pork",
+      "difficulty": 1,
+      "prep_time": "20 min",
+      "surcharge": "",
+      "tags": [
+        "Easy Prep",
+        "Quick"
+      ],
+      "nutrition": {
+        "Calories": "860 kcal",
+        "Fat": "36 g",
+        "Saturated Fat": "13 g",
+        "Carbohydrate": "97 g",
+        "Sugar": "29 g",
+        "Dietary Fiber": "3 g",
+        "Protein": "30 g",
+        "Cholesterol": "150 mg",
+        "Sodium": "1020 mg"
+      },
+      "ingredients": [
+        "Plum Furikake (1 unit)",
+        "Sweet Thai Chili Sauce (1 ounce)",
+        "Jasmine Rice (0.75 cup)",
+        "Sweet Soy Glaze (2.52 tablespoon)",
+        "Ground Pork (10 ounce)",
+        "Shredded Red Cabbage (4 ounce)",
+        "Lime (1 unit)",
+        "Scallions (2 unit)",
+        "Hoisin Sauce (2 tablespoon)",
+        "Salt",
+        "Sugar (0.5 teaspoon (tsp))",
+        "Cooking Oil (1 teaspoon (tsp))",
+        "Butter (1 tablespoon (tbsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Soy",
+        "Wheat",
+        "Eggs",
+        "Fish",
+        "Milk",
+        "Sesame"
+      ],
+      "rating": 3.6
+    },
+    {
+      "meal": "Crispy Tomatillo & Tomato Toasts",
+      "headline": "with Ancho Ranch Arugula, Creamy Guac & Feta",
+      "url": "https://www.hellofresh.com/recipes/crispy-tomatillo-and-tomato-toasts-6ab6c232b9216c55eae32d8a",
+      "category": "Veggie",
+      "difficulty": 3,
+      "prep_time": "25 min",
+      "surcharge": "",
+      "tags": [
+        "Easy Prep",
+        "Veggie"
+      ],
+      "nutrition": {
+        "Calories": "830 kcal",
+        "Fat": "35 g",
+        "Saturated Fat": "11 g",
+        "Carbohydrate": "106 g",
+        "Sugar": "12 g",
+        "Dietary Fiber": "6 g",
+        "Protein": "20 g",
+        "Cholesterol": "40 mg",
+        "Sodium": "1830 mg"
+      },
+      "ingredients": [
+        "Sour Cream (1.5 tablespoon)",
+        "Tomatillos (2 unit)",
+        "Feta Cheese (0.5 cup)",
+        "Arugula (2 ounce)",
+        "Panko Breadcrumbs (1 cup)",
+        "Ancho Chili Powder (1 teaspoon)",
+        "Sourdough Bread (4 slice)",
+        "Tempura Batter Mix (82 g)",
+        "Tomato (1 unit)",
+        "Guacamole (4 tablespoon)",
+        "Buttermilk Ranch Dressing (1.5 ounce)",
+        "Salt",
+        "Cooking Oil (1 tablespoon (tbsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Milk",
+        "Wheat",
+        "Soy",
+        "Eggs"
+      ],
+      "rating": 0
+    },
+    {
+      "meal": "Homestyle Turkey & Biscuit Pot Pie",
+      "headline": "with Carrots, Celery & Fresh Thyme",
+      "url": "https://www.hellofresh.com/recipes/homestyle-turkey-and-biscuit-pot-pie-66c378cf5cb721784e63693c",
+      "category": "Poultry",
+      "difficulty": 1,
+      "prep_time": "50 min",
+      "surcharge": "",
+      "tags": [
+        "Kid Friendly"
+      ],
+      "nutrition": {
+        "Calories": "810 kcal",
+        "Fat": "46 g",
+        "Saturated Fat": "20 g",
+        "Carbohydrate": "60 g",
+        "Sugar": "12 g",
+        "Dietary Fiber": "4 g",
+        "Protein": "35 g",
+        "Cholesterol": "155 mg",
+        "Sodium": "1360 mg"
+      },
+      "ingredients": [
+        "Thyme (0.125 ounce)",
+        "Ground Turkey (10 ounce)",
+        "Buttermilk Biscuits (6 ounce)",
+        "Carrot (6 ounce)",
+        "Onion (0.5 unit)",
+        "Cream Cheese (2 tablespoon)",
+        "Chicken Stock Concentrate (2 unit)",
+        "Garlic (1 clove)",
+        "Flour (2 tablespoon)",
+        "Celery (2.5 ounce)",
+        "Salt",
+        "Cooking Oil (2 teaspoon (tsp))",
+        "Butter (3 tablespoon (tbsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Wheat",
+        "Milk"
+      ],
+      "rating": 3.7
+    },
+    {
+      "meal": "Tangy Ginger Pork & Green Bean Bowls",
+      "headline": "with Rice, Crispy Wonton Strips & Spicy Mayo",
+      "url": "https://www.hellofresh.com/recipes/tangy-ginger-pork-and-green-bean-bowls-686d3c065ba155634794fdc2",
+      "category": "Pork",
+      "difficulty": 2,
+      "prep_time": "20 min",
+      "surcharge": "",
+      "tags": [
+        "Easy Prep",
+        "Quick"
+      ],
+      "nutrition": {
+        "Calories": "1010 kcal",
+        "Fat": "49 g",
+        "Saturated Fat": "15 g",
+        "Carbohydrate": "102 g",
+        "Sugar": "22 g",
+        "Dietary Fiber": "5 g",
+        "Protein": "32 g",
+        "Cholesterol": "165 mg",
+        "Sodium": "1330 mg"
+      },
+      "ingredients": [
+        "Ponzu Sauce (12 milliliters)",
+        "Rice Wine Vinegar (2.5 teaspoon)",
+        "Green Beans (8 ounce)",
+        "Spicy Mayo (4 tablespoon)",
+        "Umami Ginger Sauce (4 tablespoon)",
+        "Ground Pork (10 ounce)",
+        "Wonton Strips (1 unit)",
+        "Sriracha (1 teaspoon)",
+        "White Rice (0.75 cup)",
+        "Salt",
+        "Sugar (0.25 teaspoon (tsp))",
+        "Cooking Oil (2 teaspoon (tsp))",
+        "Butter (1 tablespoon (tbsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Fish",
+        "Soy",
+        "Wheat",
+        "Eggs",
+        "Milk"
+      ],
+      "rating": 3.4
+    },
+    {
+      "meal": "XL Vegetarian Three-Bean Chili Mac",
+      "headline": "2x the portions for family dinner or leftovers ",
+      "url": "https://www.hellofresh.com/recipes/xl-vegetarian-three-bean-chili-mac-6aa7fe5824258ceb6cef1200",
+      "category": "Veggie",
+      "difficulty": 2,
+      "prep_time": "40 min",
+      "surcharge": "$4.99/serving",
+      "tags": [
+        "Kid Friendly",
+        "New",
+        "Veggie"
+      ],
+      "nutrition": {
+        "Calories": "810 kcal",
+        "Fat": "25 g",
+        "Saturated Fat": "12 g",
+        "Carbohydrate": "107 g",
+        "Sugar": "16 g",
+        "Dietary Fiber": "13 g",
+        "Protein": "35 g",
+        "Cholesterol": "60 mg",
+        "Sodium": "1550 mg"
+      },
+      "ingredients": [
+        "Cheddar Cheese (1 cup)",
+        "Onion (1 unit)",
+        "Cavatappi Pasta (12 ounce)",
+        "Crushed Tomatoes (1 unit)",
+        "Long Green Pepper (1 unit)",
+        "Mozzarella Cheese (1.5 cup)",
+        "Three-Bean Blend (1 unit)",
+        "Carrot (9 ounce)",
+        "Scallions (2 unit)",
+        "Bell Pepper (1 unit)",
+        "Tex-Mex Paste (2 unit)",
+        "Southwest Spice Blend (2 tablespoon)",
+        "Salt",
+        "Cooking Oil (2 teaspoon (tsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Milk",
+        "Wheat"
+      ],
+      "rating": 0
+    },
+    {
+      "meal": "Prep & Bake Sweet Soy Glazed Chicken Grain Bowls",
+      "headline": "Includes recyclable aluminum tray",
+      "url": "https://www.hellofresh.com/recipes/sweet-soy-glazed-chicken-grain-bowls-6a6cda0bda9bb148d3631256",
+      "category": "Poultry",
+      "difficulty": 1,
+      "prep_time": "30 min",
+      "surcharge": "",
+      "tags": [
+        "Easy Prep",
+        "High Protein"
+      ],
+      "nutrition": {
+        "Calories": "780 kcal",
+        "Fat": "25 g",
+        "Saturated Fat": "5 g",
+        "Carbohydrate": "85 g",
+        "Sugar": "30 g",
+        "Dietary Fiber": "5 g",
+        "Protein": "46 g",
+        "Cholesterol": "125 mg",
+        "Sodium": "1400 mg"
+      },
+      "ingredients": [
+        "Plum Jam (1 unit)",
+        "Rice Wine Vinegar (5 teaspoon)",
+        "Oven-Ready Tray (1 unit)",
+        "Mini Cucumber (1 unit)",
+        "Sweet Soy Glaze (4 tablespoon)",
+        "Wonton Strips (1 unit)",
+        "Chicken Cutlets (12 ounce)",
+        "Coleslaw Mix (4 ounce)",
+        "Dijon Mustard (2 teaspoon)",
+        "Microwavable Grain Blend (1 unit)",
+        "Salt",
+        "Olive Oil (2 tablespoon (tbsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Sesame",
         "Soy",
         "Wheat"
       ],
-      "rating": 3.6
+      "rating": 3.3
+    },
+    {
+      "meal": "Prep & Bake Crispy Thai Chicken Salad",
+      "headline": "Includes recyclable aluminum tray",
+      "url": "https://www.hellofresh.com/recipes/crispy-thai-chicken-salad-68d655cb9ed4d6794189f4cf",
+      "category": "Poultry",
+      "difficulty": 1,
+      "prep_time": "25 min",
+      "surcharge": "",
+      "tags": [
+        "Carb Conscious",
+        "Easy Prep",
+        "High Protein"
+      ],
+      "nutrition": {
+        "Calories": "610 kcal",
+        "Fat": "29 g",
+        "Saturated Fat": "7 g",
+        "Carbohydrate": "39 g",
+        "Sugar": "14 g",
+        "Dietary Fiber": "4 g",
+        "Protein": "43 g",
+        "Cholesterol": "125 mg",
+        "Sodium": "750 mg"
+      },
+      "ingredients": [
+        "Shredded Carrots (4 ounce)",
+        "Sweet Thai Chili Sauce (0.5 ounce)",
+        "Sesame Dressing (1.5 ounce)",
+        "Oven-Ready Tray (1 unit)",
+        "Mixed Greens (4 ounce)",
+        "Grape Tomatoes (4 ounce)",
+        "Chicken Cutlets (12 ounce)",
+        "Panko Breadcrumbs (0.25 cup)",
+        "Crispy Fried Onions (1 unit)",
+        "Wonton Strips (1 unit)",
+        "Garlic Powder (1 teaspoon)",
+        "Salt",
+        "Olive Oil (1 tablespoon (tbsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Sesame",
+        "Soy",
+        "Wheat"
+      ],
+      "rating": 3.2
+    },
+    {
+      "meal": "Prep & Bake Tex-Mex Potato & Egg Breakfast Tacos",
+      "headline": "Includes recyclable aluminum tray",
+      "url": "https://www.hellofresh.com/recipes/tex-mex-potato-and-egg-breakfast-tacos-6a5fd9104083d006ad1b16f9",
+      "category": "Veggie",
+      "difficulty": 2,
+      "prep_time": "30 min",
+      "surcharge": "",
+      "tags": [
+        "Easy Cleanup",
+        "Easy Prep",
+        "New",
+        "Veggie"
+      ],
+      "nutrition": {
+        "Calories": "1020 kcal",
+        "Fat": "40 g",
+        "Saturated Fat": "18 g",
+        "Carbohydrate": "117 g",
+        "Sugar": "10 g",
+        "Dietary Fiber": "14 g",
+        "Protein": "42 g",
+        "Cholesterol": "240 mg",
+        "Sodium": "2360 mg"
+      },
+      "ingredients": [
+        "Refried Black Beans (16 ounce)",
+        "Eggs (2 unit)",
+        "Oven-Ready Tray (1 unit)",
+        "Fresh Red Salsa (4 ounce)",
+        "Flour Tortillas (6 unit)",
+        "Potatoes (5 unit)",
+        "Southwest Spice Blend (1 tablespoon)",
+        "Mexican Cheese Blend (1 cup)",
+        "Salt",
+        "Olive Oil (2 teaspoon (tsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Eggs",
+        "Wheat",
+        "Soy",
+        "Milk"
+      ],
+      "rating": 0
+    },
+    {
+      "meal": "Pepperoni & Caramelized Onion Pitza Bar",
+      "headline": "Build your way to the perfect plate",
+      "url": "https://www.hellofresh.com/recipes/pepperoni-and-caramelized-onion-pitza-bar-68d65941681e58ed6e5b4621",
+      "category": "Pork",
+      "difficulty": 1,
+      "prep_time": "25 min",
+      "surcharge": "",
+      "tags": [
+        "Kid Friendly"
+      ],
+      "nutrition": {
+        "Calories": "1180 kcal",
+        "Fat": "57 g",
+        "Saturated Fat": "19 g",
+        "Carbohydrate": "115 g",
+        "Sugar": "24 g",
+        "Dietary Fiber": "10 g",
+        "Protein": "38 g",
+        "Cholesterol": "100 mg",
+        "Sodium": "2870 mg"
+      },
+      "ingredients": [
+        "Carrot (6 ounce)",
+        "Onion (1 unit)",
+        "Pitas (4 unit)",
+        "Long Green Pepper (1 unit)",
+        "Mozzarella Cheese (1 cup)",
+        "Pepperoni (3.5 ounce)",
+        "Chili Flakes (1 teaspoon)",
+        "Buttermilk Ranch Dressing (1.5 ounce)",
+        "Garlic Powder (2 teaspoon)",
+        "Marinara Sauce (5 ounce)",
+        "Salt",
+        "Sugar (1 teaspoon (tsp))",
+        "Cooking Oil (3 teaspoon (tsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Sesame",
+        "Wheat",
+        "Milk",
+        "Eggs"
+      ],
+      "rating": 3.7
     },
     {
       "meal": "Roasted Half Chicken with Cherry Sauce",
@@ -424,1712 +1838,145 @@
         "Soy",
         "Wheat"
       ],
-      "rating": 0
+      "rating": 3.5
     },
     {
-      "meal": "Louisiana-Style Shrimp Étouffée",
-      "headline": "with Rice & Scallions",
-      "url": "https://www.hellofresh.com/recipes/louisiana-style-shrimp-etouffee-6a39934f593a398866c98540",
-      "category": "Seafood",
-      "difficulty": 3,
-      "prep_time": "45 min",
-      "surcharge": "$6.99/serving",
-      "tags": [],
-      "nutrition": {
-        "Calories": "690 kcal",
-        "Fat": "19 g",
-        "Saturated Fat": "8 g",
-        "Carbohydrate": "94 g",
-        "Sugar": "12 g",
-        "Dietary Fiber": "4 g",
-        "Protein": "27 g",
-        "Cholesterol": "250 mg",
-        "Sodium": "1980 mg"
-      },
-      "ingredients": [
-        "Green Bell Pepper (1 unit)",
-        "Veggie Stock Concentrate (1 unit)",
-        "Seafood Stock Concentrate (2 unit)",
-        "Tomato Paste (1 unit)",
-        "Jasmine Rice (0.75 cup)",
-        "Lemon (1 unit)",
-        "Shrimp (10 ounce)",
-        "Cajun Spice Blend (1 tablespoon)",
-        "Tomato (1 unit)",
-        "Worcestershire Sauce (1 tablespoon)",
-        "Scallions (4 unit)",
-        "Flour (2 tablespoon)",
-        "Garlic Powder (1 teaspoon)",
-        "Celery (2.5 ounce)",
-        "Black Pepper",
-        "Salt",
-        "Sugar (0.5 teaspoon (tsp))",
-        "Cooking Oil (2 teaspoon (tsp))",
-        "Butter (2 tablespoon (tbsp))"
-      ],
-      "allergens": [
-        "Fish",
-        "Shellfish",
-        "Wheat",
-        "Milk"
-      ],
-      "rating": 3.7
-    },
-    {
-      "meal": "Honey-Sesame Shrimp & Wonton Salad",
-      "headline": "with Cucumber, Carrots, Peanuts & Scallions",
-      "url": "https://www.hellofresh.com/recipes/honey-sesame-shrimp-wonton-salad-68761d9449312dd1756bb698",
-      "category": "Seafood",
-      "difficulty": 1,
-      "prep_time": "15 min",
-      "surcharge": "",
-      "tags": [
-        "Carb Conscious",
-        "Easy Cleanup",
-        "Easy Prep",
-        "High Fiber",
-        "Quick"
-      ],
-      "nutrition": {
-        "Calories": "510 kcal",
-        "Fat": "29 g",
-        "Saturated Fat": "4.5 g",
-        "Carbohydrate": "39 g",
-        "Sugar": "21 g",
-        "Dietary Fiber": "6 g",
-        "Protein": "25 g",
-        "Cholesterol": "220 mg",
-        "Sodium": "1570 mg"
-      },
-      "ingredients": [
-        "Baby Lettuce (1 unit)",
-        "Shredded Carrots (4 ounce)",
-        "Sesame Dressing (3 ounce)",
-        "Shrimp (10 ounce)",
-        "Mini Cucumber (1 unit)",
-        "Honey (2 teaspoon)",
-        "Wonton Strips (1 unit)",
-        "Scallions (2 unit)",
-        "Peanuts (0.5 ounce)",
-        "Salt",
-        "Cooking Oil (2 teaspoon (tsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Sesame",
-        "Soy",
-        "Wheat",
-        "Shellfish",
-        "Peanuts"
-      ],
-      "rating": 3.1
-    },
-    {
-      "meal": "Sweet Soy Duck Confit Tacos",
-      "headline": "with Mandarin-Lime Slaw, Chili Crisp Cucumbers & Peanuts",
-      "url": "https://www.hellofresh.com/recipes/sweet-soy-duck-confit-tacos-6a1d76af56363d596eb65905",
+      "meal": "Chicken Sausage, Date & Goat Cheese Focaccia",
+      "headline": "Make Your Own Focaccia! plus Balsamic Spinach Salad",
+      "url": "https://www.hellofresh.com/recipes/chicken-sausage-date-and-goat-cheese-focaccia-6a95fa5371b095d5fbaf14ce",
       "category": "Poultry",
-      "difficulty": 1,
-      "prep_time": "20 min",
-      "surcharge": "$9.99/serving",
-      "tags": [
-        "Easy Cleanup",
-        "Easy Prep",
-        "Quick"
-      ],
-      "nutrition": {
-        "Calories": "1580 kcal",
-        "Fat": "109 g",
-        "Saturated Fat": "27 g",
-        "Carbohydrate": "89 g",
-        "Sugar": "38 g",
-        "Dietary Fiber": "5 g",
-        "Protein": "46 g",
-        "Cholesterol": "215 mg",
-        "Sodium": "2770 mg"
-      },
-      "ingredients": [
-        "Ponzu Sauce (12 milliliters)",
-        "Mandarin Orange Slices (4 ounce)",
-        "Mini Cucumber (3 unit)",
-        "Sweet Soy Glaze (4 tablespoon)",
-        "Mayonnaise (4 tablespoon)",
-        "Garlic-Ginger Scallion Paste (2 ounce)",
-        "Lime (1 unit)",
-        "Flour Tortillas (6 unit)",
-        "Crispy Fried Onions (1 unit)",
-        "Duck Confit (14 ounce)",
-        "Coleslaw Mix (4 ounce)",
-        "Chili Crisp (1 unit)",
-        "Cilantro (0.25 ounce)",
-        "Peanuts (0.5 ounce)",
-        "Salt",
-        "Sugar (1.5 teaspoon (tsp))",
-        "Cooking Oil (2 teaspoon (tsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Fish",
-        "Soy",
-        "Wheat",
-        "Sesame",
-        "Eggs",
-        "Peanuts"
-      ],
-      "rating": 3.6
-    },
-    {
-      "meal": "Shrimp & Bavette Steak with Tomato-Anchovy Sauce",
-      "headline": "plus Asparagus & Ricotta Olive Bruschetta",
-      "url": "https://www.hellofresh.com/recipes/shrimp-and-bavette-steak-with-tomato-anchovy-sauce-6a831fc5e487134be04a792b",
-      "category": "Seafood",
       "difficulty": 3,
-      "prep_time": "45 min",
-      "surcharge": "$12.99/serving",
+      "prep_time": "3 min",
+      "surcharge": "",
       "tags": [
         "New"
       ],
       "nutrition": {
-        "Calories": "970 kcal",
-        "Fat": "62 g",
-        "Saturated Fat": "24 g",
-        "Carbohydrate": "43 g",
-        "Sugar": "17 g",
-        "Dietary Fiber": "6 g",
-        "Protein": "57 g",
-        "Cholesterol": "385 mg",
-        "Sodium": "1710 mg"
-      },
-      "ingredients": [
-        "Heirloom Grape Tomatoes (4 ounce)",
-        "Bavette Steak (10 ounce)",
-        "Shrimp (10 ounce)",
-        "Ricotta Cheese (4 ounce)",
-        "Asparagus (8 ounce)",
-        "Garlic Herb Butter (2 tablespoon)",
-        "Anchovy Paste (8 g)",
-        "Chili Flakes (1 teaspoon)",
-        "Garlic (3 clove)",
-        "Parsley (0.25 ounce)",
-        "Balsamic Glaze (5 teaspoon)",
-        "Demi-Baguette (1 unit)",
-        "Shallot (1 unit)",
-        "Green Olives (1 unit)",
-        "Salt",
-        "Olive Oil (5 teaspoon (tsp))",
-        "Cooking Oil (1 teaspoon (tsp))",
-        "Butter (1 tablespoon (tbsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Shellfish",
-        "Milk",
-        "Fish",
-        "Soy",
-        "Wheat"
-      ],
-      "rating": 0
-    },
-    {
-      "meal": "Bavette Steak Fajitas with Guacamole",
-      "headline": "plus Cilantro Lime Rice, Refried Beans & Pickled Jalapeño",
-      "url": "https://www.hellofresh.com/recipes/bavette-steak-fajitas-with-guacamole-6863b3b66c81f96af060398f",
-      "category": "Beef",
-      "difficulty": 3,
-      "prep_time": "35 min",
-      "surcharge": "$9.99/serving",
-      "tags": [
-        "Kid Friendly"
-      ],
-      "nutrition": {
-        "Calories": "1360 kcal",
-        "Fat": "54 g",
-        "Saturated Fat": "20 g",
-        "Carbohydrate": "160 g",
-        "Sugar": "13 g",
-        "Dietary Fiber": "15 g",
-        "Protein": "53 g",
-        "Cholesterol": "120 mg",
-        "Sodium": "2100 mg"
-      },
-      "ingredients": [
-        "Sour Cream (3 tablespoon)",
-        "Refried Black Beans (16 ounce)",
-        "Onion (1 unit)",
-        "Bavette Steak (10 ounce)",
-        "Savory Paprika Blend (1 tablespoon)",
-        "Chicken Stock Concentrate (1 unit)",
-        "Turmeric (0.25 teaspoon)",
-        "Jalapeño (1 unit)",
-        "Lime (2 unit)",
-        "Flour Tortillas (6 unit)",
-        "Guacamole (4 tablespoon)",
-        "Bell Pepper (1 unit)",
-        "Jasmine Rice (0.75 cup)",
-        "Cilantro (0.25 ounce)",
-        "Salt",
-        "Sugar (0.5 teaspoon (tsp))",
-        "Cooking Oil (3 teaspoon (tsp))",
-        "Butter (1 tablespoon (tbsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Milk",
-        "Wheat",
-        "Soy"
-      ],
-      "rating": 3.4
-    },
-    {
-      "meal": "Romesco Organic Chicken & Pearl Couscous",
-      "headline": "with Asparagus, Grape Tomatoes & Almonds",
-      "url": "https://www.hellofresh.com/recipes/romesco-organic-chicken-and-pearl-couscous-69f0d08c299d7945555eb993",
-      "category": "Poultry",
-      "difficulty": 1,
-      "prep_time": "20 min",
-      "surcharge": "$3.99/serving",
-      "tags": [
-        "Easy Prep",
-        "High Fiber",
-        "Low Added Sugar",
-        "Organic Protein",
-        "Quick"
-      ],
-      "nutrition": {
-        "Calories": "680 kcal",
-        "Fat": "28 g",
-        "Saturated Fat": "3.5 g",
-        "Carbohydrate": "56 g",
-        "Sugar": "7 g",
-        "Dietary Fiber": "7 g",
-        "Protein": "51 g",
-        "Cholesterol": "125 mg",
-        "Sodium": "720 mg"
-      },
-      "ingredients": [
-        "Romesco Sauce (6 tablespoon)",
-        "Savory Paprika Blend (1 tablespoon)",
-        "Chicken Stock Concentrate (1 unit)",
-        "Asparagus (8 ounce)",
-        "Grape Tomatoes (4 ounce)",
-        "Scallions (2 unit)",
-        "Organic Chicken Cutlets (12 ounce)",
-        "Pearl Couscous (0.75 cup)",
-        "Sliced Almonds (0.5 ounce)",
-        "Salt",
-        "Olive Oil (1 teaspoon (tsp))",
-        "Cooking Oil (1 teaspoon (tsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Wheat",
-        "Tree Nuts"
-      ],
-      "rating": 3.4
-    },
-    {
-      "meal": "Warm Lentil, Carrot & Feta Salad",
-      "headline": "with Arugula, Cucumbers, Fig Vinaigrette & Garlic Bread",
-      "url": "https://www.hellofresh.com/recipes/warm-lentil-carrot-and-feta-salad-691c8f071d103273ffd56215",
-      "category": "Veggie",
-      "difficulty": 2,
-      "prep_time": "35 min",
-      "surcharge": "",
-      "tags": [
-        "High Fiber",
-        "Veggie"
-      ],
-      "nutrition": {
-        "Calories": "730 kcal",
-        "Fat": "38 g",
-        "Saturated Fat": "14 g",
-        "Carbohydrate": "74 g",
-        "Sugar": "22 g",
-        "Dietary Fiber": "14 g",
-        "Protein": "20 g",
-        "Cholesterol": "55 mg",
-        "Sodium": "970 mg"
-      },
-      "ingredients": [
-        "Feta Cheese (0.5 cup)",
-        "Arugula (2 ounce)",
-        "White Wine Vinegar (5 teaspoon)",
-        "Lentils (1 unit)",
-        "Fig Jam (1 unit)",
-        "Mini Cucumber (2 unit)",
-        "Garlic (2 clove)",
-        "Carrot (9 ounce)",
-        "Parsley (0.25 ounce)",
-        "Dijon Mustard (2 teaspoon)",
-        "Demi-Baguette (1 unit)",
-        "Shallot (1 unit)",
-        "Salt",
-        "Olive Oil (2 tablespoon (tbsp))",
-        "Cooking Oil (2 teaspoon (tsp))",
-        "Butter (2 tablespoon (tbsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Milk",
-        "Soy",
-        "Wheat"
-      ],
-      "rating": 3.6
-    },
-    {
-      "meal": "Lentil Stew & Red Pepper Goat Cheese Toasts",
-      "headline": "with Potatoes, Carrots & Fresh Parsley",
-      "url": "https://www.hellofresh.com/recipes/lentil-stew-and-red-pepper-goat-cheese-toasts-6a29d2b991ca82626cee2e41",
-      "category": "Veggie",
-      "difficulty": 2,
-      "prep_time": "40 min",
-      "surcharge": "",
-      "tags": [
-        "High Fiber",
-        "Low Added Sugar",
-        "Veggie"
-      ],
-      "nutrition": {
-        "Calories": "670 kcal",
-        "Fat": "17 g",
-        "Saturated Fat": "5 g",
-        "Carbohydrate": "99 g",
-        "Sugar": "14 g",
-        "Dietary Fiber": "15 g",
-        "Protein": "26 g",
-        "Cholesterol": "20 mg",
-        "Sodium": "1510 mg"
-      },
-      "ingredients": [
-        "Veggie Stock Concentrate (1 unit)",
-        "Ciabatta (1 unit)",
-        "Tomato Paste (1 unit)",
-        "Carrot (6 ounce)",
-        "Onion (1 unit)",
-        "Savory Paprika Blend (1 tablespoon)",
-        "Red Potatoes (12 ounce)",
-        "Lentils (1 unit)",
-        "Garlic (2 clove)",
-        "Parsley (0.25 ounce)",
-        "Bell Pepper (1 unit)",
-        "Goat Cheese (2 ounce)",
-        "Salt (3 teaspoon (tsp))",
-        "Olive Oil (4 teaspoon (tsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Soy",
-        "Wheat",
-        "Milk"
-      ],
-      "rating": 3.4
-    },
-    {
-      "meal": "Butternut Squash Agnolotti",
-      "headline": "with Garlic Cream Sauce & Roasted Bell Pepper",
-      "url": "https://www.hellofresh.com/recipes/butternut-squash-agnolotti-68d659b5681e58ed6e5b495e",
-      "category": "Veggie",
-      "difficulty": 2,
-      "prep_time": "35 min",
-      "surcharge": "",
-      "tags": [
-        "Easy Prep",
-        "Kid Friendly",
-        "Sodium Smart",
-        "Veggie"
-      ],
-      "nutrition": {
-        "Calories": "570 kcal",
-        "Fat": "32 g",
-        "Saturated Fat": "13 g",
-        "Carbohydrate": "54 g",
-        "Sugar": "5 g",
-        "Dietary Fiber": "3 g",
-        "Protein": "16 g",
-        "Cholesterol": "85 mg",
-        "Sodium": "620 mg"
-      },
-      "ingredients": [
-        "Veggie Stock Concentrate (1 unit)",
-        "Sour Cream (1.5 tablespoon)",
-        "Cream Cheese (2 tablespoon)",
-        "Parmesan Cheese (3 tablespoon)",
-        "Garlic (1 clove)",
-        "Scallions (2 unit)",
-        "Butternut Squash Agnolotti (9 ounce)",
-        "Bell Pepper (1 unit)",
-        "Salt",
-        "Olive Oil (3 teaspoon (tsp))",
-        "Cooking Oil (2 teaspoon (tsp))",
-        "Butter (1 tablespoon (tbsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Milk",
-        "Eggs",
-        "Wheat"
-      ],
-      "rating": 3.5
-    },
-    {
-      "meal": "Pork Meatloaf Parm",
-      "headline": "over Spaghetti Marinara",
-      "url": "https://www.hellofresh.com/recipes/pork-meatloaf-parm-67854cad29a6fb95e15c1d3d",
-      "category": "Pork",
-      "difficulty": 1,
-      "prep_time": "35 min",
-      "surcharge": "",
-      "tags": [
-        "Easy Prep",
-        "High Protein",
-        "Kid Friendly"
-      ],
-      "nutrition": {
-        "Calories": "1100 kcal",
-        "Fat": "56 g",
-        "Saturated Fat": "19 g",
-        "Carbohydrate": "92 g",
-        "Sugar": "20 g",
-        "Dietary Fiber": "5 g",
-        "Protein": "45 g",
-        "Cholesterol": "175 mg",
-        "Sodium": "1600 mg"
-      },
-      "ingredients": [
-        "Veggie Stock Concentrate (2 unit)",
-        "Tomato Paste (1 unit)",
-        "Mozzarella Cheese (0.5 cup)",
-        "Parmesan Cheese (3 tablespoon)",
-        "Ground Pork (10 ounce)",
-        "Panko Breadcrumbs (0.25 cup)",
-        "Tuscan Heat Spice (1 tablespoon)",
-        "Spaghetti (6 ounce)",
-        "Marinara Sauce (5 ounce)",
-        "Salt (4 teaspoon (tsp))",
-        "Sugar (1.5 teaspoon (tsp))",
-        "Olive Oil (4 teaspoon (tsp))",
-        "Cooking Oil (1 teaspoon (tsp))",
-        "Butter (1 tablespoon (tbsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Milk",
-        "Wheat"
-      ],
-      "rating": 3.4
-    },
-    {
-      "meal": "One-Pan Rajas Quesadillas",
-      "headline": "with Salsa Fresca, Southwest Crema & Guacamole",
-      "url": "https://www.hellofresh.com/recipes/one-pan-rajas-quesadillas-68d590b7681e58ed6e5afd57",
-      "category": "Veggie",
-      "difficulty": 1,
-      "prep_time": "30 min",
-      "surcharge": "",
-      "tags": [
-        "High Fiber",
-        "Kid Friendly",
-        "Low Added Sugar",
-        "Veggie"
-      ],
-      "nutrition": {
-        "Calories": "620 kcal",
-        "Fat": "38 g",
-        "Saturated Fat": "18 g",
-        "Carbohydrate": "54 g",
-        "Sugar": "12 g",
-        "Dietary Fiber": "6 g",
-        "Protein": "21 g",
-        "Cholesterol": "65 mg",
-        "Sodium": "910 mg"
-      },
-      "ingredients": [
-        "Flour Tortillas (2 unit)",
-        "Sour Cream (3 tablespoon)",
-        "Red Onion (1 unit)",
-        "Pepper Jack Cheese (0.5 cup)",
-        "Long Green Pepper (1 unit)",
-        "Tomato (2 unit)",
-        "Lime (1 unit)",
-        "Guacamole (4 tablespoon)",
-        "Southwest Spice Blend (1 tablespoon)",
-        "Cilantro (0.25 ounce)",
-        "Mexican Cheese Blend (0.5 cup)",
-        "Salt",
-        "Olive Oil (2 teaspoon (tsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Wheat",
-        "Soy",
-        "Milk"
-      ],
-      "rating": 3.6
-    },
-    {
-      "meal": "One-Pot Creamy Lemon-Dill Chicken Soup",
-      "headline": "with Couscous & Scallions",
-      "url": "https://www.hellofresh.com/recipes/one-pot-creamy-lemon-dill-chicken-soup-6509a4aa800a93f3a84c4e17",
-      "category": "Poultry",
-      "difficulty": 1,
-      "prep_time": "35 min",
-      "surcharge": "",
-      "tags": [
-        "Easy Cleanup",
-        "High Protein",
-        "Kid Friendly",
-        "Low Added Sugar"
-      ],
-      "nutrition": {
-        "Calories": "570 kcal",
-        "Fat": "18 g",
-        "Saturated Fat": "6 g",
-        "Carbohydrate": "56 g",
-        "Sugar": "7 g",
-        "Dietary Fiber": "5 g",
-        "Protein": "47 g",
-        "Cholesterol": "150 mg",
-        "Sodium": "1420 mg"
-      },
-      "ingredients": [
-        "Carrot (3 ounce)",
-        "Crème Fraîche (4 tablespoon)",
-        "Chicken Stock Concentrate (3 unit)",
-        "Lemon (1 unit)",
-        "Chicken Cutlets (12 ounce)",
-        "Garlic (1 clove)",
-        "Scallions (2 unit)",
-        "Dill (0.25 ounce)",
-        "Pearl Couscous (0.75 cup)",
-        "Celery (2.5 ounce)",
-        "Salt (4 teaspoon (tsp))",
-        "Cooking Oil (1 teaspoon (tsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Milk",
-        "Wheat"
-      ],
-      "rating": 3.6
-    },
-    {
-      "meal": "Mexican-Style Chicken Tacos de Canasta",
-      "headline": "with Smoky Chili Sauce, Pico de Gallo, Sour Cream & Lime",
-      "url": "https://www.hellofresh.com/recipes/mexican-style-chicken-tacos-de-canasta-68d654f1d232ff05cfc477fa",
-      "category": "Poultry",
-      "difficulty": 2,
-      "prep_time": "30 min",
-      "surcharge": "",
-      "tags": [
-        "Easy Cleanup",
-        "Kid Friendly"
-      ],
-      "nutrition": {
-        "Calories": "730 kcal",
-        "Fat": "35 g",
-        "Saturated Fat": "14 g",
-        "Carbohydrate": "52 g",
-        "Sugar": "11 g",
-        "Dietary Fiber": "2 g",
-        "Protein": "46 g",
-        "Cholesterol": "140 mg",
-        "Sodium": "1690 mg"
-      },
-      "ingredients": [
-        "Sour Cream (1.5 tablespoon)",
-        "Chopped Chicken Breast (10 ounce)",
-        "Tomato Paste (1 unit)",
-        "Tomato (1 unit)",
-        "Lime (1 unit)",
-        "Flour Tortillas (6 unit)",
-        "Garlic (2 clove)",
-        "Scallions (2 unit)",
-        "Tex-Mex Paste (1 unit)",
-        "Mexican Cheese Blend (0.5 cup)",
-        "Salt",
-        "Sugar (0.12 teaspoon (tsp))",
-        "Olive Oil (1 teaspoon (tsp))",
-        "Cooking Oil (3 teaspoon (tsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Milk",
-        "Wheat",
-        "Soy"
-      ],
-      "rating": 0
-    },
-    {
-      "meal": "Falafel & Lemony Kale Quinoa Salad",
-      "headline": "with Feta, Dried Cherries, Almonds & Shawarma Sauce",
-      "url": "https://www.hellofresh.com/recipes/falafel-and-lemony-kale-quinoa-salad-6a335c0d4e4b173945bba511",
-      "category": "Veggie",
-      "difficulty": 1,
-      "prep_time": "25 min",
-      "surcharge": "",
-      "tags": [
-        "Easy Prep",
-        "Gluten-Free Friendly",
-        "Veggie"
-      ],
-      "nutrition": {
-        "Calories": "820 kcal",
-        "Fat": "46 g",
-        "Saturated Fat": "10 g",
-        "Carbohydrate": "85 g",
-        "Sugar": "17 g",
-        "Dietary Fiber": "18 g",
-        "Protein": "20 g",
-        "Cholesterol": "35 mg",
-        "Sodium": "890 mg"
-      },
-      "ingredients": [
-        "Falafel (10 unit)",
-        "Quinoa (0.5 cup)",
-        "Feta Cheese (0.5 cup)",
-        "Kale (4 ounce)",
-        "Lemon (1 unit)",
-        "Shawarma Spice Blend (0.5 tablespoon)",
-        "Mayonnaise (2 tablespoon)",
-        "Dried Cherries (1 ounce)",
-        "Shallot (1 unit)",
-        "Sliced Almonds (0.5 ounce)",
-        "Salt",
-        "Sugar (0.5 teaspoon (tsp))",
-        "Olive Oil (1 tablespoon (tbsp))",
-        "Cooking Oil (2 teaspoon (tsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Sesame",
-        "Milk",
-        "Eggs",
-        "Tree Nuts"
-      ],
-      "rating": 0
-    },
-    {
-      "meal": "Lone Star Green Pepper Mac & Cheese",
-      "headline": "with a Crispy Panko Topping",
-      "url": "https://www.hellofresh.com/recipes/lone-star-green-pepper-mac-cheese-67857084aac2798c148638e7",
-      "category": "Veggie",
-      "difficulty": 1,
-      "prep_time": "30 min",
-      "surcharge": "",
-      "tags": [
-        "Easy Prep",
-        "High Protein",
-        "Kid Friendly",
-        "Veggie"
-      ],
-      "nutrition": {
-        "Calories": "1090 kcal",
-        "Fat": "62 g",
-        "Saturated Fat": "35 g",
-        "Carbohydrate": "94 g",
-        "Sugar": "12 g",
-        "Dietary Fiber": "7 g",
-        "Protein": "31 g",
-        "Cholesterol": "170 mg",
-        "Sodium": "1180 mg"
-      },
-      "ingredients": [
-        "Panko Breadcrumbs (0.5 cup)",
-        "Cavatappi Pasta (6 ounce)",
-        "Cream Cheese (2 tablespoon)",
-        "Cream Sauce Base (8 ounce)",
-        "Pepper Jack Cheese (0.5 cup)",
-        "Long Green Pepper (1 unit)",
-        "Monterey Jack Cheese (0.25 cup)",
-        "Tomato (1 unit)",
-        "Garlic (1 clove)",
-        "Southwest Spice Blend (1 tablespoon)",
-        "Mexican Cheese Blend (0.5 cup)",
-        "Salt",
-        "Olive Oil (2 teaspoon (tsp))",
-        "Butter (1 tablespoon (tbsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Wheat",
-        "Milk"
-      ],
-      "rating": 3.5
-    },
-    {
-      "meal": "Mexican Chicken & Charred Corn Salad with Cotija",
-      "headline": "Balances protein and fiber while limiting fat, sodium, and added sugar",
-      "url": "https://www.hellofresh.com/recipes/mexican-chicken-and-charred-corn-salad-with-cotija-6a831a5be487134be04a7887",
-      "category": "Poultry",
-      "difficulty": 1,
-      "prep_time": "25 min",
-      "surcharge": "",
-      "tags": [
-        "Easy Cleanup",
-        "Gluten-Free Friendly",
-        "High Fiber",
-        "Low Added Sugar",
-        "New",
-        "Sodium Smart"
-      ],
-      "nutrition": {
-        "Calories": "580 kcal",
-        "Fat": "21 g",
-        "Saturated Fat": "8 g",
-        "Carbohydrate": "42 g",
-        "Sugar": "19 g",
+        "Calories": "1320 kcal",
+        "Fat": "52 g",
+        "Saturated Fat": "17 g",
+        "Carbohydrate": "153 g",
+        "Sugar": "33 g",
         "Dietary Fiber": "9 g",
-        "Protein": "52 g",
-        "Cholesterol": "140 mg",
-        "Sodium": "590 mg"
+        "Protein": "54 g",
+        "Cholesterol": "170 mg",
+        "Sodium": "2410 mg"
       },
       "ingredients": [
-        "Red Onion (1 unit)",
-        "Cotija Cheese (0.5 cup)",
-        "Yogurt (6 tablespoon)",
-        "Long Green Pepper (1 unit)",
-        "Fajita Spice Blend (1 tablespoon)",
-        "Chicken Cutlets (12 ounce)",
-        "Lime (1 unit)",
-        "Scallions (2 unit)",
-        "Hot Sauce (1 teaspoon)",
-        "Corn (1 unit)",
-        "Salt",
-        "Sugar (0.06 teaspoon (tsp))",
-        "Cooking Oil (2 teaspoon (tsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Milk"
-      ],
-      "rating": 0
-    },
-    {
-      "meal": "My Big Fat Greek Chicken Salad",
-      "headline": "Now get 50% more protein per serving in this HelloFresh classic!",
-      "url": "https://www.hellofresh.com/recipes/my-big-fat-greek-chicken-salad-69134c777071e7616aa845d4",
-      "category": "Poultry",
-      "difficulty": 1,
-      "prep_time": "20 min",
-      "surcharge": "$0.99/serving",
-      "tags": [
-        "Carb Conscious",
-        "Easy Prep",
-        "Gluten-Free Friendly",
-        "Quick"
-      ],
-      "nutrition": {
-        "Calories": "670 kcal",
-        "Fat": "37 g",
-        "Saturated Fat": "9 g",
-        "Carbohydrate": "19 g",
-        "Sugar": "9 g",
-        "Dietary Fiber": "4 g",
-        "Protein": "63 g",
-        "Cholesterol": "210 mg",
-        "Sodium": "900 mg"
-      },
-      "ingredients": [
-        "Baby Lettuce (1 unit)",
-        "Feta Cheese (0.5 cup)",
-        "Greek Vinaigrette (1.5 ounce)",
-        "Mini Cucumber (1 unit)",
-        "Red Wine Vinegar (5 teaspoon)",
-        "Chicken Cutlets (18 ounce)",
-        "Tomato (1 unit)",
-        "Tuscan Heat Spice (1 tablespoon)",
-        "Dijon Mustard (2 teaspoon)",
+        "Shredded Carrots (4 ounce)",
+        "Pecans (0.5 ounce)",
+        "Italian Chicken Sausage Mix (9 ounce)",
+        "Dates (1.5 ounce)",
+        "Spinach (2.5 ounce)",
+        "Mozzarella Cheese (0.5 cup)",
+        "Instant Yeast (1 unit)",
+        "Garlic Herb Butter (2 tablespoon)",
+        "Balsamic Glaze (5 teaspoon)",
+        "Flour (2 cup)",
         "Shallot (1 unit)",
-        "Salt",
+        "Goat Cheese (1 ounce)",
+        "Salt (6 teaspoon (tsp))",
         "Sugar (1 teaspoon (tsp))",
         "Olive Oil (2 tablespoon (tbsp))",
-        "Cooking Oil (1 teaspoon (tsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Milk",
-        "Eggs"
-      ],
-      "rating": 3.6
-    },
-    {
-      "meal": "Sweet Soy–Glazed Salmon Lettuce Cups",
-      "headline": "with Crispy Rice, Quick-Pickled Veggies & Spicy Japanese-Style Mayo",
-      "url": "https://www.hellofresh.com/recipes/sweet-soy-glazed-salmon-lettuce-cups-697247aee916540da61b3471",
-      "category": "Seafood",
-      "difficulty": 2,
-      "prep_time": "35 min",
-      "surcharge": "",
-      "tags": [
-        "Easy Prep"
-      ],
-      "nutrition": {
-        "Calories": "950 kcal",
-        "Fat": "52 g",
-        "Saturated Fat": "11 g",
-        "Carbohydrate": "80 g",
-        "Sugar": "32 g",
-        "Dietary Fiber": "4 g",
-        "Protein": "36 g",
-        "Cholesterol": "115 mg",
-        "Sodium": "1850 mg"
-      },
-      "ingredients": [
-        "Baby Lettuce (1 unit)",
-        "Shredded Carrots (4 ounce)",
-        "Rice Wine Vinegar (10 teaspoon)",
-        "Jasmine Rice (0.5 cup)",
-        "Mini Cucumber (1 unit)",
-        "Sweet Soy Glaze (4 tablespoon)",
-        "Kewpie Mayonnaise (3 unit)",
-        "Crispy Fried Onions (1 unit)",
-        "Sriracha (1 teaspoon)",
-        "Salmon (10 ounce)",
-        "Salt",
-        "Sugar (2 teaspoon (tsp))",
-        "Cooking Oil (3 teaspoon (tsp))"
-      ],
-      "allergens": [
-        "Sesame",
-        "Soy",
-        "Wheat",
-        "Eggs",
-        "Fish"
-      ],
-      "rating": 3.5
-    },
-    {
-      "meal": "Garlicky Steak Pitas",
-      "headline": "with Tomato, Lemony Wedge Salad & Almonds",
-      "url": "https://www.hellofresh.com/recipes/garlicky-steak-pitas-68d655f8d232ff05cfc47f61",
-      "category": "Beef",
-      "difficulty": 1,
-      "prep_time": "20 min",
-      "surcharge": "",
-      "tags": [
-        "Easy Cleanup",
-        "Easy Prep",
-        "High Fiber",
-        "Kid Friendly",
-        "Low Added Sugar",
-        "Quick"
-      ],
-      "nutrition": {
-        "Calories": "740 kcal",
-        "Fat": "41 g",
-        "Saturated Fat": "8 g",
-        "Carbohydrate": "53 g",
-        "Sugar": "6 g",
-        "Dietary Fiber": "7 g",
-        "Protein": "36 g",
-        "Cholesterol": "95 mg",
-        "Sodium": "1160 mg"
-      },
-      "ingredients": [
-        "Sour Cream (1.5 tablespoon)",
-        "Baby Lettuce (1 unit)",
-        "Pitas (2 unit)",
-        "Lemon (1 unit)",
-        "Ranch Steak (10 ounce)",
-        "Mayonnaise (2 tablespoon)",
-        "Bold & Savory Steak Spice (1 tablespoon)",
-        "Tomato (1 unit)",
-        "Garlic Powder (1 teaspoon)",
-        "Sliced Almonds (0.5 ounce)",
-        "Salt",
-        "Sugar (0.5 teaspoon (tsp))",
-        "Olive Oil (2 tablespoon (tbsp))",
-        "Cooking Oil (1 teaspoon (tsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Milk",
-        "Sesame",
-        "Wheat",
-        "Eggs",
-        "Tree Nuts"
-      ],
-      "rating": 3.5
-    },
-    {
-      "meal": "Creamy Lemon Cavatappi with Pork & Peas",
-      "headline": "plus Lemony Breadcrumbs",
-      "url": "https://www.hellofresh.com/recipes/creamy-lemon-cavatappi-with-pork-and-peas-68482dd94b128cef4ed186b0",
-      "category": "Pork",
-      "difficulty": 2,
-      "prep_time": "20 min",
-      "surcharge": "",
-      "tags": [
-        "Easy Prep",
-        "Kid Friendly",
-        "Quick"
-      ],
-      "nutrition": {
-        "Calories": "1000 kcal",
-        "Fat": "52 g",
-        "Saturated Fat": "23 g",
-        "Carbohydrate": "88 g",
-        "Sugar": "11 g",
-        "Dietary Fiber": "8 g",
-        "Protein": "38 g",
-        "Cholesterol": "195 mg",
-        "Sodium": "880 mg"
-      },
-      "ingredients": [
-        "Vidalia Onion Paste (0.5 ounce)",
-        "Cavatappi Pasta (6 ounce)",
-        "Peas (4 ounce)",
-        "Cream Cheese (2 tablespoon)",
-        "Cream Sauce Base (4 ounce)",
-        "Lemon (1 unit)",
-        "Ground Pork (10 ounce)",
-        "Panko Breadcrumbs (0.25 cup)",
-        "Garlic Powder (1 teaspoon)",
-        "Salt",
-        "Cooking Oil (1 teaspoon (tsp))",
-        "Butter (1 tablespoon (tbsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Wheat",
-        "Milk"
-      ],
-      "rating": 3.4
-    },
-    {
-      "meal": "Bavette Steak with Tangy Fig Sauce",
-      "headline": "plus Almond Green Beans & Roasted Potatoes",
-      "url": "https://www.hellofresh.com/recipes/bavette-steak-with-tangy-fig-sauce-66ccb12386da4647f4e3677f",
-      "category": "Beef",
-      "difficulty": 1,
-      "prep_time": "35 min",
-      "surcharge": "$9.99/serving",
-      "tags": [
-        "Gluten-Free Friendly",
-        "High Fiber",
-        "Kid Friendly",
-        "Seasonal",
-        "Sodium Smart"
-      ],
-      "nutrition": {
-        "Calories": "770 kcal",
-        "Fat": "42 g",
-        "Saturated Fat": "13 g",
-        "Carbohydrate": "63 g",
-        "Sugar": "19 g",
-        "Dietary Fiber": "7 g",
-        "Protein": "36 g",
-        "Cholesterol": "105 mg",
-        "Sodium": "530 mg"
-      },
-      "ingredients": [
-        "Green Beans (8 ounce)",
-        "Balsamic Vinegar (5 teaspoon)",
-        "Bavette Steak (10 ounce)",
-        "Fig Jam (1 unit)",
-        "Beef Stock Concentrate (1 unit)",
-        "Potatoes (5 unit)",
-        "Shallot (0.5 unit)",
-        "Sliced Almonds (0.5 ounce)",
-        "Salt",
-        "Olive Oil (1 tablespoon (tbsp))",
-        "Cooking Oil (1 tablespoon (tbsp))",
-        "Butter (1 tablespoon (tbsp))",
         "Black Pepper"
       ],
       "allergens": [
         "Tree Nuts",
-        "Milk"
-      ],
-      "rating": 3.5
-    },
-    {
-      "meal": "Crispy Tofu & Smashed Potato Salad",
-      "headline": "with Lemon Tartar Dressing, Peas & Dill",
-      "url": "https://www.hellofresh.com/recipes/crispy-tofu-and-smashed-potato-salad-6a5f9335080151cabf50ce8d",
-      "category": "Veggie",
-      "difficulty": 2,
-      "prep_time": "40 min",
-      "surcharge": "",
-      "tags": [
-        "Veggie"
-      ],
-      "nutrition": {
-        "Calories": "1080 kcal",
-        "Fat": "52 g",
-        "Saturated Fat": "8 g",
-        "Carbohydrate": "124 g",
-        "Sugar": "16 g",
-        "Dietary Fiber": "18 g",
-        "Protein": "35 g",
-        "Cholesterol": "35 mg",
-        "Sodium": "1230 mg"
-      },
-      "ingredients": [
-        "Baby Lettuce (2 unit)",
-        "Panko Breadcrumbs (0.5 cup)",
-        "Peas (4 ounce)",
-        "Lemon (1 unit)",
-        "Tofu (1 unit)",
-        "Tartar Sauce (4 ounce)",
-        "Tempura Batter Mix (82 g)",
-        "Dill (0.25 ounce)",
-        "Potatoes (6 unit)",
-        "Salt",
-        "Cooking Oil (2 tablespoon (tbsp))",
-        "Olive Oil (2 teaspoon (tsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Wheat",
-        "Soy",
-        "Eggs",
-        "Milk"
-      ],
-      "rating": 0
-    },
-    {
-      "meal": "One-Pan Tex-Mex Pork Tacos with Corn Tortillas",
-      "headline": "plus Pineapple Salsa, Sour Cream & Mexican Cheese Blend",
-      "url": "https://www.hellofresh.com/recipes/one-pan-tex-mex-pork-tacos-with-corn-tortillas-6a335b8a962b251b8d568dd0",
-      "category": "Pork",
-      "difficulty": 2,
-      "prep_time": "20 min",
-      "surcharge": "",
-      "tags": [
-        "Easy Prep",
-        "Gluten-Free Friendly",
-        "Quick"
-      ],
-      "nutrition": {
-        "Calories": "880 kcal",
-        "Fat": "55 g",
-        "Saturated Fat": "22 g",
-        "Carbohydrate": "52 g",
-        "Sugar": "14 g",
-        "Dietary Fiber": "6 g",
-        "Protein": "41 g",
-        "Cholesterol": "195 mg",
-        "Sodium": "1600 mg"
-      },
-      "ingredients": [
-        "Sour Cream (1.5 tablespoon)",
-        "Corn Tortillas (6 unit)",
-        "Ground Pork (10 ounce)",
-        "Tomato (1 unit)",
-        "Lime (1 unit)",
-        "Tex-Mex Paste (1 unit)",
-        "Cilantro (0.25 ounce)",
-        "Mexican Cheese Blend (1 cup)",
-        "Pineapple (4 ounce)",
-        "Salt",
-        "Cooking Oil (2 teaspoon (tsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Milk"
-      ],
-      "rating": 3.3
-    },
-    {
-      "meal": "Japanese-Style Veggie Curry Shepherd’s Pie",
-      "headline": "with Broccoli, Corn, Peas, Carrots & Crispy Onions",
-      "url": "https://www.hellofresh.com/recipes/japanese-style-veggie-curry-shepherds-pie-6ab555b17b08fde2329145e9",
-      "category": "Veggie",
-      "difficulty": 2,
-      "prep_time": "35 min",
-      "surcharge": "",
-      "tags": [
-        "High Fiber",
-        "Veggie"
-      ],
-      "nutrition": {
-        "Calories": "690 kcal",
-        "Fat": "38 g",
-        "Saturated Fat": "15 g",
-        "Carbohydrate": "74 g",
-        "Sugar": "25 g",
-        "Dietary Fiber": "12 g",
-        "Protein": "15 g",
-        "Cholesterol": "45 mg",
-        "Sodium": "1470 mg"
-      },
-      "ingredients": [
-        "Corn (1 unit)",
-        "Sour Cream (3 tablespoon)",
-        "Tomato Paste (1 unit)",
-        "Carrot (6 ounce)",
-        "Broccoli (8 ounce)",
-        "Peas (4 ounce)",
-        "Soy Sauce (1 unit)",
-        "Crispy Fried Onions (1 unit)",
-        "Scallions (2 unit)",
-        "Russet Potato (1 unit)",
-        "Japanese-Style Golden Curry Paste (6 ounce)",
-        "Salt",
-        "Cooking Oil (1 teaspoon (tsp))",
-        "Butter (2 tablespoon (tbsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
         "Milk",
-        "Soy",
         "Wheat"
       ],
       "rating": 0
     },
     {
-      "meal": "Thai Red Curry Pork & Crispy Rice Salad",
-      "headline": "with Cucumber, Peanuts & Lime",
-      "url": "https://www.hellofresh.com/recipes/thai-red-curry-pork-and-crispy-rice-salad-6ab555a8dcaeea3836b127ef",
-      "category": "Pork",
-      "difficulty": 1,
-      "prep_time": "35 min",
-      "surcharge": "",
-      "tags": [
-        "Easy Prep",
-        "Gluten-Free Friendly"
-      ],
-      "nutrition": {
-        "Calories": "750 kcal",
-        "Fat": "41 g",
-        "Saturated Fat": "11 g",
-        "Carbohydrate": "61 g",
-        "Sugar": "14 g",
-        "Dietary Fiber": "4 g",
-        "Protein": "32 g",
-        "Cholesterol": "130 mg",
-        "Sodium": "890 mg"
-      },
-      "ingredients": [
-        "Thai Red Curry Paste (2 ounce)",
-        "Rice Wine Vinegar (5 teaspoon)",
-        "Sweet Thai Chili Sauce (1 ounce)",
-        "Jasmine Rice (0.5 cup)",
-        "Mixed Greens (4 ounce)",
-        "Mini Cucumber (1 unit)",
-        "Ground Pork (10 ounce)",
-        "Lime (1 unit)",
-        "Garlic Powder (1 teaspoon)",
-        "Peanuts (0.5 ounce)",
-        "Salt",
-        "Olive Oil (1 teaspoon (tsp))",
-        "Cooking Oil (2 teaspoon (tsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Peanuts"
-      ],
-      "rating": 0
-    },
-    {
-      "meal": "Thai Butternut Squash & Chickpea Coconut Curry",
-      "headline": "with Cilantro Lime Rice & Peanuts",
-      "url": "https://www.hellofresh.com/recipes/thai-butternut-squash-and-chickpea-coconut-curry-6ab554f6dcaeea3836b12786",
+      "meal": "Italian Kale, Chickpea & Couscous Salad",
+      "headline": "with Balsamic Vinaigrette, Herby Panko & Parmesan",
+      "url": "https://www.hellofresh.com/recipes/italian-kale-chickpea-and-couscous-salad-68e7d9e2908d7cf716b817cd",
       "category": "Veggie",
-      "difficulty": 1,
-      "prep_time": "30 min",
+      "difficulty": 2,
+      "prep_time": "25 min",
       "surcharge": "",
       "tags": [
         "Easy Prep",
-        "Gluten-Free Friendly",
-        "Vegan"
-      ],
-      "nutrition": {
-        "Calories": "940 kcal",
-        "Fat": "32 g",
-        "Saturated Fat": "16 g",
-        "Carbohydrate": "136 g",
-        "Sugar": "26 g",
-        "Dietary Fiber": "13 g",
-        "Protein": "21 g",
-        "Cholesterol": "0 mg",
-        "Sodium": "1060 mg"
-      },
-      "ingredients": [
-        "Thai Red Curry Paste (2 ounce)",
-        "Chickpeas (1 unit)",
-        "Sweet Thai Chili Sauce (1 ounce)",
-        "Onion (1 unit)",
-        "Butternut Squash (8 ounce)",
-        "Coconut Milk (1 unit)",
-        "Lime (1 unit)",
-        "Jasmine Rice (0.75 cup)",
-        "Garlic Powder (1 teaspoon)",
-        "Cilantro (0.25 ounce)",
-        "Peanuts (0.5 ounce)",
-        "Salt",
-        "Sugar (0.5 tablespoon (tbsp))",
-        "Cooking Oil (1 teaspoon (tsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Tree Nuts",
-        "Peanuts"
-      ],
-      "rating": 0
-    },
-    {
-      "meal": "XL Beef & Zucchini Baked Penne",
-      "headline": "2x the portions for family dinner or leftovers",
-      "url": "https://www.hellofresh.com/recipes/xl-beef-and-zucchini-baked-penne-6862a0c45e6b2bfce953a5f5",
-      "category": "Beef",
-      "difficulty": 3,
-      "prep_time": "40 min",
-      "surcharge": "$6.99/serving",
-      "tags": [
-        "Easy Prep",
-        "Kid Friendly"
-      ],
-      "nutrition": {
-        "Calories": "900 kcal",
-        "Fat": "40 g",
-        "Saturated Fat": "15 g",
-        "Carbohydrate": "81 g",
-        "Sugar": "15 g",
-        "Dietary Fiber": "5 g",
-        "Protein": "46 g",
-        "Cholesterol": "135 mg",
-        "Sodium": "940 mg"
-      },
-      "ingredients": [
-        "Marinara Sauce (14 ounce)",
-        "Tomato Paste (1 unit)",
-        "Zucchini (1 unit)",
-        "Ground Beef (20 ounce)",
-        "Chicken Stock Concentrate (3 unit)",
-        "Ricotta Cheese (8 ounce)",
-        "Penne Pasta (12 ounce)",
-        "Mozzarella Cheese (0.5 cup)",
-        "Italian Seasoning (2 tablespoon)",
-        "Chili Flakes (1 teaspoon)",
-        "Garlic Powder (2 teaspoon)",
-        "Salt",
-        "Cooking Oil (2 teaspoon (tsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Milk",
-        "Wheat"
-      ],
-      "rating": 3.5
-    },
-    {
-      "meal": "Low-Lift Pulled Pork & Broccoli Udon Stir-Fry",
-      "headline": "Enjoy a head start with prepped ingredients ",
-      "url": "https://www.hellofresh.com/recipes/low-lift-pulled-pork-and-broccoli-udon-stir-fry-6a514f6b6e4158183d5e1abe",
-      "category": "Pork",
-      "difficulty": 1,
-      "prep_time": "20 min",
-      "surcharge": "",
-      "tags": [
-        "Easy Prep",
-        "High Protein",
-        "Quick"
+        "High Fiber",
+        "Veggie"
       ],
       "nutrition": {
         "Calories": "800 kcal",
-        "Fat": "40 g",
-        "Saturated Fat": "11 g",
-        "Carbohydrate": "71 g",
-        "Sugar": "33 g",
-        "Dietary Fiber": "5 g",
-        "Protein": "31 g",
-        "Cholesterol": "100 mg",
-        "Sodium": "2000 mg"
+        "Fat": "34 g",
+        "Saturated Fat": "8 g",
+        "Carbohydrate": "96 g",
+        "Sugar": "18 g",
+        "Dietary Fiber": "11 g",
+        "Protein": "25 g",
+        "Cholesterol": "25 mg",
+        "Sodium": "870 mg"
       },
       "ingredients": [
-        "Sweet Thai Chili Sauce (1 ounce)",
-        "Broccoli (8 ounce)",
-        "Pulled Pork (8 ounce)",
-        "Spicy Mayo (4 tablespoon)",
-        "Sweet Soy Glaze (4 tablespoon)",
-        "Udon Noodles (6 ounce)",
-        "Scallions (2 unit)",
-        "Coleslaw Mix (4 ounce)",
-        "Peanuts (0.5 ounce)",
+        "Chickpeas (1 unit)",
+        "Pearl Couscous (0.75 cup)",
+        "Kale (4 ounce)",
+        "Italian Seasoning (1 tablespoon)",
+        "Grape Tomatoes (4 ounce)",
+        "Parmesan Cheese (3 tablespoon)",
+        "Panko Breadcrumbs (0.25 cup)",
+        "Balsamic Glaze (5 teaspoon)",
+        "Dijon Mustard (2 teaspoon)",
         "Salt",
-        "Cooking Oil (3 teaspoon (tsp))",
+        "Olive Oil (2 tablespoon (tbsp))",
+        "Cooking Oil (1 teaspoon (tsp))",
         "Butter (1 tablespoon (tbsp))",
         "Black Pepper"
       ],
       "allergens": [
-        "Eggs",
-        "Soy",
         "Wheat",
-        "Sesame",
-        "Peanuts",
-        "Milk"
-      ],
-      "rating": 3.2
-    },
-    {
-      "meal": "Prep & Bake Southwest Chicken Enchilada “Lasagna”",
-      "headline": "Includes recyclable aluminum tray & precooked chicken",
-      "url": "https://www.hellofresh.com/recipes/southwest-chicken-enchilada-lasagna-69135c80623e0c85b681fc7a",
-      "category": "Poultry",
-      "difficulty": 2,
-      "prep_time": "40 min",
-      "surcharge": "",
-      "tags": [
-        "Easy Prep",
-        "Kid Friendly"
-      ],
-      "nutrition": {
-        "Calories": "1080 kcal",
-        "Fat": "48 g",
-        "Saturated Fat": "25 g",
-        "Carbohydrate": "91 g",
-        "Sugar": "11 g",
-        "Dietary Fiber": "10 g",
-        "Protein": "64 g",
-        "Cholesterol": "175 mg",
-        "Sodium": "2650 mg"
-      },
-      "ingredients": [
-        "Sour Cream (3 tablespoon)",
-        "Oven-Ready Tray (1 unit)",
-        "Sous Vide Chopped Chicken (8 ounce)",
-        "Black Beans (1 unit)",
-        "Lime (1 unit)",
-        "Flour Tortillas (6 unit)",
-        "Scallions (2 unit)",
-        "Southwest Spice Blend (1 tablespoon)",
-        "Mexican Cheese Blend (1.5 cup)",
-        "Mild Red Enchilada Sauce (10 ounce)",
-        "Salt",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Milk",
-        "Wheat",
-        "Soy"
-      ],
-      "rating": 3.3
-    },
-    {
-      "meal": "Prep & Bake Chicken with Avocado Crema",
-      "headline": "Includes recyclable aluminum trays",
-      "url": "https://www.hellofresh.com/recipes/chicken-with-avocado-crema-68d655c1d232ff05cfc47da4",
-      "category": "Poultry",
-      "difficulty": 2,
-      "prep_time": "35 min",
-      "surcharge": "",
-      "tags": [
-        "Easy Prep",
-        "Gluten-Free Friendly",
-        "High Fiber",
-        "Kid Friendly",
-        "Low Added Sugar",
-        "Sodium Smart"
-      ],
-      "nutrition": {
-        "Calories": "730 kcal",
-        "Fat": "30 g",
-        "Saturated Fat": "9 g",
-        "Carbohydrate": "57 g",
-        "Sugar": "8 g",
-        "Dietary Fiber": "14 g",
-        "Protein": "58 g",
-        "Cholesterol": "155 mg",
-        "Sodium": "690 mg"
-      },
-      "ingredients": [
-        "Sour Cream (3 tablespoon)",
-        "Oven-Ready Tray (2 unit)",
-        "Sweet Potato (1 unit)",
-        "Black Beans (1 unit)",
-        "Monterey Jack Cheese (0.25 cup)",
-        "Chicken Cutlets (12 ounce)",
-        "Lime (1 unit)",
-        "Guacamole (4 tablespoon)",
-        "Mexican Spice Blend (1 tablespoon)",
-        "Salt",
-        "Cooking Oil (1 tablespoon (tbsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
         "Milk"
       ],
       "rating": 3.3
     },
     {
-      "meal": "Prep & Bake Creamy Tomato Spinach Ravioli",
-      "headline": "Includes recyclable aluminum tray",
-      "url": "https://www.hellofresh.com/recipes/creamy-tomato-spinach-ravioli-69135b457071e7616aa847a9",
-      "category": "Veggie",
+      "meal": "Fajita-Spiced Chicken & Creamy Cannellini Beans",
+      "headline": "with Roasted Zucchini & Chipotle-Peach Pan Sauce",
+      "url": "https://www.hellofresh.com/recipes/fajita-spiced-chicken-and-creamy-cannellini-beans-6a79fa7fa64cfe1e1f5a9dd9",
+      "category": "Poultry",
       "difficulty": 2,
-      "prep_time": "40 min",
+      "prep_time": "30 min",
       "surcharge": "",
       "tags": [
         "Easy Prep",
+        "Gluten-Free Friendly",
         "High Fiber",
-        "Low Added Sugar"
-      ],
-      "nutrition": {
-        "Calories": "670 kcal",
-        "Fat": "25 g",
-        "Saturated Fat": "14 g",
-        "Carbohydrate": "79 g",
-        "Sugar": "15 g",
-        "Dietary Fiber": "7 g",
-        "Protein": "25 g",
-        "Cholesterol": "115 mg",
-        "Sodium": "1070 mg"
-      },
-      "ingredients": [
-        "Veggie Stock Concentrate (1 unit)",
-        "Ciabatta (1 unit)",
-        "Spinach (5 ounce)",
-        "Oven-Ready Tray (1 unit)",
-        "Crushed Tomatoes (1 unit)",
-        "Cream Cheese (2 tablespoon)",
-        "Spinach and Ricotta Ravioli (9 ounce)",
-        "Italian Seasoning (1 tablespoon)",
-        "Grape Tomatoes (4 ounce)",
-        "Parmesan Cheese Block (1 unit)",
-        "Garlic Powder (1 teaspoon)",
-        "Salt",
-        "Cooking Spray (2 unit)",
-        "Butter (1.5 tablespoon (tbsp))"
-      ],
-      "allergens": [
-        "Wheat",
-        "Soy",
-        "Milk",
-        "Eggs"
-      ],
-      "rating": 3.6
-    },
-    {
-      "meal": "Caramelized Shallot & Sweet Date Chicken",
-      "headline": "with Mashed Potatoes, Brussels Sprouts & Green Beans",
-      "url": "https://www.hellofresh.com/recipes/caramelized-shallot-and-sweet-date-chicken-689196ec733506e6d59b2804",
-      "category": "Poultry",
-      "difficulty": 2,
-      "prep_time": "35 min",
-      "surcharge": "",
-      "tags": [
-        "Gluten-Free Friendly",
-        "Sodium Smart"
-      ],
-      "nutrition": {
-        "Calories": "820 kcal",
-        "Fat": "33 g",
-        "Saturated Fat": "13 g",
-        "Carbohydrate": "88 g",
-        "Sugar": "33 g",
-        "Dietary Fiber": "13 g",
-        "Protein": "51 g",
-        "Cholesterol": "170 mg",
-        "Sodium": "680 mg"
-      },
-      "ingredients": [
-        "Sour Cream (3 tablespoon)",
-        "Dates (1.5 ounce)",
-        "Green Beans (8 ounce)",
-        "Brussels Sprouts (8 ounce)",
-        "Chicken Stock Concentrate (1 unit)",
-        "White Wine Vinegar (5 teaspoon)",
-        "Dried Thyme (0.5 teaspoon)",
-        "Roasted Onion & Garlic Spread (1 ounce)",
-        "Chicken Cutlets (12 ounce)",
-        "Scallions (2 unit)",
-        "Dijon Mustard (2 teaspoon)",
-        "Potatoes (5 unit)",
-        "Shallot (1 unit)",
-        "Salt",
-        "Cooking Oil (4 teaspoon (tsp))",
-        "Butter (2 tablespoon (tbsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Milk"
-      ],
-      "rating": 3.6
-    },
-    {
-      "meal": "Herb Butter-Grilled Steak with Potato Salad",
-      "headline": "plus Lemony Greens & Grape Tomatoes",
-      "url": "https://www.hellofresh.com/recipes/herb-butter-grilled-steak-with-potato-salad-66a7c6ceb9d3dca060611ff1",
-      "category": "Beef",
-      "difficulty": 3,
-      "prep_time": "45 min",
-      "surcharge": "$9.99/serving",
-      "tags": [
-        "Gluten-Free Friendly",
-        "Kid Friendly"
-      ],
-      "nutrition": {
-        "Calories": "950 kcal",
-        "Fat": "67 g",
-        "Saturated Fat": "21 g",
-        "Carbohydrate": "50 g",
-        "Sugar": "5 g",
-        "Dietary Fiber": "7 g",
-        "Protein": "39 g",
-        "Cholesterol": "140 mg",
-        "Sodium": "580 mg"
-      },
-      "ingredients": [
-        "Baby Lettuce (1 unit)",
-        "Bavette Steak (10 ounce)",
-        "Lemon (1 unit)",
-        "Grape Tomatoes (4 ounce)",
-        "Mayonnaise (2 tablespoon)",
-        "Parmesan Cheese (3 tablespoon)",
-        "Parsley (0.25 ounce)",
-        "Dijon Mustard (4 teaspoon)",
-        "Garlic Powder (1 teaspoon)",
-        "Potatoes (5 unit)",
-        "Salt",
-        "Olive Oil (3 tablespoon (tbsp))",
-        "Cooking Oil (1 teaspoon (tsp))",
-        "Butter (2 tablespoon (tbsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Eggs",
-        "Milk"
-      ],
-      "rating": 3.5
-    },
-    {
-      "meal": "Mexican-Style Beef Albondigas Soup",
-      "headline": "with Zucchini, Potatoes & Carrots",
-      "url": "https://www.hellofresh.com/recipes/mexican-style-beef-albondigas-soup-66c38c855cb721784e6369b6",
-      "category": "Beef",
-      "difficulty": 3,
-      "prep_time": "40 min",
-      "surcharge": "",
-      "tags": [
-        "Kid Friendly"
-      ],
-      "nutrition": {
-        "Calories": "700 kcal",
-        "Fat": "32 g",
-        "Saturated Fat": "10 g",
-        "Carbohydrate": "69 g",
-        "Sugar": "13 g",
-        "Dietary Fiber": "7 g",
-        "Protein": "35 g",
-        "Cholesterol": "95 mg",
-        "Sodium": "2980 mg"
-      },
-      "ingredients": [
-        "Carrot (3 ounce)",
-        "Veggie Stock Concentrate (1 unit)",
-        "Sun-Dried Tomato Paste (1 ounce)",
-        "Onion (1 unit)",
-        "Zucchini (1 unit)",
-        "Cumin (1 teaspoon)",
-        "Ground Beef (10 ounce)",
-        "Beef Stock Concentrate (2 unit)",
-        "Lime (1 unit)",
-        "Panko Breadcrumbs (0.25 cup)",
-        "Dried Oregano (1 teaspoon)",
-        "Garlic Powder (1 teaspoon)",
-        "Potatoes (5 unit)",
-        "Salt (11 teaspoon (tsp))",
-        "Cooking Oil (2 teaspoon (tsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Wheat"
-      ],
-      "rating": 3.5
-    },
-    {
-      "meal": "Homemade Dilly Cheddar Scone Sandos",
-      "headline": "Make Your Own Scones! plus Veggie Filling, Quickles & Dijonnaise",
-      "url": "https://www.hellofresh.com/recipes/homemade-dilly-cheddar-scone-sandos-68d65b2c681e58ed6e5b508d",
-      "category": "Veggie",
-      "difficulty": 3,
-      "prep_time": "1 min",
-      "surcharge": "",
-      "tags": [
-        "Kid Friendly",
-        "Veggie"
-      ],
-      "nutrition": {
-        "Calories": "970 kcal",
-        "Fat": "59 g",
-        "Saturated Fat": "30 g",
-        "Carbohydrate": "85 g",
-        "Sugar": "16 g",
-        "Dietary Fiber": "9 g",
-        "Protein": "22 g",
-        "Cholesterol": "140 mg",
-        "Sodium": "1620 mg"
-      },
-      "ingredients": [
-        "Sour Cream (1.5 tablespoon)",
-        "Cheddar Cheese (1 cup)",
-        "Red Onion (1 unit)",
-        "Carrot (12 ounce)",
-        "Baking Powder (0.5 tablespoon)",
-        "Lemon (1 unit)",
-        "Mini Cucumber (1 unit)",
-        "Chives (0.25 ounce)",
-        "Mayonnaise (2 tablespoon)",
-        "Dijon Mustard (2 teaspoon)",
-        "Garlic Powder (1 teaspoon)",
-        "Dill (0.25 ounce)",
-        "Flour (1 cup)",
-        "Salt (2 teaspoon (tsp))",
-        "Sugar (0.5 teaspoon (tsp))",
-        "Cooking Oil (1 teaspoon (tsp))",
-        "Butter (4 tablespoon (tbsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Milk",
-        "Eggs",
-        "Wheat"
-      ],
-      "rating": 4
-    },
-    {
-      "meal": "Greek Chicken & Feta Grain Bowls",
-      "headline": "with Roasted Tomato & Onion",
-      "url": "https://www.hellofresh.com/recipes/greek-chicken-and-feta-grain-bowls-69af5d42584a7aa80d42c1d8",
-      "category": "Poultry",
-      "difficulty": 2,
-      "prep_time": "35 min",
-      "surcharge": "",
-      "tags": [
-        "Easy Prep",
-        "Gluten-Free Friendly",
-        "Low Added Sugar",
-        "Sodium Smart"
+        "High Protein"
       ],
       "nutrition": {
         "Calories": "640 kcal",
-        "Fat": "26 g",
-        "Saturated Fat": "8 g",
-        "Carbohydrate": "52 g",
-        "Sugar": "4 g",
-        "Dietary Fiber": "4 g",
-        "Protein": "48 g",
-        "Cholesterol": "150 mg",
-        "Sodium": "700 mg"
+        "Fat": "22 g",
+        "Saturated Fat": "6 g",
+        "Carbohydrate": "50 g",
+        "Sugar": "16 g",
+        "Dietary Fiber": "12 g",
+        "Protein": "51 g",
+        "Cholesterol": "145 mg",
+        "Sodium": "1050 mg"
       },
       "ingredients": [
-        "Feta Cheese (0.5 cup)",
-        "Red Onion (1 unit)",
-        "Greek Vinaigrette (1.5 ounce)",
+        "Peach Jam (1 unit)",
+        "Zucchini (1 unit)",
+        "Cannellini Beans (1 unit)",
+        "Crème Fraîche (2 tablespoon)",
+        "Chicken Stock Concentrate (1 unit)",
+        "Fajita Spice Blend (1 tablespoon)",
         "Chicken Cutlets (12 ounce)",
-        "Tomato (1 unit)",
-        "Microwavable Grain Blend (1 unit)",
+        "Garlic (2 clove)",
+        "Chipotle Puree (1 ounce)",
         "Salt",
-        "Cooking Oil (2 teaspoon (tsp))",
+        "Cooking Oil (3 teaspoon (tsp))",
+        "Butter (0.5 tablespoon (tbsp))",
         "Black Pepper"
       ],
       "allergens": [
-        "Milk",
-        "Eggs"
+        "Milk"
       ],
-      "rating": 3.5
+      "rating": 3.3
     },
     {
       "meal": "“Bee Sting” Hot Honey Pepperoni Pizzas",
@@ -2169,7 +2016,7 @@
         "Wheat",
         "Eggs"
       ],
-      "rating": 3.8
+      "rating": 3.7
     },
     {
       "meal": "Creamy Garden Herb Chicken",
@@ -2216,7 +2063,7 @@
       "allergens": [
         "Milk"
       ],
-      "rating": 3.5
+      "rating": 3.4
     },
     {
       "meal": "Garlicky Shrimp Couscous Bowls",
@@ -2228,6 +2075,7 @@
       "surcharge": "",
       "tags": [
         "High Fiber",
+        "High Protein",
         "Kid Friendly",
         "Low Added Sugar"
       ],
@@ -2253,9 +2101,9 @@
         "Parsley (0.25 ounce)",
         "Garlic Powder (1 teaspoon)",
         "Salt",
+        "Black Pepper",
         "Olive Oil (5 teaspoon (tsp))",
-        "Butter (1 tablespoon (tbsp))",
-        "Black Pepper"
+        "Butter (1 tablespoon (tbsp))"
       ],
       "allergens": [
         "Wheat",
@@ -2275,6 +2123,7 @@
       "tags": [
         "Easy Cleanup",
         "Easy Prep",
+        "High Protein",
         "Low Added Sugar",
         "Quick"
       ],
@@ -2308,7 +2157,7 @@
         "Wheat",
         "Eggs"
       ],
-      "rating": 3.6
+      "rating": 3.5
     },
     {
       "meal": "Slammin’ Secret Sauce Chicken Sandwiches",
@@ -2320,6 +2169,7 @@
       "surcharge": "",
       "tags": [
         "Easy Prep",
+        "High Protein",
         "Kid Friendly",
         "Quick"
       ],
@@ -2356,7 +2206,7 @@
         "Eggs",
         "Wheat"
       ],
-      "rating": 3.5
+      "rating": 3.6
     },
     {
       "meal": "Cheesy Smashed Burgers",
@@ -2400,7 +2250,7 @@
         "Eggs",
         "Wheat"
       ],
-      "rating": 3.5
+      "rating": 3.6
     },
     {
       "meal": "Chinese-Style Speedy Beef Ramen Noodles",
@@ -2458,6 +2308,7 @@
       "surcharge": "",
       "tags": [
         "Easy Prep",
+        "High Protein",
         "Quick"
       ],
       "nutrition": {
@@ -2495,7 +2346,7 @@
         "Sesame",
         "Peanuts"
       ],
-      "rating": 3.5
+      "rating": 3.6
     },
     {
       "meal": "Chicken Sausage Rigatoni",
@@ -2583,374 +2434,416 @@
         "Milk",
         "Wheat"
       ],
-      "rating": 3.8
+      "rating": 3.7
     },
     {
-      "meal": "One-Pot Chicken Sausage & Bean Soup",
-      "headline": "with Kale & Carrot",
-      "url": "https://www.hellofresh.com/recipes/one-pot-chicken-sausage-and-bean-soup-68d65483d232ff05cfc475b2",
-      "category": "Poultry",
+      "meal": "Tex-Mex Pork Meatloaves with Queso",
+      "headline": "plus Salsa Fresca & Broccoli-Carrot Jumble",
+      "url": "https://www.hellofresh.com/recipes/tex-mex-pork-meatloaves-with-queso-68d65915d232ff05cfc48cef",
+      "category": "Pork",
+      "difficulty": 2,
+      "prep_time": "35 min",
+      "surcharge": "",
+      "tags": [
+        "Carb Conscious",
+        "High Fiber",
+        "High Protein",
+        "Kid Friendly",
+        "Low Added Sugar"
+      ],
+      "nutrition": {
+        "Calories": "600 kcal",
+        "Fat": "39 g",
+        "Saturated Fat": "11 g",
+        "Carbohydrate": "32 g",
+        "Sugar": "12 g",
+        "Dietary Fiber": "6 g",
+        "Protein": "34 g",
+        "Cholesterol": "140 mg",
+        "Sodium": "1360 mg"
+      },
+      "ingredients": [
+        "Carrot (3 ounce)",
+        "Broccoli (8 ounce)",
+        "Fajita Spice Blend (0.5 tablespoon)",
+        "Queso Blanco (3 ounce)",
+        "Ground Pork (10 ounce)",
+        "Tomato (1 unit)",
+        "Lime (1 unit)",
+        "Panko Breadcrumbs (0.25 cup)",
+        "Scallions (2 unit)",
+        "Salt (3 teaspoon (tsp))",
+        "Cooking Oil (1 teaspoon (tsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Milk",
+        "Wheat"
+      ],
+      "rating": 0
+    },
+    {
+      "meal": "Spicy Pork Dan Dan Noodle Ramen",
+      "headline": "with Szechuan Spices, Sesame & Charred Cabbage",
+      "url": "https://www.hellofresh.com/recipes/spicy-pork-dan-dan-noodle-ramen-68d658da681e58ed6e5b43e6",
+      "category": "Pork",
       "difficulty": 1,
       "prep_time": "20 min",
       "surcharge": "",
       "tags": [
         "Easy Prep",
-        "Gluten-Free Friendly",
-        "Kid Friendly",
+        "High Protein",
         "Quick"
       ],
       "nutrition": {
-        "Calories": "680 kcal",
-        "Fat": "30 g",
+        "Calories": "720 kcal",
+        "Fat": "43 g",
         "Saturated Fat": "12 g",
-        "Carbohydrate": "52 g",
-        "Sugar": "9 g",
-        "Dietary Fiber": "15 g",
-        "Protein": "38 g",
-        "Cholesterol": "155 mg",
-        "Sodium": "2720 mg"
+        "Carbohydrate": "40 g",
+        "Sugar": "8 g",
+        "Dietary Fiber": "4 g",
+        "Protein": "32 g",
+        "Cholesterol": "130 mg",
+        "Sodium": "1930 mg"
       },
       "ingredients": [
-        "Carrot (3 ounce)",
-        "Cornstarch (1 tablespoon)",
-        "Italian Chicken Sausage Mix (9 ounce)",
-        "Cannellini Beans (1 unit)",
-        "Kale (4 ounce)",
-        "Chicken Stock Concentrate (2 unit)",
-        "Cream Sauce Base (4 ounce)",
-        "Lemon (1 unit)",
-        "Salt (2 teaspoon (tsp))",
+        "Pork Ramen Stock Concentrate (1 unit)",
+        "Chicken Stock Concentrate (1 unit)",
+        "Szechuan Paste (2 tablespoon)",
+        "Sesame Seeds (1 tablespoon)",
+        "Peanut Butter (1 unit)",
+        "Ground Pork (10 ounce)",
+        "Chili Flakes (1 teaspoon)",
+        "Garlic (2 clove)",
+        "Scallions (2 unit)",
+        "Coleslaw Mix (4 ounce)",
+        "Ramen Noodles (2.25 ounce)",
+        "Salt (1 teaspoon (tsp))",
+        "Cooking Oil (2 teaspoon (tsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Sesame",
+        "Soy",
+        "Wheat",
+        "Peanuts"
+      ],
+      "rating": 3.4
+    },
+    {
+      "meal": "Turkish Beef Pides",
+      "headline": "with Pomegranate Molasses, Crispy Onions & Chili Flakes",
+      "url": "https://www.hellofresh.com/recipes/turkish-beef-pides-6a6cda0a678ca2ed9d95dd26",
+      "category": "Beef",
+      "difficulty": 3,
+      "prep_time": "50 min",
+      "surcharge": "",
+      "tags": [
+        "Easy Prep"
+      ],
+      "nutrition": {
+        "Calories": "1210 kcal",
+        "Fat": "53 g",
+        "Saturated Fat": "15 g",
+        "Carbohydrate": "136 g",
+        "Sugar": "34 g",
+        "Dietary Fiber": "6 g",
+        "Protein": "52 g",
+        "Cholesterol": "105 mg",
+        "Sodium": "1200 mg"
+      },
+      "ingredients": [
+        "Tomato Paste (1 unit)",
+        "Cream Cheese (2 tablespoon)",
+        "Ground Beef (10 ounce)",
+        "Pizza Dough (2 unit)",
+        "Crispy Fried Onions (1 unit)",
+        "Chili Flakes (1 teaspoon)",
+        "Scallions (2 unit)",
+        "Turkish Spice Blend (1 tablespoon)",
+        "Garlic Powder (1 teaspoon)",
+        "Za'atar Spice (1 tablespoon)",
+        "Pomegranate Molasses (2 ounce)",
+        "Salt",
+        "Sugar (0.5 teaspoon (tsp))",
+        "Olive Oil (1 tablespoon (tbsp))",
+        "Cooking Oil (2 teaspoon (tsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Milk",
+        "Wheat",
+        "Sesame"
+      ],
+      "rating": 0
+    },
+    {
+      "meal": "Spicy Buffalo Chicken Pinwheels",
+      "headline": "with Mozzarella plus Ranch & Blue Cheese Dipping Sauces",
+      "url": "https://www.hellofresh.com/recipes/spicy-buffalo-chicken-pinwheels-6a8321c16a08324360c8d00a",
+      "category": "Poultry",
+      "difficulty": 2,
+      "prep_time": "1 min",
+      "surcharge": "",
+      "tags": [],
+      "nutrition": {
+        "Calories": "1160 kcal",
+        "Fat": "57 g",
+        "Saturated Fat": "14 g",
+        "Carbohydrate": "107 g",
+        "Sugar": "10 g",
+        "Dietary Fiber": "4 g",
+        "Protein": "64 g",
+        "Cholesterol": "175 mg",
+        "Sodium": "2420 mg"
+      },
+      "ingredients": [
+        "Ground Chicken (10 ounce)",
+        "Frank's Hot Sauce (1 unit)",
+        "Buffalo Sauce (1 unit)",
+        "Blue Cheese Dressing (1.5 ounce)",
+        "Mozzarella Cheese (1 cup)",
+        "Pizza Dough (2 unit)",
+        "Buttermilk Ranch Dressing (1.5 ounce)",
+        "Salt",
+        "Olive Oil (2 teaspoon (tsp))",
         "Cooking Oil (1 teaspoon (tsp))",
         "Black Pepper"
       ],
       "allergens": [
+        "Eggs",
+        "Milk",
+        "Wheat"
+      ],
+      "rating": 0
+    },
+    {
+      "meal": "Beefy Tex-Mex Tortilla Melts with Guac & Salad",
+      "headline": "Enjoy an abundant 3-course meal with a main, sides, and appetizers",
+      "url": "https://www.hellofresh.com/recipes/beefy-tex-mex-tortilla-melts-with-guac-and-salad-6ab5567c8a36ef62cf58bb45",
+      "category": "Beef",
+      "difficulty": 1,
+      "prep_time": "35 min",
+      "surcharge": "$6.99/serving",
+      "tags": [
+        "Easy Prep",
+        "New"
+      ],
+      "nutrition": {
+        "Calories": "1560 kcal",
+        "Fat": "108 g",
+        "Saturated Fat": "38 g",
+        "Carbohydrate": "92 g",
+        "Sugar": "17 g",
+        "Dietary Fiber": "9 g",
+        "Protein": "61 g",
+        "Cholesterol": "200 mg",
+        "Sodium": "3730 mg"
+      },
+      "ingredients": [
+        "Flour Tortillas (2 unit)",
+        "Red Onion (1 unit)",
+        "Blue Corn Tortilla Chips (3 ounce)",
+        "Ground Beef (10 ounce)",
+        "Mixed Greens (4 ounce)",
+        "Fresh Red Salsa (4 ounce)",
+        "Queso Blanco (3 ounce)",
+        "Lime (2 unit)",
+        "Guacamole (8 tablespoon)",
+        "Tex-Mex Paste (1 unit)",
+        "Chimichurri (2 ounce)",
+        "Mexican Cheese Blend (1.5 cup)",
+        "Salt",
+        "Sugar (1 teaspoon (tsp))",
+        "Olive Oil (2 teaspoon (tsp))",
+        "Cooking Oil (1 teaspoon (tsp))",
+        "Butter (1 tablespoon (tbsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Wheat",
+        "Soy",
+        "Sesame",
         "Milk"
       ],
       "rating": 0
     },
     {
-      "meal": "Brown Sugar Bourbon Pork Meatloaves",
-      "headline": "with Apple, Mashed Potatoes & Roasted Broccoli",
-      "url": "https://www.hellofresh.com/recipes/brown-sugar-bourbon-pork-meatloaves-670d6f1adc533226ca913a92",
-      "category": "Pork",
-      "difficulty": 3,
-      "prep_time": "50 min",
-      "surcharge": "",
-      "tags": [
-        "Kid Friendly"
-      ],
-      "nutrition": {
-        "Calories": "860 kcal",
-        "Fat": "46 g",
-        "Saturated Fat": "18 g",
-        "Carbohydrate": "79 g",
-        "Sugar": "23 g",
-        "Dietary Fiber": "8 g",
-        "Protein": "33 g",
-        "Cholesterol": "170 mg",
-        "Sodium": "1460 mg"
-      },
-      "ingredients": [
-        "Sour Cream (1.5 tablespoon)",
-        "BBQ Sauce (4 tablespoon)",
-        "Broccoli (8 ounce)",
-        "Brown Sugar Bourbon Seasoning (1 unit)",
-        "Lemon (1 unit)",
-        "Apple (0.5 unit)",
-        "Ground Pork (10 ounce)",
-        "Panko Breadcrumbs (0.25 cup)",
-        "Scallions (2 unit)",
-        "Potatoes (5 unit)",
-        "Salt (2 teaspoon (tsp))",
-        "Cooking Oil (2 teaspoon (tsp))",
-        "Butter (2 tablespoon (tbsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Milk",
-        "Wheat"
-      ],
-      "rating": 3.3
-    },
-    {
-      "meal": "Pecan Chicken Royale",
-      "headline": "with Lemony Carrots, Biscuits & Garlic Thyme Butter",
-      "url": "https://www.hellofresh.com/recipes/pecan-chicken-royale-68d65472681e58ed6e5b2d1f",
+      "meal": "Creamy Chicken Sausage & Kale Cavatappi",
+      "headline": "with Garlic, Lemon & Parmesan",
+      "url": "https://www.hellofresh.com/recipes/creamy-chicken-sausage-kale-cavatappi-66e875b52d58b223b75b9a7d",
       "category": "Poultry",
       "difficulty": 2,
-      "prep_time": "40 min",
+      "prep_time": "30 min",
       "surcharge": "",
       "tags": [
         "Kid Friendly"
       ],
       "nutrition": {
-        "Calories": "970 kcal",
-        "Fat": "55 g",
-        "Saturated Fat": "22 g",
-        "Carbohydrate": "72 g",
-        "Sugar": "19 g",
+        "Calories": "960 kcal",
+        "Fat": "49 g",
+        "Saturated Fat": "23 g",
+        "Carbohydrate": "82 g",
+        "Sugar": "11 g",
         "Dietary Fiber": "7 g",
-        "Protein": "47 g",
-        "Cholesterol": "190 mg",
-        "Sodium": "1100 mg"
-      },
-      "ingredients": [
-        "Thyme (0.25 ounce)",
-        "Buttermilk Biscuits (6 ounce)",
-        "Pecans (0.5 ounce)",
-        "Carrot (12 ounce)",
-        "Lemon (1 unit)",
-        "Honey Dijon Dressing (1.5 ounce)",
-        "Chicken Cutlets (12 ounce)",
-        "Panko Breadcrumbs (0.25 cup)",
-        "Garlic Powder (1 teaspoon)",
-        "Salt",
-        "Olive Oil (1 teaspoon (tsp))",
-        "Cooking Oil (1 teaspoon (tsp))",
-        "Butter (4 tablespoon (tbsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Wheat",
-        "Tree Nuts",
-        "Eggs",
-        "Milk"
-      ],
-      "rating": 3.4
-    },
-    {
-      "meal": "Creamy Tomato & Chicken Sausage Risotto",
-      "headline": "with Marinated Tomato & Parmesan",
-      "url": "https://www.hellofresh.com/recipes/creamy-tomato-chicken-sausage-risotto-6772da4bd8e11bf8868539c3",
-      "category": "Poultry",
-      "difficulty": 3,
-      "prep_time": "50 min",
-      "surcharge": "",
-      "tags": [
-        "Gluten-Free Friendly",
-        "High Protein",
-        "Kid Friendly"
-      ],
-      "nutrition": {
-        "Calories": "900 kcal",
-        "Fat": "40 g",
-        "Saturated Fat": "16 g",
-        "Carbohydrate": "84 g",
-        "Sugar": "17 g",
-        "Dietary Fiber": "3 g",
-        "Protein": "35 g",
-        "Cholesterol": "160 mg",
-        "Sodium": "1610 mg"
+        "Protein": "41 g",
+        "Cholesterol": "200 mg",
+        "Sodium": "1700 mg"
       },
       "ingredients": [
         "Sour Cream (1.5 tablespoon)",
         "Italian Chicken Sausage Mix (9 ounce)",
         "Onion (1 unit)",
-        "Crushed Tomatoes (1 unit)",
-        "Chicken Stock Concentrate (2 unit)",
-        "Red Wine Vinegar (2.5 teaspoon)",
-        "Arborio Rice (0.75 cup)",
+        "Cavatappi Pasta (6 ounce)",
+        "Kale (4 ounce)",
+        "Chicken Stock Concentrate (1 unit)",
+        "Cream Sauce Base (4 ounce)",
+        "Lemon (1 unit)",
         "Parmesan Cheese (3 tablespoon)",
-        "Tomato (1 unit)",
-        "Parsley (0.25 ounce)",
+        "Garlic (2 clove)",
         "Salt",
-        "Sugar (0.75 teaspoon (tsp))",
-        "Olive Oil (2 teaspoon (tsp))",
         "Cooking Oil (2 teaspoon (tsp))",
+        "Butter (2 tablespoon (tbsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Milk",
+        "Wheat"
+      ],
+      "rating": 3.7
+    },
+    {
+      "meal": "Lemon Butter Shrimp Rolls",
+      "headline": "with Guacamole, Tartar Sauce & Potato Wedges",
+      "url": "https://www.hellofresh.com/recipes/lemon-butter-shrimp-rolls-6abec543b9216c55eae4dd7b",
+      "category": "Seafood",
+      "difficulty": 2,
+      "prep_time": "35 min",
+      "surcharge": "",
+      "tags": [],
+      "nutrition": {
+        "Calories": "900 kcal",
+        "Fat": "50 g",
+        "Saturated Fat": "12 g",
+        "Carbohydrate": "88 g",
+        "Sugar": "23 g",
+        "Dietary Fiber": "7 g",
+        "Protein": "29 g",
+        "Cholesterol": "275 mg",
+        "Sodium": "2190 mg"
+      },
+      "ingredients": [
+        "Baby Lettuce (1 unit)",
+        "Lemon (1 unit)",
+        "Shrimp (10 ounce)",
+        "Ketchup (2 unit)",
+        "Tartar Sauce (4 ounce)",
+        "Brioche Buns (2 unit)",
+        "Guacamole (4 tablespoon)",
+        "Garlic Powder (1 teaspoon)",
+        "Russet Potato (1 unit)",
+        "Salt",
+        "Olive Oil (2 teaspoon (tsp))",
+        "Cooking Oil (1 teaspoon (tsp))",
+        "Butter (1.5 tablespoon (tbsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Shellfish",
+        "Eggs",
+        "Wheat",
+        "Milk"
+      ],
+      "rating": 0
+    },
+    {
+      "meal": "Cheesy Prosciutto Chicken Rollatini",
+      "headline": "with Florentine Sauce, Mashed Potatoes & Roasted Zucchini",
+      "url": "https://www.hellofresh.com/recipes/cheesy-prosciutto-chicken-rollatini-68d65583681e58ed6e5b31f8",
+      "category": "Pork",
+      "difficulty": 2,
+      "prep_time": "45 min",
+      "surcharge": "",
+      "tags": [
+        "Gluten-Free Friendly"
+      ],
+      "nutrition": {
+        "Calories": "980 kcal",
+        "Fat": "53 g",
+        "Saturated Fat": "22 g",
+        "Carbohydrate": "68 g",
+        "Sugar": "11 g",
+        "Dietary Fiber": "8 g",
+        "Protein": "63 g",
+        "Cholesterol": "235 mg",
+        "Sodium": "1370 mg"
+      },
+      "ingredients": [
+        "Zucchini (1 unit)",
+        "Chicken Stock Concentrate (1 unit)",
+        "Spinach (2.5 ounce)",
+        "Cream Sauce Base (4 ounce)",
+        "Lemon (1 unit)",
+        "Mozzarella Cheese (0.5 cup)",
+        "Chicken Cutlets (12 ounce)",
+        "Tomato (1 unit)",
+        "Prosciutto (2 ounce)",
+        "Garlic Powder (1 teaspoon)",
+        "Potatoes (6 unit)",
+        "Shallot (1 unit)",
+        "Salt",
+        "Olive Oil (1 tablespoon (tbsp))",
+        "Cooking Oil (1 tablespoon (tbsp))",
         "Butter (2 tablespoon (tbsp))",
         "Black Pepper"
       ],
       "allergens": [
         "Milk"
       ],
-      "rating": 3.3
-    },
-    {
-      "meal": "Butter Chicken & Homemade Garlic Naan",
-      "headline": "Make Your Own Naan! plus Dark Meat Chicken, Rice & Cilantro",
-      "url": "https://www.hellofresh.com/recipes/butter-chicken-and-homemade-garlic-naan-6891bc02263d52528b9a024d",
-      "category": "Poultry",
-      "difficulty": 3,
-      "prep_time": "1 min",
-      "surcharge": "",
-      "tags": [
-        "High Protein"
-      ],
-      "nutrition": {
-        "Calories": "1300 kcal",
-        "Fat": "44 g",
-        "Saturated Fat": "18 g",
-        "Carbohydrate": "164 g",
-        "Sugar": "13 g",
-        "Dietary Fiber": "5 g",
-        "Protein": "53 g",
-        "Cholesterol": "205 mg",
-        "Sodium": "1410 mg"
-      },
-      "ingredients": [
-        "Garam Masala (1 teaspoon)",
-        "Vidalia Onion Paste (0.5 ounce)",
-        "Tomato Paste (1 unit)",
-        "Chicken Stock Concentrate (1 unit)",
-        "Diced Chicken Thighs (10 ounce)",
-        "Cream Sauce Base (4 ounce)",
-        "Curry Powder (1 tablespoon)",
-        "Yogurt (6 tablespoon)",
-        "Instant Yeast (1 unit)",
-        "Garlic Powder (1 teaspoon)",
-        "Cilantro (0.25 ounce)",
-        "Flour (2 cup)",
-        "Basmati Rice (0.5 cup)",
-        "Salt (2 teaspoon (tsp))",
-        "Sugar (0.75 teaspoon (tsp))",
-        "Cooking Oil (4.5 teaspoon (tsp))",
-        "Butter (2 tablespoon (tbsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Milk",
-        "Wheat"
-      ],
       "rating": 3.4
     },
     {
-      "meal": "Shrimp & Crisp Veggie Couscous Salad",
-      "headline": "Balances protein and fiber while limiting fat, sodium, and added sugar",
-      "url": "https://www.hellofresh.com/recipes/shrimp-and-crisp-veggie-couscous-salad-6920acd2e9cfc48f59c07fc4",
-      "category": "Seafood",
+      "meal": "Saucy Pork Burrito Bowls",
+      "headline": "with Cilantro Lime Rice, Salsa Fresca & Smoky Crema",
+      "url": "https://www.hellofresh.com/recipes/saucy-pork-burrito-bowls-68d655efd232ff05cfc47f2a",
+      "category": "Pork",
       "difficulty": 1,
-      "prep_time": "25 min",
-      "surcharge": "",
-      "tags": [
-        "Easy Cleanup",
-        "Low Added Sugar"
-      ],
-      "nutrition": {
-        "Calories": "540 kcal",
-        "Fat": "21 g",
-        "Saturated Fat": "3 g",
-        "Carbohydrate": "57 g",
-        "Sugar": "8 g",
-        "Dietary Fiber": "5 g",
-        "Protein": "28 g",
-        "Cholesterol": "220 mg",
-        "Sodium": "1010 mg"
-      },
-      "ingredients": [
-        "Green Bell Pepper (1 unit)",
-        "Veggie Stock Concentrate (1 unit)",
-        "Red Onion (0.5 unit)",
-        "Lemon (1 unit)",
-        "Shrimp (10 ounce)",
-        "Mini Cucumber (1 unit)",
-        "Red Wine Vinegar (5 teaspoon)",
-        "Tomato (1 unit)",
-        "Ranch Spice (1 tablespoon)",
-        "Pearl Couscous (0.75 cup)",
-        "Salt",
-        "Olive Oil (2 teaspoon (tsp))",
-        "Olive Oil (2 tablespoon (tbsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Shellfish",
-        "Wheat"
-      ],
-      "rating": 3.2
-    },
-    {
-      "meal": "Everything Bagel Salmon over Creamy Polenta",
-      "headline": "with Sautéed Spinach",
-      "url": "https://www.hellofresh.com/recipes/everything-bagel-salmon-over-creamy-polenta-6a29d3bc6e89795f4a9444d4",
-      "category": "Seafood",
-      "difficulty": 2,
       "prep_time": "20 min",
       "surcharge": "",
       "tags": [
-        "Carb Conscious",
-        "Easy Prep",
         "Gluten-Free Friendly",
         "Low Added Sugar",
         "Quick"
       ],
       "nutrition": {
-        "Calories": "620 kcal",
-        "Fat": "43 g",
-        "Saturated Fat": "13 g",
-        "Carbohydrate": "25 g",
-        "Sugar": "2 g",
-        "Dietary Fiber": "3 g",
-        "Protein": "35 g",
-        "Cholesterol": "120 mg",
-        "Sodium": "1670 mg"
+        "Calories": "790 kcal",
+        "Fat": "37 g",
+        "Saturated Fat": "11 g",
+        "Carbohydrate": "82 g",
+        "Sugar": "9 g",
+        "Dietary Fiber": "5 g",
+        "Protein": "29 g",
+        "Cholesterol": "140 mg",
+        "Sodium": "1010 mg"
       },
       "ingredients": [
-        "Sour Cream (1.5 tablespoon)",
-        "Fry Seasoning (1 tablespoon)",
-        "Precooked Polenta (1 unit)",
-        "Spinach (5 ounce)",
-        "Cream Cheese (2 tablespoon)",
-        "Garlic (2 clove)",
-        "Everything Bagel Seasoning (1 tablespoon)",
-        "Salmon (10 ounce)",
-        "Salt",
-        "Cooking Oil (3 teaspoon (tsp))",
-        "Butter (1 tablespoon (tbsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Milk",
-        "Sesame",
-        "Fish"
-      ],
-      "rating": 3.1
-    },
-    {
-      "meal": "Fully Loaded Pork Taquitos",
-      "headline": "with Pico de Gallo, Creamy Guacamole & Hot Sauce",
-      "url": "https://www.hellofresh.com/recipes/fully-loaded-pork-taquitos-68d65876d232ff05cfc48b92",
-      "category": "Pork",
-      "difficulty": 1,
-      "prep_time": "30 min",
-      "surcharge": "",
-      "tags": [
-        "Easy Prep",
-        "Kid Friendly"
-      ],
-      "nutrition": {
-        "Calories": "1020 kcal",
-        "Fat": "71 g",
-        "Saturated Fat": "25 g",
-        "Carbohydrate": "56 g",
-        "Sugar": "11 g",
-        "Dietary Fiber": "3 g",
-        "Protein": "37 g",
-        "Cholesterol": "175 mg",
-        "Sodium": "1960 mg"
-      },
-      "ingredients": [
-        "Sour Cream (3 tablespoon)",
         "Onion (1 unit)",
+        "Smoky Red Pepper Crema (2 tablespoon)",
+        "Long Green Pepper (1 unit)",
         "Ground Pork (10 ounce)",
         "Tomato (1 unit)",
         "Lime (1 unit)",
-        "Flour Tortillas (6 unit)",
-        "Guacamole (4 tablespoon)",
+        "Jasmine Rice (0.75 cup)",
         "Tex-Mex Paste (1 unit)",
-        "Southwest Spice Blend (1 tablespoon)",
-        "Mexican Cheese Blend (0.5 cup)",
-        "Hot Sauce (1 teaspoon)",
+        "Cilantro (0.25 ounce)",
         "Salt",
-        "Olive Oil (1 tablespoon (tbsp))",
-        "Cooking Oil (1 tablespoon (tbsp))",
+        "Cooking Oil (2 teaspoon (tsp))",
         "Black Pepper"
       ],
       "allergens": [
-        "Milk",
-        "Wheat",
-        "Soy"
+        "Milk"
       ],
-      "rating": 3.6
+      "rating": 3.5
     },
     {
       "meal": "Harvest Kale & Roasted Brussels Salad",
@@ -3001,195 +2894,205 @@
         "Eggs",
         "Milk"
       ],
-      "rating": 3.6
+      "rating": 3.8
     },
     {
-      "meal": "Senegalese-Inspired Yassa Tilapia Sandwiches",
-      "headline": "with Roasted Potato Wedges & Garlic Aioli",
-      "url": "https://www.hellofresh.com/recipes/senegalese-inspired-yassa-tilapia-sandwiches-6a514f6ab47c93963c04ee5b",
-      "category": "Seafood",
-      "difficulty": 2,
-      "prep_time": "30 min",
-      "surcharge": "",
-      "tags": [
-        "Low Added Sugar"
-      ],
-      "nutrition": {
-        "Calories": "930 kcal",
-        "Fat": "46 g",
-        "Saturated Fat": "8 g",
-        "Carbohydrate": "82 g",
-        "Sugar": "8 g",
-        "Dietary Fiber": "6 g",
-        "Protein": "42 g",
-        "Cholesterol": "115 mg",
-        "Sodium": "1220 mg"
-      },
-      "ingredients": [
-        "Green Bell Pepper (1 unit)",
-        "Seafood Stock Concentrate (1 unit)",
-        "Tilapia (11 ounce)",
-        "White Wine Vinegar (5 teaspoon)",
-        "Paprika (1 teaspoon)",
-        "Mayonnaise (6 tablespoon)",
-        "Parsley (0.25 ounce)",
-        "Dijon Mustard (2 teaspoon)",
-        "Garlic Powder (2 teaspoon)",
-        "Demi-Baguette (2 unit)",
-        "Potatoes (5 unit)",
-        "Shallot (1 unit)",
-        "Salt",
-        "Cooking Oil (3 teaspoon (tsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Fish",
-        "Shellfish",
-        "Eggs",
-        "Soy",
-        "Wheat"
-      ],
-      "rating": 0
-    },
-    {
-      "meal": "Low-Lift Pulled Pork & Broccoli Fried Rice",
-      "headline": "Enjoy a head start with prepped ingredients ",
-      "url": "https://www.hellofresh.com/recipes/low-lift-pulled-pork-and-broccoli-fried-rice-6a50d5bc748b7cf7925018eb",
-      "category": "Pork",
-      "difficulty": 2,
-      "prep_time": "20 min",
-      "surcharge": "",
-      "tags": [
-        "Easy Cleanup",
-        "Easy Prep",
-        "New",
-        "Quick"
-      ],
-      "nutrition": {
-        "Calories": "1210 kcal",
-        "Fat": "33 g",
-        "Saturated Fat": "7 g",
-        "Carbohydrate": "189 g",
-        "Sugar": "17 g",
-        "Dietary Fiber": "6 g",
-        "Protein": "39 g",
-        "Cholesterol": "65 mg",
-        "Sodium": "2740 mg"
-      },
-      "ingredients": [
-        "Broccoli (8 ounce)",
-        "Soy Sauce (2 tablespoon)",
-        "Pulled Pork (8 ounce)",
-        "Sweet Soy Glaze (4 tablespoon)",
-        "Sesame Oil (1 tablespoon)",
-        "Microwavable Rice (2 unit)",
-        "Scallions (2 unit)",
-        "Sriracha (1 teaspoon)",
-        "Salt",
-        "Cooking Oil (4 teaspoon (tsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Soy",
-        "Wheat",
-        "Sesame"
-      ],
-      "rating": 0
-    },
-    {
-      "meal": "Low-Lift Green Enchilada Turkey Chili",
+      "meal": "Low-Lift Spicy Lemongrass Basil Shrimp",
       "headline": "Enjoy a head start with prepped ingredients",
-      "url": "https://www.hellofresh.com/recipes/low-lift-green-enchilada-turkey-chili-6a73af2debec54be3cd9f09a",
-      "category": "Poultry",
+      "url": "https://www.hellofresh.com/recipes/low-lift-spicy-lemongrass-basil-shrimp-6973cc2cbcdfd65d69c2c7c6",
+      "category": "Seafood",
       "difficulty": 1,
-      "prep_time": "10 min",
+      "prep_time": "15 min",
       "surcharge": "",
       "tags": [
         "Easy Cleanup",
         "Easy Prep",
-        "Low Added Sugar",
+        "Gluten-Free Friendly",
+        "High Fiber",
+        "High Protein",
         "Quick"
       ],
       "nutrition": {
-        "Calories": "930 kcal",
-        "Fat": "48 g",
-        "Saturated Fat": "15 g",
-        "Carbohydrate": "57 g",
-        "Sugar": "13 g",
-        "Dietary Fiber": "16 g",
-        "Protein": "50 g",
-        "Cholesterol": "135 mg",
-        "Sodium": "1590 mg"
+        "Calories": "780 kcal",
+        "Fat": "26 g",
+        "Saturated Fat": "11 g",
+        "Carbohydrate": "109 g",
+        "Sugar": "10 g",
+        "Dietary Fiber": "7 g",
+        "Protein": "32 g",
+        "Cholesterol": "220 mg",
+        "Sodium": "1350 mg"
       },
       "ingredients": [
-        "Corn (1 unit)",
-        "Somos Enchilada Green Sauce (1 unit)",
-        "Cheddar Cheese (0.5 cup)",
-        "Ground Turkey (10 ounce)",
-        "Southwest Honey Oregano Dressing (1.5 ounce)",
-        "Cannellini Beans (1 unit)",
-        "Spinach (2.5 ounce)",
-        "Crispy Fried Onions (1 unit)",
-        "Scallions (2 unit)",
-        "Coleslaw Mix (4 ounce)",
-        "Pepitas (0.5 ounce)",
+        "Green Beans (8 ounce)",
+        "Shrimp (10 ounce)",
+        "Garlic-Ginger Scallion Paste (2 ounce)",
+        "Lime (1 unit)",
+        "Microwavable Rice (1 unit)",
+        "Cilantro (0.25 ounce)",
+        "Kevin's Lemongrass Basil Sauce (1 unit)",
+        "Peanuts (0.5 ounce)",
         "Salt",
         "Cooking Oil (2 teaspoon (tsp))",
         "Black Pepper"
       ],
       "allergens": [
-        "Milk",
-        "Eggs",
-        "Wheat"
+        "Shellfish",
+        "Sesame",
+        "Tree Nuts",
+        "Peanuts"
       ],
-      "rating": 3.2
+      "rating": 3.4
     },
     {
-      "meal": "XL Shrimp, Sweet Potato & Corn Chowder",
-      "headline": "2x the portions for family dinner or leftovers ",
-      "url": "https://www.hellofresh.com/recipes/xl-shrimp-sweet-potato-and-corn-chowder-6a982a8856a4cfbb96381c1b",
-      "category": "Seafood",
+      "meal": "Low-Lift Greek Orzo & Spinach Salad with Salami",
+      "headline": "Enjoy a head start with prepped ingredients ",
+      "url": "https://www.hellofresh.com/recipes/low-lift-greek-orzo-and-spinach-salad-with-salami-6ab6c33a02f57f214648dd19",
+      "category": "Pork",
       "difficulty": 1,
-      "prep_time": "40 min",
-      "surcharge": "$6.99/serving",
+      "prep_time": "20 min",
+      "surcharge": "",
       "tags": [
-        "High Protein"
+        "Easy Prep",
+        "High Fiber",
+        "High Protein",
+        "Low Added Sugar",
+        "New",
+        "Quick"
       ],
       "nutrition": {
-        "Calories": "530 kcal",
-        "Fat": "21 g",
-        "Saturated Fat": "11 g",
-        "Carbohydrate": "54 g",
-        "Sugar": "14 g",
-        "Dietary Fiber": "6 g",
-        "Protein": "25 g",
-        "Cholesterol": "275 mg",
-        "Sodium": "1690 mg"
+        "Calories": "790 kcal",
+        "Fat": "32 g",
+        "Saturated Fat": "10 g",
+        "Carbohydrate": "86 g",
+        "Sugar": "5 g",
+        "Dietary Fiber": "17 g",
+        "Protein": "32 g",
+        "Cholesterol": "60 mg",
+        "Sodium": "1780 mg"
       },
       "ingredients": [
-        "Veggie Stock Concentrate (2 unit)",
-        "Corn (2 unit)",
-        "Fry Seasoning (1 tablespoon)",
-        "Onion (1 unit)",
-        "Cream Sauce Base (8 ounce)",
-        "Shrimp (20 ounce)",
-        "Sweet Potato (2 unit)",
-        "Long Green Pepper (1 unit)",
-        "Lime (1 unit)",
-        "Flour (1 tablespoon)",
-        "Demi-Baguette (2 unit)",
-        "Salt (2 teaspoon (tsp))",
-        "Sugar (1 teaspoon (tsp))",
-        "Butter (2 tablespoon (tbsp))",
+        "Feta Cheese (0.5 cup)",
+        "Orzo Pasta (4 ounce)",
+        "Heirloom Grape Tomatoes (4 ounce)",
+        "Cannellini Beans (1 unit)",
+        "Spinach (2.5 ounce)",
+        "Lemon (1 unit)",
+        "Mini Cucumber (1 unit)",
+        "Red Wine Vinegar (5 teaspoon)",
+        "Mayonnaise (2 tablespoon)",
+        "Garlic Powder (1 teaspoon)",
+        "Diced Salami (2 ounce)",
+        "Green Olives (1 unit)",
+        "Salt",
+        "Olive Oil (1 teaspoon (tsp))",
         "Black Pepper"
       ],
       "allergens": [
         "Milk",
-        "Shellfish",
+        "Wheat",
+        "Eggs"
+      ],
+      "rating": 0
+    },
+    {
+      "meal": "XL Chicken Tacodillas with Chipotle Garlic Sauce",
+      "headline": "2x the portions for family dinner or leftovers ",
+      "url": "https://www.hellofresh.com/recipes/xl-chicken-tacodillas-with-chipotle-garlic-sauce-6ab6c72ab9216c55eae32dbd",
+      "category": "Poultry",
+      "difficulty": 2,
+      "prep_time": "45 min",
+      "surcharge": "$6.99/serving",
+      "tags": [
+        "Easy Prep",
+        "Kid Friendly",
+        "New"
+      ],
+      "nutrition": {
+        "Calories": "1140 kcal",
+        "Fat": "60 g",
+        "Saturated Fat": "15 g",
+        "Carbohydrate": "94 g",
+        "Sugar": "13 g",
+        "Dietary Fiber": "2 g",
+        "Protein": "53 g",
+        "Cholesterol": "155 mg",
+        "Sodium": "2280 mg"
+      },
+      "ingredients": [
+        "Ground Chicken (20 ounce)",
+        "Vegan Garlic Sauce (8 tablespoon)",
+        "Tomato Paste (1 unit)",
+        "Jasmine Rice (1 cup)",
+        "Chicken Stock Concentrate (2 unit)",
+        "White Wine Vinegar (10 teaspoon)",
+        "Mozzarella Cheese (2 cup)",
+        "Shredded Red Cabbage (8 ounce)",
+        "Flour Tortillas (12 unit)",
+        "Tex-Mex Paste (1 unit)",
+        "Chimichurri (2 ounce)",
+        "Chipotle Puree (2 ounce)",
+        "Salt (2 teaspoon (tsp))",
+        "Sugar (2 teaspoon (tsp))",
+        "Cooking Oil (1 tablespoon (tbsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Milk",
         "Wheat",
         "Soy"
       ],
-      "rating": 3.5
+      "rating": 0
+    },
+    {
+      "meal": "Sun-Dried Tomato Rigatoni & Flank Steak",
+      "headline": "with Blistered Heirloom Tomatoes & Mixed Greens Salad",
+      "url": "https://www.hellofresh.com/recipes/sun-dried-tomato-rigatoni-and-flank-steak-6a42b8e7bcb653703ca95cd7",
+      "category": "Beef",
+      "difficulty": 1,
+      "prep_time": "20 min",
+      "surcharge": "$7.99/serving",
+      "tags": [
+        "Easy Prep",
+        "New",
+        "Quick"
+      ],
+      "nutrition": {
+        "Calories": "1080 kcal",
+        "Fat": "53 g",
+        "Saturated Fat": "20 g",
+        "Carbohydrate": "94 g",
+        "Sugar": "16 g",
+        "Dietary Fiber": "6 g",
+        "Protein": "50 g",
+        "Cholesterol": "155 mg",
+        "Sodium": "1340 mg"
+      },
+      "ingredients": [
+        "Rigatoni Pasta (6 ounce)",
+        "Croutons (2 unit)",
+        "Sliced Flank Steak (10 ounce)",
+        "Sun-Dried Tomato Paste (1 ounce)",
+        "Heirloom Grape Tomatoes (4 ounce)",
+        "Cream Cheese (2 tablespoon)",
+        "Chicken Stock Concentrate (1 unit)",
+        "Cream Sauce Base (4 ounce)",
+        "Mixed Greens (4 ounce)",
+        "Parmesan Cheese Block (1 unit)",
+        "Garlic Powder (1 teaspoon)",
+        "Marinara Sauce (2.5 ounce)",
+        "Creamy Balsamic Dressing (1.5 ounce)",
+        "Salt",
+        "Black Pepper",
+        "Cooking Oil (1 teaspoon (tsp))",
+        "Olive Oil (2 teaspoon (tsp))"
+      ],
+      "allergens": [
+        "Wheat",
+        "Milk",
+        "Eggs"
+      ],
+      "rating": 0
     },
     {
       "meal": "Pistachio-Crusted Lamb Chops & Creamy Polenta",
@@ -3239,52 +3142,7 @@
         "Wheat",
         "Tree Nuts"
       ],
-      "rating": 3.6
-    },
-    {
-      "meal": "Garlic Herb Butter–Basted Scallops",
-      "headline": "with Spaghetti & Burst Grape Tomatoes",
-      "url": "https://www.hellofresh.com/recipes/garlic-herb-butter-basted-scallops-68d65b9d9ed4d679418a137b",
-      "category": "Seafood",
-      "difficulty": 2,
-      "prep_time": "35 min",
-      "surcharge": "$9.99/serving",
-      "tags": [
-        "Easy Prep",
-        "Low Added Sugar"
-      ],
-      "nutrition": {
-        "Calories": "680 kcal",
-        "Fat": "27 g",
-        "Saturated Fat": "11 g",
-        "Carbohydrate": "75 g",
-        "Sugar": "8 g",
-        "Dietary Fiber": "5 g",
-        "Protein": "28 g",
-        "Cholesterol": "80 mg",
-        "Sodium": "910 mg"
-      },
-      "ingredients": [
-        "Veggie Stock Concentrate (1 unit)",
-        "Cream Cheese (4 tablespoon)",
-        "Lemon (1 unit)",
-        "Scallops (8 ounce)",
-        "Grape Tomatoes (4 ounce)",
-        "Parmesan Cheese (3 tablespoon)",
-        "Garlic Herb Butter (2 tablespoon)",
-        "Chili Flakes (1 teaspoon)",
-        "Parsley (0.25 ounce)",
-        "Spaghetti (6 ounce)",
-        "Salt",
-        "Cooking Oil (2 teaspoon (tsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Milk",
-        "Shellfish",
-        "Wheat"
-      ],
-      "rating": 3.6
+      "rating": 3.3
     },
     {
       "meal": "Balsamic & Fig Rib-Eye Steak",
@@ -3295,7 +3153,6 @@
       "prep_time": "45 min",
       "surcharge": "$12.99/serving",
       "tags": [
-        "High Protein",
         "Seasonal"
       ],
       "nutrition": {
@@ -3338,85 +3195,80 @@
         "Wheat",
         "Soy"
       ],
-      "rating": 3.4
+      "rating": 3.5
     },
     {
-      "meal": "Korean Steak Bulgogi with Purple Rice",
+      "meal": "Korean-Style Hot Honey Chicken Wing Feast ",
       "headline": "Enjoy a multi-dish culinary tour of a new destination!",
-      "url": "https://www.hellofresh.com/recipes/korean-steak-bulgogi-with-purple-rice-68d655c8681e58ed6e5b34d4",
-      "category": "Beef",
-      "difficulty": 1,
-      "prep_time": "45 min",
+      "url": "https://www.hellofresh.com/recipes/korean-style-hot-honey-chicken-wing-feast-69de82c44af8f3547a644adb",
+      "category": "Poultry",
+      "difficulty": 2,
+      "prep_time": "40 min",
       "surcharge": "$7.99/serving",
-      "tags": [
-        "Easy Prep",
-        "High Protein",
-        "Kid Friendly"
-      ],
+      "tags": [],
       "nutrition": {
-        "Calories": "1340 kcal",
-        "Fat": "54 g",
-        "Saturated Fat": "13 g",
+        "Calories": "1530 kcal",
+        "Fat": "70 g",
+        "Saturated Fat": "17 g",
         "Carbohydrate": "153 g",
-        "Sugar": "37 g",
-        "Dietary Fiber": "7 g",
-        "Protein": "48 g",
-        "Cholesterol": "130 mg",
-        "Sodium": "3920 mg"
+        "Sugar": "58 g",
+        "Dietary Fiber": "9 g",
+        "Protein": "70 g",
+        "Cholesterol": "185 mg",
+        "Sodium": "2910 mg"
       },
       "ingredients": [
-        "Sirloin Steak (12 ounce)",
-        "Rice Wine Vinegar (10 teaspoon)",
-        "Onion (1 unit)",
-        "Bulgogi Sauce (4 ounce)",
-        "Jasmine Rice (0.75 cup)",
+        "Cornstarch (6 tablespoon)",
+        "Rice Wine Vinegar (5 teaspoon)",
+        "Chicken Wings (1 unit)",
         "Soy Sauce (2 tablespoon)",
         "Korean Chili Flakes (1 teaspoon)",
-        "Mini Cucumber (2 unit)",
-        "Sesame Seeds (2 tablespoon)",
-        "Sesame Oil (0.5 tablespoon)",
-        "Tempura Batter Mix (82 g)",
-        "Scallions (4 unit)",
-        "Purple Sweet Potato (0.5 unit)",
-        "Roasted Seaweed Sheets (0.5 unit)",
-        "Salt (2 teaspoon (tsp))",
+        "Mini Cucumber (1 unit)",
+        "Honey (6 teaspoon)",
+        "Apple (1 unit)",
+        "Sesame Seeds (1 tablespoon)",
+        "Mayonnaise (4 tablespoon)",
+        "Kimchi (1 unit)",
+        "Garlic Powder (1 teaspoon)",
+        "Potatoes (5 unit)",
+        "Pepitas (0.5 ounce)",
+        "Golden Raisins (1 ounce)",
+        "Garlic Chicken Gyoza Dumplings (1 unit)",
+        "Salt",
         "Cooking Oil (2 tablespoon (tbsp))",
         "Sugar (2 teaspoon (tsp))",
         "Cooking Oil (2 teaspoon (tsp))",
+        "Butter (2 tablespoon (tbsp))",
         "Black Pepper"
       ],
       "allergens": [
-        "Sesame",
         "Soy",
         "Wheat",
-        "Milk",
-        "Eggs"
+        "Sesame",
+        "Eggs",
+        "Milk"
       ],
-      "rating": 2.9
+      "rating": 3.8
     },
     {
       "meal": "Butternut Squash Farrotto",
       "headline": "with Parmesan & Sage",
-      "url": "https://www.hellofresh.com/recipes/butternut-squash-farrotto-67bd548c29e0dfdacc79802c",
+      "url": "https://www.hellofresh.com/recipes/butternut-squash-farrotto-6ae37da2c70a8b0e49253b4a",
       "category": "Veggie",
       "difficulty": 1,
       "prep_time": "40 min",
       "surcharge": "",
-      "tags": [
-        "High Fiber",
-        "Low Added Sugar",
-        "Veggie"
-      ],
+      "tags": [],
       "nutrition": {
-        "Calories": "570 kcal",
-        "Fat": "23 g",
-        "Saturated Fat": "11 g",
-        "Carbohydrate": "72 g",
+        "Calories": "660 kcal",
+        "Fat": "34 g",
+        "Saturated Fat": "17 g",
+        "Carbohydrate": "71 g",
         "Sugar": "10 g",
         "Dietary Fiber": "12 g",
-        "Protein": "17 g",
-        "Cholesterol": "45 mg",
-        "Sodium": "1140 mg"
+        "Protein": "18 g",
+        "Cholesterol": "80 mg",
+        "Sodium": "950 mg"
       },
       "ingredients": [
         "Sour Cream (1.5 tablespoon)",
@@ -3427,8 +3279,8 @@
         "Parmesan Cheese (3 tablespoon)",
         "Mushroom Stock Concentrate (2 unit)",
         "Garlic (1 clove)",
-        "Cheese Roux Concentrate (1 ounce)",
         "Sage (0.25 ounce)",
+        "Cream Sauce Base (4 ounce)",
         "Salt",
         "Olive Oil (1 teaspoon (tsp))",
         "Cooking Oil (1 teaspoon (tsp))",
@@ -3439,108 +3291,14 @@
         "Milk",
         "Wheat"
       ],
-      "rating": 3.4
+      "rating": 0
     },
     {
-      "meal": "Sweet ’n’ Spicy Apricot Chicken",
-      "headline": "with Broccoli & Garlic Rice",
-      "url": "https://www.hellofresh.com/recipes/sweet-n-spicy-apricot-chicken-68d65485681e58ed6e5b2dd0",
+      "meal": "Sweet Balsamic Chicken & Couscous Bowls",
+      "headline": "with Arugula, Feta & Grapes ",
+      "url": "https://www.hellofresh.com/recipes/sweet-balsamic-chicken-and-couscous-bowls-6a79fe7911cc1340e0f68ed0",
       "category": "Poultry",
-      "difficulty": 1,
-      "prep_time": "25 min",
-      "surcharge": "",
-      "tags": [
-        "Easy Prep",
-        "Kid Friendly",
-        "Sodium Smart"
-      ],
-      "nutrition": {
-        "Calories": "750 kcal",
-        "Fat": "24 g",
-        "Saturated Fat": "9 g",
-        "Carbohydrate": "82 g",
-        "Sugar": "14 g",
-        "Dietary Fiber": "3 g",
-        "Protein": "46 g",
-        "Cholesterol": "155 mg",
-        "Sodium": "480 mg"
-      },
-      "ingredients": [
-        "Ponzu Sauce (12 milliliters)",
-        "Apricot Jam (1 unit)",
-        "Broccoli (1 unit)",
-        "Chicken Cutlets (12 ounce)",
-        "Garlic (1 clove)",
-        "Jasmine Rice (0.75 cup)",
-        "Sriracha (1 teaspoon)",
-        "Salt",
-        "Cooking Oil (1 tablespoon (tbsp))",
-        "Butter (2 tablespoon (tbsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Fish",
-        "Soy",
-        "Wheat",
-        "Milk"
-      ],
-      "rating": 3.4
-    },
-    {
-      "meal": "All Kale Chicken Caesar",
-      "headline": "Balances protein and fiber while limiting fat, sodium, and added sugar",
-      "url": "https://www.hellofresh.com/recipes/all-kale-chicken-caesar-655b9cd5d1348f59373b1ec5",
-      "category": "Poultry",
-      "difficulty": 1,
-      "prep_time": "25 min",
-      "surcharge": "",
-      "tags": [
-        "Carb Conscious",
-        "Easy Prep",
-        "High Fiber",
-        "Low Added Sugar",
-        "Sodium Smart"
-      ],
-      "nutrition": {
-        "Calories": "610 kcal",
-        "Fat": "33 g",
-        "Saturated Fat": "8 g",
-        "Carbohydrate": "33 g",
-        "Sugar": "7 g",
-        "Dietary Fiber": "6 g",
-        "Protein": "47 g",
-        "Cholesterol": "145 mg",
-        "Sodium": "570 mg"
-      },
-      "ingredients": [
-        "Sour Cream (1.5 tablespoon)",
-        "Croutons (1 unit)",
-        "Caesar Dressing (1.5 ounce)",
-        "Kale (4 ounce)",
-        "Lemon (1 unit)",
-        "Sweet Potato (1 unit)",
-        "Italian Seasoning (1 tablespoon)",
-        "Parmesan Cheese (3 tablespoon)",
-        "Chicken Cutlets (12 ounce)",
-        "Tomato (1 unit)",
-        "Salt",
-        "Olive Oil (2 teaspoon (tsp))",
-        "Cooking Oil (1 tablespoon (tbsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Milk",
-        "Wheat",
-        "Eggs"
-      ],
-      "rating": 3.3
-    },
-    {
-      "meal": "Hot Honey Garlic Chicken Tacos",
-      "headline": "with Creamy Chipotle Slaw & Mango Salsa",
-      "url": "https://www.hellofresh.com/recipes/hot-honey-garlic-chicken-tacos-6ab555b0dcaeea3836b127f5",
-      "category": "Poultry",
-      "difficulty": 1,
+      "difficulty": 2,
       "prep_time": "20 min",
       "surcharge": "",
       "tags": [
@@ -3549,267 +3307,260 @@
         "Quick"
       ],
       "nutrition": {
-        "Calories": "740 kcal",
-        "Fat": "27 g",
+        "Calories": "690 kcal",
+        "Fat": "26 g",
         "Saturated Fat": "7 g",
-        "Carbohydrate": "79 g",
-        "Sugar": "35 g",
-        "Dietary Fiber": "4 g",
-        "Protein": "38 g",
-        "Cholesterol": "120 mg",
-        "Sodium": "1070 mg"
+        "Carbohydrate": "61 g",
+        "Sugar": "16 g",
+        "Dietary Fiber": "3 g",
+        "Protein": "50 g",
+        "Cholesterol": "150 mg",
+        "Sodium": "770 mg"
       },
       "ingredients": [
-        "Chopped Chicken Breast (10 ounce)",
-        "Mango (4 ounce)",
-        "Mayonnaise (2 tablespoon)",
-        "Shredded Red Cabbage (4 ounce)",
-        "Tomato (1 unit)",
-        "Lime (1 unit)",
-        "Flour Tortillas (6 unit)",
-        "Honey Garlic Sauce (4 tablespoon)",
-        "Scallions (2 unit)",
-        "Hot Sauce (1 teaspoon)",
-        "Chipotle Puree (1 ounce)",
+        "Feta Cheese (0.5 cup)",
+        "Arugula (2 ounce)",
+        "Chicken Stock Concentrate (1 unit)",
+        "Mini Cucumber (1 unit)",
+        "Red Grapes (2.25 ounce)",
+        "Chicken Cutlets (12 ounce)",
+        "Balsamic Glaze (5 teaspoon)",
+        "Dijon Mustard (2 teaspoon)",
+        "Garlic Powder (1 teaspoon)",
+        "Pearl Couscous (0.75 cup)",
         "Salt",
+        "Olive Oil (1.5 tablespoon (tbsp))",
         "Cooking Oil (1 teaspoon (tsp))",
         "Black Pepper"
       ],
       "allergens": [
-        "Eggs",
-        "Wheat",
-        "Soy"
+        "Milk",
+        "Wheat"
       ],
-      "rating": 0
+      "rating": 3.5
     },
     {
-      "meal": "Moo Shu Pork Lettuce Wraps",
-      "headline": "with Red Cabbage & Sriracha-Lime Mayo",
-      "url": "https://www.hellofresh.com/recipes/moo-shu-pork-lettuce-wraps-6862424572166fd56408f7cb",
-      "category": "Pork",
-      "difficulty": 1,
-      "prep_time": "20 min",
-      "surcharge": "",
-      "tags": [
-        "Carb Conscious",
-        "Easy Prep",
-        "Kid Friendly",
-        "Quick"
-      ],
-      "nutrition": {
-        "Calories": "630 kcal",
-        "Fat": "41 g",
-        "Saturated Fat": "11 g",
-        "Carbohydrate": "37 g",
-        "Sugar": "30 g",
-        "Dietary Fiber": "5 g",
-        "Protein": "26 g",
-        "Cholesterol": "145 mg",
-        "Sodium": "1120 mg"
-      },
-      "ingredients": [
-        "Baby Lettuce (1 unit)",
-        "Sweet Thai Chili Sauce (1 ounce)",
-        "Sweet Soy Glaze (2.52 tablespoon)",
-        "Mayonnaise (2 tablespoon)",
-        "Ground Pork (10 ounce)",
-        "Shredded Red Cabbage (4 ounce)",
-        "Lime (1 unit)",
-        "Sriracha (1 teaspoon)",
-        "Hoisin Sauce (2 tablespoon)",
-        "Salt",
-        "Cooking Oil (1 teaspoon (tsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Sesame",
-        "Soy",
-        "Wheat",
-        "Eggs"
-      ],
-      "rating": 3.4
-    },
-    {
-      "meal": "Orange Chicken & Bell Pepper Stir-Fry",
-      "headline": "with Dark Meat Chicken, Rice & Cashews",
-      "url": "https://www.hellofresh.com/recipes/orange-chicken-and-bell-pepper-stir-fry-678ed0508cb13d9592827749",
+      "meal": "Wonton-Crusted Chicken & Sesame Squash",
+      "headline": "with Scallion Jasmine Rice & Umami Ginger Sauce",
+      "url": "https://www.hellofresh.com/recipes/wonton-crusted-chicken-and-sesame-squash-697245086aaab04ab6503c78",
       "category": "Poultry",
-      "difficulty": 2,
-      "prep_time": "20 min",
+      "difficulty": 1,
+      "prep_time": "35 min",
       "surcharge": "",
       "tags": [
-        "Easy Prep",
-        "Gluten-Free Friendly",
         "Kid Friendly",
-        "Quick",
         "Sodium Smart"
       ],
       "nutrition": {
-        "Calories": "750 kcal",
-        "Fat": "21 g",
-        "Saturated Fat": "6 g",
-        "Carbohydrate": "100 g",
-        "Sugar": "24 g",
-        "Dietary Fiber": "2 g",
-        "Protein": "35 g",
-        "Cholesterol": "150 mg",
-        "Sodium": "620 mg"
-      },
-      "ingredients": [
-        "Green Bell Pepper (1 unit)",
-        "Cornstarch (1 tablespoon)",
-        "Onion (1 unit)",
-        "Chicken Stock Concentrate (1 unit)",
-        "Diced Chicken Thighs (10 ounce)",
-        "Orange Sauce (3 ounce)",
-        "Cashews (0.5 ounce)",
-        "Jasmine Rice (0.75 cup)",
-        "Sriracha (1 teaspoon)",
-        "Garlic Powder (1 teaspoon)",
-        "Salt",
-        "Cooking Oil (2 teaspoon (tsp))",
-        "Butter (1 tablespoon (tbsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Soy",
-        "Tree Nuts",
-        "Milk"
-      ],
-      "rating": 3.2
-    },
-    {
-      "meal": "One-Pan Tunisian-Spiced Lentil Shakshuka",
-      "headline": "Balances protein and fiber while limiting fat, sodium, and added sugar",
-      "url": "https://www.hellofresh.com/recipes/one-pan-tunisian-spiced-lentil-shakshuka-68d655cb9ed4d6794189f4cc",
-      "category": "Veggie",
-      "difficulty": 2,
-      "prep_time": "20 min",
-      "surcharge": "",
-      "tags": [
-        "Easy Cleanup",
-        "Easy Prep",
-        "High Fiber",
-        "Low Added Sugar",
-        "Quick",
-        "Veggie"
-      ],
-      "nutrition": {
-        "Calories": "490 kcal",
-        "Fat": "11 g",
-        "Saturated Fat": "2 g",
-        "Carbohydrate": "66 g",
-        "Sugar": "12 g",
-        "Dietary Fiber": "13 g",
-        "Protein": "26 g",
-        "Cholesterol": "185 mg",
-        "Sodium": "880 mg"
-      },
-      "ingredients": [
-        "Veggie Stock Concentrate (1 unit)",
-        "Eggs (2 unit)",
-        "Ciabatta (1 unit)",
-        "Tomato Paste (1 unit)",
-        "Carrot (6 ounce)",
-        "Spinach (5 ounce)",
-        "Lemon (0.5 unit)",
-        "Lentils (1 unit)",
-        "Yogurt (2 tablespoon)",
-        "Scallions (2 unit)",
-        "Tunisian Spice Blend (1 tablespoon)",
-        "Salt",
-        "Olive Oil (1 teaspoon (tsp))",
-        "Cooking Oil (1 teaspoon (tsp))",
-        "Black Pepper"
-      ],
-      "allergens": [
-        "Eggs",
-        "Wheat",
-        "Soy",
-        "Milk"
-      ],
-      "rating": 3.1
-    },
-    {
-      "meal": "Sweet Chili Turkey Lettuce Wraps",
-      "headline": "with Bell Pepper & Candied Peanuts",
-      "url": "https://www.hellofresh.com/recipes/sweet-chili-turkey-lettuce-wraps-68d65480d232ff05cfc4757e",
-      "category": "Poultry",
-      "difficulty": 1,
-      "prep_time": "25 min",
-      "surcharge": "",
-      "tags": [
-        "Carb Conscious",
-        "High Protein"
-      ],
-      "nutrition": {
-        "Calories": "550 kcal",
-        "Fat": "28 g",
-        "Saturated Fat": "9 g",
-        "Carbohydrate": "41 g",
-        "Sugar": "27 g",
+        "Calories": "900 kcal",
+        "Fat": "27 g",
+        "Saturated Fat": "8 g",
+        "Carbohydrate": "114 g",
+        "Sugar": "14 g",
         "Dietary Fiber": "5 g",
-        "Protein": "32 g",
-        "Cholesterol": "115 mg",
-        "Sodium": "950 mg"
+        "Protein": "49 g",
+        "Cholesterol": "150 mg",
+        "Sodium": "560 mg"
       },
       "ingredients": [
-        "Baby Lettuce (1 unit)",
-        "Ground Turkey (10 ounce)",
-        "Sweet Thai Chili Sauce (1 ounce)",
-        "Onion (1 unit)",
-        "Sweet Soy Glaze (4 tablespoon)",
-        "Lime (1 unit)",
-        "Bell Pepper (1 unit)",
-        "Cilantro (0.25 ounce)",
-        "Peanuts (0.5 ounce)",
+        "Sour Cream (1.5 tablespoon)",
+        "Fry Seasoning (1 tablespoon)",
+        "Delicata Squash (1 unit)",
+        "Umami Ginger Sauce (4 tablespoon)",
+        "Sesame Seeds (1 tablespoon)",
+        "Chicken Cutlets (12 ounce)",
+        "Panko Breadcrumbs (0.25 cup)",
+        "Wonton Strips (1 unit)",
+        "Scallions (2 unit)",
+        "Jasmine Rice (0.75 cup)",
         "Salt",
-        "Sugar (1 teaspoon (tsp))",
         "Cooking Oil (1 tablespoon (tbsp))",
         "Butter (1 tablespoon (tbsp))",
         "Black Pepper"
       ],
       "allergens": [
-        "Sesame",
+        "Milk",
         "Soy",
         "Wheat",
-        "Peanuts",
-        "Milk"
+        "Sesame"
       ],
-      "rating": 3.6
+      "rating": 0
     },
     {
-      "meal": "French Onion Beef & Cheese Strombolis",
-      "headline": "with Lemon-Garlic Aioli",
-      "url": "https://www.hellofresh.com/recipes/french-onion-beef-and-cheese-strombolis-6a0b0d7910e255982cf40ada",
-      "category": "Beef",
-      "difficulty": 3,
+      "meal": "Black Bean & Blue Corn Crunch Burritos",
+      "headline": "with Pico de Gallo & Lime Crema",
+      "url": "https://www.hellofresh.com/recipes/black-bean-blue-corn-crunch-burritos-68346af64a0cd97a55767bc1",
+      "category": "Veggie",
+      "difficulty": 1,
+      "prep_time": "30 min",
+      "surcharge": "",
+      "tags": [
+        "Kid Friendly",
+        "Low Added Sugar",
+        "Veggie"
+      ],
+      "nutrition": {
+        "Calories": "900 kcal",
+        "Fat": "30 g",
+        "Saturated Fat": "11 g",
+        "Carbohydrate": "127 g",
+        "Sugar": "10 g",
+        "Dietary Fiber": "12 g",
+        "Protein": "27 g",
+        "Cholesterol": "35 mg",
+        "Sodium": "1320 mg"
+      },
+      "ingredients": [
+        "Flour Tortillas (2 unit)",
+        "Veggie Stock Concentrate (1 unit)",
+        "Sour Cream (1.5 tablespoon)",
+        "Onion (1 unit)",
+        "Jasmine Rice (0.5 cup)",
+        "Blue Corn Tortilla Chips (1.5 ounce)",
+        "Jalapeño (1 unit)",
+        "Black Beans (1 unit)",
+        "Monterey Jack Cheese (0.25 cup)",
+        "Tomato (1 unit)",
+        "Lime (1 unit)",
+        "Southwest Spice Blend (1 tablespoon)",
+        "Cilantro (0.25 ounce)",
+        "Hot Sauce (1 teaspoon)",
+        "Salt (2 teaspoon (tsp))",
+        "Cooking Oil (1 teaspoon (tsp))",
+        "Butter (1 tablespoon (tbsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Wheat",
+        "Soy",
+        "Milk",
+        "Sesame"
+      ],
+      "rating": 3.5
+    },
+    {
+      "meal": "Garlic Chili Spaghetti & Fried Eggs",
+      "headline": "with Spinach & Scallions",
+      "url": "https://www.hellofresh.com/recipes/garlic-chili-spaghetti-and-fried-eggs-68d6554bd232ff05cfc4796b",
+      "category": "Veggie",
+      "difficulty": 2,
+      "prep_time": "25 min",
+      "surcharge": "",
+      "tags": [
+        "Sodium Smart",
+        "Veggie"
+      ],
+      "nutrition": {
+        "Calories": "600 kcal",
+        "Fat": "25 g",
+        "Saturated Fat": "10 g",
+        "Carbohydrate": "70 g",
+        "Sugar": "7 g",
+        "Dietary Fiber": "5 g",
+        "Protein": "17 g",
+        "Cholesterol": "215 mg",
+        "Sodium": "480 mg"
+      },
+      "ingredients": [
+        "Veggie Stock Concentrate (2 unit)",
+        "Eggs (2 unit)",
+        "Spinach (2.5 ounce)",
+        "Red Wine Vinegar (2.5 teaspoon)",
+        "Paprika (0.5 teaspoon)",
+        "Chili Flakes (1 teaspoon)",
+        "Garlic (3 clove)",
+        "Scallions (2 unit)",
+        "Spaghetti (6 ounce)",
+        "Garlic Powder (1 teaspoon)",
+        "Salt",
+        "Olive Oil (2 teaspoon (tsp))",
+        "Cooking Oil (1 teaspoon (tsp))",
+        "Butter (2 tablespoon (tbsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Eggs",
+        "Wheat",
+        "Milk"
+      ],
+      "rating": 3.2
+    },
+    {
+      "meal": "Smoky Mustard Turkey Burgers",
+      "headline": "with Seared Onion & Mixed Greens Salad",
+      "url": "https://www.hellofresh.com/recipes/smoky-mustard-turkey-burgers-68500617c347698598327024",
+      "category": "Poultry",
+      "difficulty": 1,
+      "prep_time": "20 min",
+      "surcharge": "",
+      "tags": [
+        "Easy Prep",
+        "Kid Friendly",
+        "Quick"
+      ],
+      "nutrition": {
+        "Calories": "670 kcal",
+        "Fat": "26 g",
+        "Saturated Fat": "6 g",
+        "Carbohydrate": "63 g",
+        "Sugar": "16 g",
+        "Dietary Fiber": "2 g",
+        "Protein": "35 g",
+        "Cholesterol": "100 mg",
+        "Sodium": "1570 mg"
+      },
+      "ingredients": [
+        "Ground Turkey (10 ounce)",
+        "Fry Seasoning (1 tablespoon)",
+        "Onion (1 unit)",
+        "Chicken Stock Concentrate (1 unit)",
+        "Smoky Mustard (2 ounce)",
+        "Italian Dressing (1.5 ounce)",
+        "Panko Breadcrumbs (0.25 cup)",
+        "Potato Buns (2 unit)",
+        "Mixed Greens (2 ounce)",
+        "Salt (3 teaspoon (tsp))",
+        "Cooking Oil (2 teaspoon (tsp))",
+        "Black Pepper"
+      ],
+      "allergens": [
+        "Milk",
+        "Wheat"
+      ],
+      "rating": 3.3
+    },
+    {
+      "meal": "Zucchini & Tomato Calzones",
+      "headline": "with Lemon-Basil Ricotta & Marinara",
+      "url": "https://www.hellofresh.com/recipes/zucchini-and-tomato-calzones-6a6ce059da9bb148d36312aa",
+      "category": "Veggie",
+      "difficulty": 2,
       "prep_time": "1 min",
       "surcharge": "",
       "tags": [
-        "Easy Prep"
+        "Veggie"
       ],
       "nutrition": {
-        "Calories": "1300 kcal",
-        "Fat": "70 g",
-        "Saturated Fat": "19 g",
-        "Carbohydrate": "117 g",
-        "Sugar": "16 g",
-        "Dietary Fiber": "6 g",
-        "Protein": "61 g",
-        "Cholesterol": "160 mg",
-        "Sodium": "1900 mg"
+        "Calories": "820 kcal",
+        "Fat": "26 g",
+        "Saturated Fat": "7 g",
+        "Carbohydrate": "129 g",
+        "Sugar": "23 g",
+        "Dietary Fiber": "9 g",
+        "Protein": "28 g",
+        "Cholesterol": "30 mg",
+        "Sodium": "1250 mg"
       },
       "ingredients": [
-        "Ground Beef (10 ounce)",
+        "Zucchini (1 unit)",
         "Lemon (1 unit)",
-        "Dried Thyme (0.5 teaspoon)",
-        "Mozzarella Cheese (1 cup)",
-        "Roasted Onion & Garlic Spread (1 ounce)",
-        "Mayonnaise (4 tablespoon)",
+        "Ricotta Cheese (4 ounce)",
+        "Flour (2 tablespoon)",
+        "Grape Tomatoes (4 ounce)",
         "Pizza Dough (2 unit)",
-        "Dijon Mustard (2 teaspoon)",
-        "Garlic Powder (1 teaspoon)",
+        "Garlic (2 clove)",
+        "Marinara Sauce (5 ounce)",
+        "Basil Paste (1 ounce)",
         "Salt",
         "Olive Oil (1 teaspoon (tsp))",
         "Cooking Oil (1 teaspoon (tsp))",
@@ -3817,56 +3568,52 @@
       ],
       "allergens": [
         "Milk",
-        "Eggs",
         "Wheat"
       ],
-      "rating": 3.3
+      "rating": 3.2
     },
     {
-      "meal": "Cumin-Spiced Chicken Tacos",
-      "headline": "with Sriracha Cilantro Slaw & Crispy Fried Onions",
-      "url": "https://www.hellofresh.com/recipes/cumin-spiced-chicken-tacos-68dabb759ed4d679418a828a",
+      "meal": "One-Pan Italian Chicken Orzotto",
+      "headline": "with Chicken Thighs, Spinach, Sun-Dried Tomato & Lemon",
+      "url": "https://www.hellofresh.com/recipes/one-pan-italian-chicken-orzotto-68878850276dc73629579a33",
       "category": "Poultry",
       "difficulty": 1,
-      "prep_time": "20 min",
+      "prep_time": "30 min",
       "surcharge": "",
       "tags": [
+        "Easy Cleanup",
         "Easy Prep",
-        "Kid Friendly",
-        "Quick"
+        "Low Added Sugar"
       ],
       "nutrition": {
-        "Calories": "770 kcal",
-        "Fat": "39 g",
-        "Saturated Fat": "14 g",
-        "Carbohydrate": "57 g",
-        "Sugar": "13 g",
-        "Dietary Fiber": "2 g",
-        "Protein": "40 g",
-        "Cholesterol": "135 mg",
-        "Sodium": "950 mg"
+        "Calories": "700 kcal",
+        "Fat": "37 g",
+        "Saturated Fat": "16 g",
+        "Carbohydrate": "55 g",
+        "Sugar": "4 g",
+        "Dietary Fiber": "5 g",
+        "Protein": "39 g",
+        "Cholesterol": "185 mg",
+        "Sodium": "770 mg"
       },
       "ingredients": [
-        "Chopped Chicken Breast (10 ounce)",
-        "Tomato Paste (1 unit)",
-        "Cumin (0.5 teaspoon)",
-        "Mayonnaise (2 tablespoon)",
-        "Shredded Red Cabbage (4 ounce)",
-        "Lime (1 unit)",
-        "Flour Tortillas (6 unit)",
-        "Crispy Fried Onions (1 unit)",
-        "Sriracha (1 teaspoon)",
-        "Cilantro (0.25 ounce)",
+        "Chicken Thighs (10 ounce)",
+        "Sun-Dried Tomato Paste (1 ounce)",
+        "Orzo Pasta (4 ounce)",
+        "Cream Cheese (2 tablespoon)",
+        "Chicken Stock Concentrate (2 unit)",
+        "Spinach (2.5 ounce)",
+        "Lemon (1 unit)",
+        "Italian Seasoning (1 tablespoon)",
+        "Garlic (2 clove)",
+        "Scallions (2 unit)",
         "Salt",
-        "Sugar (0.25 tablespoon (tbsp))",
-        "Cooking Oil (1 teaspoon (tsp))",
-        "Butter (1 tablespoon (tbsp))",
+        "Cooking Oil (2 teaspoon (tsp))",
+        "Butter (3 tablespoon (tbsp))",
         "Black Pepper"
       ],
       "allergens": [
-        "Eggs",
         "Wheat",
-        "Soy",
         "Milk"
       ],
       "rating": 3.3
